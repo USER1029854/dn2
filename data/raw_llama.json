@@ -1,0 +1,480 @@
+[
+ {
+  "slug": "enhanced",
+  "name": "Enhanced",
+  "category": "Yield",
+  "chains": [
+   "ethereum"
+  ],
+  "tvl": 149282,
+  "listed_age_days": 2.4,
+  "address_field": null,
+  "url": ""
+ },
+ {
+  "slug": "sodax",
+  "name": "SODAX",
+  "category": "Bridge",
+  "chains": [
+   "arbitrum",
+   "base",
+   "bsc",
+   "ethereum"
+  ],
+  "tvl": 1851134,
+  "listed_age_days": 5.2,
+  "address_field": "sonic:0x7c7d53eecda37a87ce0d5bf8e0b24512a48dc963",
+  "url": "https://www.sodax.com/"
+ },
+ {
+  "slug": "krystal-community-vault",
+  "name": "Krystal Community Vault",
+  "category": "Liquidity Manager",
+  "chains": [
+   "arbitrum",
+   "base",
+   "bsc",
+   "ethereum"
+  ],
+  "tvl": 204971,
+  "listed_age_days": 11.5,
+  "address_field": null,
+  "url": "https://krystal.app"
+ },
+ {
+  "slug": "agua",
+  "name": "Agua",
+  "category": "Onchain Capital Allocator",
+  "chains": [
+   "ethereum"
+  ],
+  "tvl": 14819615,
+  "listed_age_days": 13.3,
+  "address_field": null,
+  "url": ""
+ },
+ {
+  "slug": "textile-fx",
+  "name": "Textile FX",
+  "category": "Dexs",
+  "chains": [
+   "base",
+   "bsc",
+   "ethereum"
+  ],
+  "tvl": 406191,
+  "listed_age_days": 13.3,
+  "address_field": null,
+  "url": ""
+ },
+ {
+  "slug": "azverse-perps",
+  "name": "AZverse Perps",
+  "category": "Derivatives",
+  "chains": [
+   "arbitrum",
+   "bsc",
+   "ethereum"
+  ],
+  "tvl": 51636991,
+  "listed_age_days": 17.0,
+  "address_field": null,
+  "url": "https://www.azverse.xyz"
+ },
+ {
+  "slug": "webot",
+  "name": "Webot",
+  "category": "CEX",
+  "chains": [
+   "ethereum"
+  ],
+  "tvl": 2394783,
+  "listed_age_days": 17.0,
+  "address_field": null,
+  "url": "https://www.webot.com"
+ },
+ {
+  "slug": "surge-credit",
+  "name": "Surge Credit",
+  "category": "Lending",
+  "chains": [
+   "base"
+  ],
+  "tvl": 812903,
+  "listed_age_days": 18.2,
+  "address_field": null,
+  "url": "https://surge.credit"
+ },
+ {
+  "slug": "subfrost",
+  "name": "SUBFROST",
+  "category": "Bridge",
+  "chains": [
+   "ethereum"
+  ],
+  "tvl": 7216787,
+  "listed_age_days": 18.5,
+  "address_field": null,
+  "url": "https://app.subfrost.io/"
+ },
+ {
+  "slug": "termfinance-parity",
+  "name": "TermFinance Parity",
+  "category": "Risk Curators",
+  "chains": [
+   "arbitrum",
+   "ethereum"
+  ],
+  "tvl": 6324895,
+  "listed_age_days": 18.5,
+  "address_field": null,
+  "url": "https://term.finance"
+ },
+ {
+  "slug": "saffron-vaults",
+  "name": "Saffron Vaults",
+  "category": "Yield",
+  "chains": [
+   "arbitrum",
+   "base",
+   "bsc",
+   "ethereum"
+  ],
+  "tvl": 453522,
+  "listed_age_days": 20.0,
+  "address_field": "0xb753428af26e81097e7fd17f40c88aaa3e04902c",
+  "url": "https://saffron.finance"
+ },
+ {
+  "slug": "atoma",
+  "name": "ATOMA",
+  "category": "Basis Trading",
+  "chains": [
+   "arbitrum"
+  ],
+  "tvl": 299346,
+  "listed_age_days": 20.0,
+  "address_field": null,
+  "url": ""
+ },
+ {
+  "slug": "xgld",
+  "name": "XGLD",
+  "category": "Stablecoin Wrapper",
+  "chains": [
+   "base",
+   "bsc",
+   "ethereum"
+  ],
+  "tvl": 8986636,
+  "listed_age_days": 24.1,
+  "address_field": "solana:7Zhxshgt7Ft6pHFYMrHE1epWdWre7sJ1Af1GhEUnitas",
+  "url": "https://evm.unitas.so/xgld"
+ },
+ {
+  "slug": "ammalgam-vaults",
+  "name": "Ammalgam Vaults",
+  "category": "Yield",
+  "chains": [
+   "ethereum"
+  ],
+  "tvl": 1284046,
+  "listed_age_days": 24.2,
+  "address_field": null,
+  "url": "https://app.ammalgam.xyz/vaults"
+ },
+ {
+  "slug": "autorange",
+  "name": "AutoRange",
+  "category": "Dexs",
+  "chains": [
+   "arbitrum"
+  ],
+  "tvl": 104057,
+  "listed_age_days": 25.2,
+  "address_field": null,
+  "url": "https://autorange.xyz/"
+ },
+ {
+  "slug": "morpho-midnight",
+  "name": "Morpho Midnight",
+  "category": "Lending",
+  "chains": [
+   "base"
+  ],
+  "tvl": 3369678,
+  "listed_age_days": 25.3,
+  "address_field": "0x58D97B57BB95320F9a05dC918Aef65434969c2B2",
+  "url": "https://app.morpho.org"
+ },
+ {
+  "slug": "wstgbp",
+  "name": "wstGBP",
+  "category": "RWA",
+  "chains": [
+   "ethereum"
+  ],
+  "tvl": 113871,
+  "listed_age_days": 25.3,
+  "address_field": null,
+  "url": "https://wstgbp.com"
+ },
+ {
+  "slug": "poppie",
+  "name": "Poppie",
+  "category": "Lending",
+  "chains": [
+   "bsc"
+  ],
+  "tvl": 156716,
+  "listed_age_days": 26.2,
+  "address_field": null,
+  "url": "https://poppie.io"
+ },
+ {
+  "slug": "townsquare-loop-vaults",
+  "name": "TownSquare Loop Vaults",
+  "category": "Leveraged Farming",
+  "chains": [
+   "base"
+  ],
+  "tvl": 176395,
+  "listed_age_days": 31.0,
+  "address_field": null,
+  "url": "https://app.townsq.xyz/"
+ },
+ {
+  "slug": "y10k-capital",
+  "name": "Y10K Capital",
+  "category": "Risk Curators",
+  "chains": [
+   "ethereum"
+  ],
+  "tvl": 32399166,
+  "listed_age_days": 32.2,
+  "address_field": null,
+  "url": "https://www.y10k.capital/"
+ },
+ {
+  "slug": "sato",
+  "name": "SATO",
+  "category": "Dexs",
+  "chains": [
+   "ethereum"
+  ],
+  "tvl": 2140402,
+  "listed_age_days": 33.4,
+  "address_field": null,
+  "url": ""
+ },
+ {
+  "slug": "basalt-vault",
+  "name": "Basalt Vault",
+  "category": "Yield",
+  "chains": [
+   "arbitrum"
+  ],
+  "tvl": 120221,
+  "listed_age_days": 35.4,
+  "address_field": null,
+  "url": ""
+ },
+ {
+  "slug": "adi-bridge",
+  "name": "ADI Bridge",
+  "category": "Canonical Bridge",
+  "chains": [
+   "ethereum"
+  ],
+  "tvl": 4533641,
+  "listed_age_days": 37.3,
+  "address_field": "0x8b1484d57abbe239bb280661377363b03c89caea",
+  "url": "https://bridge.adifoundation.ai/"
+ },
+ {
+  "slug": "vault-street-primeusd",
+  "name": "Vault Street primeUSD",
+  "category": "RWA",
+  "chains": [
+   "ethereum"
+  ],
+  "tvl": 6365073,
+  "listed_age_days": 37.4,
+  "address_field": null,
+  "url": "https://www.vaultstreet.com/"
+ },
+ {
+  "slug": "birch-hill",
+  "name": "Birch Hill",
+  "category": "Risk Curators",
+  "chains": [
+   "base"
+  ],
+  "tvl": 101106,
+  "listed_age_days": 39.2,
+  "address_field": null,
+  "url": "https://www.birchhill.io/"
+ },
+ {
+  "slug": "byzanlink-rwa-markets",
+  "name": "Byzanlink RWA Markets",
+  "category": "RWA",
+  "chains": [
+   "ethereum"
+  ],
+  "tvl": 1474073,
+  "listed_age_days": 39.4,
+  "address_field": null,
+  "url": "https://markets.byzanlink.com"
+ },
+ {
+  "slug": "nuva",
+  "name": "NUVA",
+  "category": "Yield",
+  "chains": [
+   "ethereum"
+  ],
+  "tvl": 5239119,
+  "listed_age_days": 40.9,
+  "address_field": null,
+  "url": "https://nuva.finance"
+ },
+ {
+  "slug": "robinhood-chain-bridge",
+  "name": "Robinhood Chain Bridge",
+  "category": "Canonical Bridge",
+  "chains": [
+   "ethereum"
+  ],
+  "tvl": 313290770,
+  "listed_age_days": 41.4,
+  "address_field": null,
+  "url": "https://robinhood.com/us/en/chain/"
+ },
+ {
+  "slug": "sera",
+  "name": "Sera",
+  "category": "Dexs",
+  "chains": [
+   "ethereum"
+  ],
+  "tvl": 153637,
+  "listed_age_days": 44.2,
+  "address_field": null,
+  "url": " "
+ },
+ {
+  "slug": "uncx-network-v4",
+  "name": "UNCX Network V4",
+  "category": "Token Locker",
+  "chains": [
+   "arbitrum",
+   "base",
+   "bsc",
+   "ethereum"
+  ],
+  "tvl": 2410154,
+  "listed_age_days": 45.0,
+  "address_field": "0xadb2437e6f65682b85f814fbc12fec0508a7b1d0",
+  "url": "https://uncx.network/"
+ },
+ {
+  "slug": "circle-gateway",
+  "name": "Circle Gateway",
+  "category": "Cross Chain Bridge",
+  "chains": [
+   "ethereum"
+  ],
+  "tvl": 59229548,
+  "listed_age_days": 48.1,
+  "address_field": null,
+  "url": "https://www.circle.com/gateway"
+ },
+ {
+  "slug": "usdcx",
+  "name": "USDCx",
+  "category": "Stablecoin Wrapper",
+  "chains": [
+   "ethereum"
+  ],
+  "tvl": 59130393,
+  "listed_age_days": 52.3,
+  "address_field": null,
+  "url": "https://aleo.org/usdcx/"
+ },
+ {
+  "slug": "t3tris-finance",
+  "name": "T3tris Finance",
+  "category": "Onchain Capital Allocator",
+  "chains": [
+   "arbitrum"
+  ],
+  "tvl": 12022129,
+  "listed_age_days": 53.0,
+  "address_field": null,
+  "url": "https://t3tris.finance/"
+ },
+ {
+  "slug": "tori-finance",
+  "name": "Tori Finance",
+  "category": "Basis Trading",
+  "chains": [
+   "ethereum"
+  ],
+  "tvl": 64122083,
+  "listed_age_days": 54.0,
+  "address_field": null,
+  "url": "https://tori.finance/"
+ },
+ {
+  "slug": "panoptic-v2",
+  "name": "Panoptic V2",
+  "category": "Options",
+  "chains": [
+   "ethereum"
+  ],
+  "tvl": 1127174,
+  "listed_age_days": 58.4,
+  "address_field": null,
+  "url": "https://panoptic.xyz"
+ },
+ {
+  "slug": "brownfi-v3",
+  "name": "BrownFi V3",
+  "category": "Dexs",
+  "chains": [
+   "arbitrum"
+  ],
+  "tvl": 154648,
+  "listed_age_days": 62.0,
+  "address_field": null,
+  "url": "https://brownfi.io/"
+ },
+ {
+  "slug": "metric-v2",
+  "name": "Metric V2",
+  "category": "Dexs",
+  "chains": [
+   "arbitrum",
+   "base",
+   "bsc",
+   "ethereum"
+  ],
+  "tvl": 4431818,
+  "listed_age_days": 66.4,
+  "address_field": null,
+  "url": "https://www.metric.xyz/"
+ },
+ {
+  "slug": "hyperbeat-usd",
+  "name": "Hyperbeat USD",
+  "category": "Lending",
+  "chains": [
+   "ethereum"
+  ],
+  "tvl": 1747748,
+  "listed_age_days": 66.4,
+  "address_field": null,
+  "url": "https://app.hyperbeat.org"
+ }
+]
