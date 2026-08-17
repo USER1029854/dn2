@@ -1,0 +1,1184 @@
+[
+ {
+  "protocol": "Enhanced",
+  "slug": "enhanced",
+  "category": "Yield",
+  "address": "0xb7da7b8ffca7ca4bff6b68024d4ba50ef337d049",
+  "target_chains": {
+   "ethereum": 149282
+  },
+  "tvl": 149282,
+  "listed_age_days": 2.4,
+  "source": "adapter",
+  "module": "enhanced/index.js"
+ },
+ {
+  "protocol": "SODAX",
+  "slug": "sodax",
+  "category": "Bridge",
+  "address": "0xabbb91c0617090f0028bdc27597cd0d038f3a833",
+  "target_chains": {
+   "base": 59055,
+   "ethereum": 292197,
+   "arbitrum": 556034,
+   "bsc": 428722
+  },
+  "tvl": 1851134,
+  "listed_age_days": 5.2,
+  "source": "adapter",
+  "module": "sodax/index.js"
+ },
+ {
+  "protocol": "SODAX",
+  "slug": "sodax",
+  "category": "Bridge",
+  "address": "0xbdf1f453fcb61424011bbddcb96cfdb30f3fe876",
+  "target_chains": {
+   "base": 59055,
+   "ethereum": 292197,
+   "arbitrum": 556034,
+   "bsc": 428722
+  },
+  "tvl": 1851134,
+  "listed_age_days": 5.2,
+  "source": "adapter",
+  "module": "sodax/index.js"
+ },
+ {
+  "protocol": "SODAX",
+  "slug": "sodax",
+  "category": "Bridge",
+  "address": "0x50c42deacd8fc9773493ed674b675be577f2634b",
+  "target_chains": {
+   "base": 59055,
+   "ethereum": 292197,
+   "arbitrum": 556034,
+   "bsc": 428722
+  },
+  "tvl": 1851134,
+  "listed_age_days": 5.2,
+  "source": "adapter",
+  "module": "sodax/index.js"
+ },
+ {
+  "protocol": "SODAX",
+  "slug": "sodax",
+  "category": "Bridge",
+  "address": "0x4effb5813271699683c25c734f4dabc45b363709",
+  "target_chains": {
+   "base": 59055,
+   "ethereum": 292197,
+   "arbitrum": 556034,
+   "bsc": 428722
+  },
+  "tvl": 1851134,
+  "listed_age_days": 5.2,
+  "source": "adapter",
+  "module": "sodax/index.js"
+ },
+ {
+  "protocol": "SODAX",
+  "slug": "sodax",
+  "category": "Bridge",
+  "address": "0x62ecc3eeb80a162c57624b3ff80313fe69f5203e",
+  "target_chains": {
+   "base": 59055,
+   "ethereum": 292197,
+   "arbitrum": 556034,
+   "bsc": 428722
+  },
+  "tvl": 1851134,
+  "listed_age_days": 5.2,
+  "source": "adapter",
+  "module": "sodax/index.js"
+ },
+ {
+  "protocol": "SODAX",
+  "slug": "sodax",
+  "category": "Bridge",
+  "address": "0x7c7d53eecda37a87ce0d5bf8e0b24512a48dc963",
+  "target_chains": {
+   "base": 59055,
+   "ethereum": 292197,
+   "arbitrum": 556034,
+   "bsc": 428722
+  },
+  "tvl": 1851134,
+  "listed_age_days": 5.2,
+  "source": "adapter",
+  "module": "sodax/index.js"
+ },
+ {
+  "protocol": "SODAX",
+  "slug": "sodax",
+  "category": "Bridge",
+  "address": "0xadc6561cc8fc31767b4917ccc97f510d411378d9",
+  "target_chains": {
+   "base": 59055,
+   "ethereum": 292197,
+   "arbitrum": 556034,
+   "bsc": 428722
+  },
+  "tvl": 1851134,
+  "listed_age_days": 5.2,
+  "source": "adapter",
+  "module": "sodax/index.js"
+ },
+ {
+  "protocol": "SODAX",
+  "slug": "sodax",
+  "category": "Bridge",
+  "address": "0x4333b324102d00392038ca92537dfbb8cb0dac68",
+  "target_chains": {
+   "base": 59055,
+   "ethereum": 292197,
+   "arbitrum": 556034,
+   "bsc": 428722
+  },
+  "tvl": 1851134,
+  "listed_age_days": 5.2,
+  "source": "adapter",
+  "module": "sodax/index.js"
+ },
+ {
+  "protocol": "Krystal Community Vault",
+  "slug": "krystal-community-vault",
+  "category": "Liquidity Manager",
+  "address": "0xefdf2e686099bd2a8d6af226652735503deb74f1",
+  "target_chains": {
+   "base": 199922
+  },
+  "tvl": 204971,
+  "listed_age_days": 11.5,
+  "source": "adapter",
+  "module": "krystal-community-vault/index.js"
+ },
+ {
+  "protocol": "AZverse Perps",
+  "slug": "azverse-perps",
+  "category": "Derivatives",
+  "address": "0x03a7e58745874d49b3acc770c40261a3ce206608",
+  "target_chains": {
+   "arbitrum": 50394355,
+   "ethereum": 590783,
+   "bsc": 580749
+  },
+  "tvl": 51636991,
+  "listed_age_days": 17.0,
+  "source": "adapter",
+  "module": "azverse/index.js"
+ },
+ {
+  "protocol": "AZverse Perps",
+  "slug": "azverse-perps",
+  "category": "Derivatives",
+  "address": "0xc2a290eceac480f057b6e7b45a7a949535e478ce",
+  "target_chains": {
+   "arbitrum": 50394355,
+   "ethereum": 590783,
+   "bsc": 580749
+  },
+  "tvl": 51636991,
+  "listed_age_days": 17.0,
+  "source": "adapter",
+  "module": "azverse/index.js"
+ },
+ {
+  "protocol": "AZverse Perps",
+  "slug": "azverse-perps",
+  "category": "Derivatives",
+  "address": "0xdc379823a9a3a2ca9d77c33299551ecdbabf7a41",
+  "target_chains": {
+   "arbitrum": 50394355,
+   "ethereum": 590783,
+   "bsc": 580749
+  },
+  "tvl": 51636991,
+  "listed_age_days": 17.0,
+  "source": "adapter",
+  "module": "azverse/index.js"
+ },
+ {
+  "protocol": "AZverse Perps",
+  "slug": "azverse-perps",
+  "category": "Derivatives",
+  "address": "0x91ba525861c16aa8cd4d6974e4058cc846f42ebe",
+  "target_chains": {
+   "arbitrum": 50394355,
+   "ethereum": 590783,
+   "bsc": 580749
+  },
+  "tvl": 51636991,
+  "listed_age_days": 17.0,
+  "source": "adapter",
+  "module": "azverse/index.js"
+ },
+ {
+  "protocol": "Surge Credit",
+  "slug": "surge-credit",
+  "category": "Lending",
+  "address": "0x0d5d12de1cc71060a38f25dd9d24da1dd6eb705a",
+  "target_chains": {
+   "base": 399036
+  },
+  "tvl": 812903,
+  "listed_age_days": 18.2,
+  "source": "adapter",
+  "module": "surgecredit/index.js"
+ },
+ {
+  "protocol": "Saffron Vaults",
+  "slug": "saffron-vaults",
+  "category": "Yield",
+  "address": "0x7fe802b891734db681b7353bff9e6c85ce0ab200",
+  "target_chains": {
+   "ethereum": 56276,
+   "arbitrum": 111303
+  },
+  "tvl": 453522,
+  "listed_age_days": 20.0,
+  "source": "adapter",
+  "module": "saffron-v2/index.js"
+ },
+ {
+  "protocol": "Saffron Vaults",
+  "slug": "saffron-vaults",
+  "category": "Yield",
+  "address": "0xc36442b4a4522e871399cd717abdd847ab11fe88",
+  "target_chains": {
+   "ethereum": 56276,
+   "arbitrum": 111303
+  },
+  "tvl": 453522,
+  "listed_age_days": 20.0,
+  "source": "adapter",
+  "module": "saffron-v2/index.js"
+ },
+ {
+  "protocol": "Saffron Vaults",
+  "slug": "saffron-vaults",
+  "category": "Yield",
+  "address": "0xd4e8582e36af0e0d5c1bcd8303984870b086d3d2",
+  "target_chains": {
+   "ethereum": 56276,
+   "arbitrum": 111303
+  },
+  "tvl": 453522,
+  "listed_age_days": 20.0,
+  "source": "adapter",
+  "module": "saffron-v2/index.js"
+ },
+ {
+  "protocol": "Saffron Vaults",
+  "slug": "saffron-vaults",
+  "category": "Yield",
+  "address": "0x03a520b32c04bf3beef7beb72e919cf822ed34f1",
+  "target_chains": {
+   "ethereum": 56276,
+   "arbitrum": 111303
+  },
+  "tvl": 453522,
+  "listed_age_days": 20.0,
+  "source": "adapter",
+  "module": "saffron-v2/index.js"
+ },
+ {
+  "protocol": "Saffron Vaults",
+  "slug": "saffron-vaults",
+  "category": "Yield",
+  "address": "0x9b99ffb478894f165b0d849614d8f440469bc01a",
+  "target_chains": {
+   "ethereum": 56276,
+   "arbitrum": 111303
+  },
+  "tvl": 453522,
+  "listed_age_days": 20.0,
+  "source": "adapter",
+  "module": "saffron-v2/index.js"
+ },
+ {
+  "protocol": "Saffron Vaults",
+  "slug": "saffron-vaults",
+  "category": "Yield",
+  "address": "0x7b8a01b39d58278b5de7e48c8449c9f4f5170613",
+  "target_chains": {
+   "ethereum": 56276,
+   "arbitrum": 111303
+  },
+  "tvl": 453522,
+  "listed_age_days": 20.0,
+  "source": "adapter",
+  "module": "saffron-v2/index.js"
+ },
+ {
+  "protocol": "Saffron Vaults",
+  "slug": "saffron-vaults",
+  "category": "Yield",
+  "address": "0x8f6df209ea8614ee44abd4d48d007e472dec8ede",
+  "target_chains": {
+   "ethereum": 56276,
+   "arbitrum": 111303
+  },
+  "tvl": 453522,
+  "listed_age_days": 20.0,
+  "source": "adapter",
+  "module": "saffron-v2/index.js"
+ },
+ {
+  "protocol": "Saffron Vaults",
+  "slug": "saffron-vaults",
+  "category": "Yield",
+  "address": "0x7197e214c0b767cfb76fb734ab638e2c192f4e53",
+  "target_chains": {
+   "ethereum": 56276,
+   "arbitrum": 111303
+  },
+  "tvl": 453522,
+  "listed_age_days": 20.0,
+  "source": "adapter",
+  "module": "saffron-v2/index.js"
+ },
+ {
+  "protocol": "Saffron Vaults",
+  "slug": "saffron-vaults",
+  "category": "Yield",
+  "address": "0xb2a0de6648cf9dac0e98d74d40e3e401c46c244b",
+  "target_chains": {
+   "ethereum": 56276,
+   "arbitrum": 111303
+  },
+  "tvl": 453522,
+  "listed_age_days": 20.0,
+  "source": "adapter",
+  "module": "saffron-v2/index.js"
+ },
+ {
+  "protocol": "Saffron Vaults",
+  "slug": "saffron-vaults",
+  "category": "Yield",
+  "address": "0xae8fbe656a77519a7490054274910129c9244fa3",
+  "target_chains": {
+   "ethereum": 56276,
+   "arbitrum": 111303
+  },
+  "tvl": 453522,
+  "listed_age_days": 20.0,
+  "source": "adapter",
+  "module": "saffron-v2/index.js"
+ },
+ {
+  "protocol": "Saffron Vaults",
+  "slug": "saffron-vaults",
+  "category": "Yield",
+  "address": "0x315e413a11ab0df498ef83873012430ca36638ae",
+  "target_chains": {
+   "ethereum": 56276,
+   "arbitrum": 111303
+  },
+  "tvl": 453522,
+  "listed_age_days": 20.0,
+  "source": "adapter",
+  "module": "saffron-v2/index.js"
+ },
+ {
+  "protocol": "Saffron Vaults",
+  "slug": "saffron-vaults",
+  "category": "Yield",
+  "address": "0xb24b143ad6bb5be9559ccc75f34a2261b7456904",
+  "target_chains": {
+   "ethereum": 56276,
+   "arbitrum": 111303
+  },
+  "tvl": 453522,
+  "listed_age_days": 20.0,
+  "source": "adapter",
+  "module": "saffron-v2/index.js"
+ },
+ {
+  "protocol": "Saffron Vaults",
+  "slug": "saffron-vaults",
+  "category": "Yield",
+  "address": "0x73991a25c818bf1f1128deaab1492d45638de0d3",
+  "target_chains": {
+   "ethereum": 56276,
+   "arbitrum": 111303
+  },
+  "tvl": 453522,
+  "listed_age_days": 20.0,
+  "source": "adapter",
+  "module": "saffron-v2/index.js"
+ },
+ {
+  "protocol": "XGLD",
+  "slug": "xgld",
+  "category": "Stablecoin Wrapper",
+  "address": "0xe60106a5cab7e7c64830919d36ab20caaf50ac91",
+  "target_chains": {
+   "bsc": 8986636
+  },
+  "tvl": 8986636,
+  "listed_age_days": 24.1,
+  "source": "adapter",
+  "module": "unitas-xgld/index.js"
+ },
+ {
+  "protocol": "XGLD",
+  "slug": "xgld",
+  "category": "Stablecoin Wrapper",
+  "address": "0xea953ea6634d55dac6697c436b1e81a679db5882",
+  "target_chains": {
+   "bsc": 8986636
+  },
+  "tvl": 8986636,
+  "listed_age_days": 24.1,
+  "source": "adapter",
+  "module": "unitas-xgld/index.js"
+ },
+ {
+  "protocol": "XGLD",
+  "slug": "xgld",
+  "category": "Stablecoin Wrapper",
+  "address": "0x77a31a47e8a1dce18cb1772ae1c2157fa080cfde",
+  "target_chains": {
+   "bsc": 8986636
+  },
+  "tvl": 8986636,
+  "listed_age_days": 24.1,
+  "source": "adapter",
+  "module": "unitas-xgld/index.js"
+ },
+ {
+  "protocol": "AutoRange",
+  "slug": "autorange",
+  "category": "Dexs",
+  "address": "0xa431a0bd0978d872c720cd3e3277e31cd6026e90",
+  "target_chains": {
+   "arbitrum": 99150
+  },
+  "tvl": 104057,
+  "listed_age_days": 25.2,
+  "source": "adapter",
+  "module": "autorange/index.js"
+ },
+ {
+  "protocol": "AutoRange",
+  "slug": "autorange",
+  "category": "Dexs",
+  "address": "0x93590f9a18ed444dd90ecbeca094aa9367452472",
+  "target_chains": {
+   "arbitrum": 99150
+  },
+  "tvl": 104057,
+  "listed_age_days": 25.2,
+  "source": "adapter",
+  "module": "autorange/index.js"
+ },
+ {
+  "protocol": "Morpho Midnight",
+  "slug": "morpho-midnight",
+  "category": "Lending",
+  "address": "0xadedd8ab6de832766fedf0fac4992e5c4d3ea18a",
+  "target_chains": {
+   "base": 5928834
+  },
+  "tvl": 3369678,
+  "listed_age_days": 25.3,
+  "source": "adapter",
+  "module": "morpho-midnight/index.js"
+ },
+ {
+  "protocol": "Morpho Midnight",
+  "slug": "morpho-midnight",
+  "category": "Lending",
+  "address": "0xf6a70085b7f79fa76b04ebf7a2d7d87c3c5c04bc",
+  "target_chains": {
+   "base": 5928834
+  },
+  "tvl": 3369678,
+  "listed_age_days": 25.3,
+  "source": "adapter",
+  "module": "morpho-midnight/index.js"
+ },
+ {
+  "protocol": "Morpho Midnight",
+  "slug": "morpho-midnight",
+  "category": "Lending",
+  "address": "0xe690a58ef52854513462745237f6a213a0d54df1",
+  "target_chains": {
+   "base": 5928834
+  },
+  "tvl": 3369678,
+  "listed_age_days": 25.3,
+  "source": "adapter",
+  "module": "morpho-midnight/index.js"
+ },
+ {
+  "protocol": "Morpho Midnight",
+  "slug": "morpho-midnight",
+  "category": "Lending",
+  "address": "0xfa750dd0099eadb72d401244de73ce7b89edf90f",
+  "target_chains": {
+   "base": 5928834
+  },
+  "tvl": 3369678,
+  "listed_age_days": 25.3,
+  "source": "adapter",
+  "module": "morpho-midnight/index.js"
+ },
+ {
+  "protocol": "wstGBP",
+  "slug": "wstgbp",
+  "category": "RWA",
+  "address": "0x57c3571f10767e49c9d7b60feb6c67804783b7ae",
+  "target_chains": {
+   "ethereum": 113871
+  },
+  "tvl": 113871,
+  "listed_age_days": 25.3,
+  "source": "adapter",
+  "module": "wstgbp/index.js"
+ },
+ {
+  "protocol": "wstGBP",
+  "slug": "wstgbp",
+  "category": "RWA",
+  "address": "0x27f6c8289550fce67f6b50bed1f519966afe5287",
+  "target_chains": {
+   "ethereum": 113871
+  },
+  "tvl": 113871,
+  "listed_age_days": 25.3,
+  "source": "adapter",
+  "module": "wstgbp/index.js"
+ },
+ {
+  "protocol": "SATO",
+  "slug": "sato",
+  "category": "Dexs",
+  "address": "0x0000f07d2b5f1ddf3244b8780f972f306efd2888",
+  "target_chains": {
+   "ethereum": 2140402
+  },
+  "tvl": 2140402,
+  "listed_age_days": 33.4,
+  "source": "adapter",
+  "module": "sato/index.js"
+ },
+ {
+  "protocol": "Basalt Vault",
+  "slug": "basalt-vault",
+  "category": "Yield",
+  "address": "0x08e466fb09617d16ed27da9ea43ba601665f3b89",
+  "target_chains": {
+   "arbitrum": 120221
+  },
+  "tvl": 120221,
+  "listed_age_days": 35.4,
+  "source": "adapter",
+  "module": "basalt-vault/index.js"
+ },
+ {
+  "protocol": "Basalt Vault",
+  "slug": "basalt-vault",
+  "category": "Yield",
+  "address": "0x6bd780e7fdf01d77e4d475c821f1e7ae05409072",
+  "target_chains": {
+   "arbitrum": 120221
+  },
+  "tvl": 120221,
+  "listed_age_days": 35.4,
+  "source": "adapter",
+  "module": "basalt-vault/index.js"
+ },
+ {
+  "protocol": "Basalt Vault",
+  "slug": "basalt-vault",
+  "category": "Yield",
+  "address": "0x47c031236e19d024b42f8ae6780e44a573170703",
+  "target_chains": {
+   "arbitrum": 120221
+  },
+  "tvl": 120221,
+  "listed_age_days": 35.4,
+  "source": "adapter",
+  "module": "basalt-vault/index.js"
+ },
+ {
+  "protocol": "Vault Street primeUSD",
+  "slug": "vault-street-primeusd",
+  "category": "RWA",
+  "address": "0x7ea76108975ec0998b9bc2db04b4eca986400dd7",
+  "target_chains": {
+   "ethereum": 6365306
+  },
+  "tvl": 6365073,
+  "listed_age_days": 37.4,
+  "source": "adapter",
+  "module": "vaultstreet/index.js"
+ },
+ {
+  "protocol": "Vault Street primeUSD",
+  "slug": "vault-street-primeusd",
+  "category": "RWA",
+  "address": "0x8cda03e2004c35e07963fb792c6b7511dabee369",
+  "target_chains": {
+   "ethereum": 6365306
+  },
+  "tvl": 6365073,
+  "listed_age_days": 37.4,
+  "source": "adapter",
+  "module": "vaultstreet/index.js"
+ },
+ {
+  "protocol": "Byzanlink RWA Markets",
+  "slug": "byzanlink-rwa-markets",
+  "category": "RWA",
+  "address": "0x6b8dfa6aa5f803a886beb2492ef3307ec0ee16fb",
+  "target_chains": {
+   "ethereum": 2070
+  },
+  "tvl": 1474073,
+  "listed_age_days": 39.4,
+  "source": "adapter",
+  "module": "byzanlink/index.js"
+ },
+ {
+  "protocol": "Byzanlink RWA Markets",
+  "slug": "byzanlink-rwa-markets",
+  "category": "RWA",
+  "address": "0xa5cdee01aa7a5e0620df5f27f26e552fdf7f5f20",
+  "target_chains": {
+   "ethereum": 2070
+  },
+  "tvl": 1474073,
+  "listed_age_days": 39.4,
+  "source": "adapter",
+  "module": "byzanlink/index.js"
+ },
+ {
+  "protocol": "NUVA",
+  "slug": "nuva",
+  "category": "Yield",
+  "address": "0x50ae1e4a612a4623b747aeefb30afba82804e12c",
+  "target_chains": {
+   "ethereum": 5157889
+  },
+  "tvl": 5239119,
+  "listed_age_days": 40.9,
+  "source": "adapter",
+  "module": "nuva/index.js"
+ },
+ {
+  "protocol": "Sera",
+  "slug": "sera",
+  "category": "Dexs",
+  "address": "0xc7d4fd2638e6630c8c61329878676b88a8a24d43",
+  "target_chains": {
+   "ethereum": 153637
+  },
+  "tvl": 153637,
+  "listed_age_days": 44.2,
+  "source": "adapter",
+  "module": "sera/index.js"
+ },
+ {
+  "protocol": "Sera",
+  "slug": "sera",
+  "category": "Dexs",
+  "address": "0xb5c50c5d5f038404f85970b7f5b7259c4ac0e198",
+  "target_chains": {
+   "ethereum": 153637
+  },
+  "tvl": 153637,
+  "listed_age_days": 44.2,
+  "source": "adapter",
+  "module": "sera/index.js"
+ },
+ {
+  "protocol": "UNCX Network V4",
+  "slug": "uncx-network-v4",
+  "category": "Token Locker",
+  "address": "0x1ec2ebf4f37e7363fdfe3551602425af0b3ceef9",
+  "target_chains": {
+   "base": 840308,
+   "arbitrum": 36692,
+   "bsc": 23822,
+   "ethereum": 1375898
+  },
+  "tvl": 2410154,
+  "listed_age_days": 45.0,
+  "source": "adapter",
+  "module": "unicrypt-v4/index.js"
+ },
+ {
+  "protocol": "UNCX Network V4",
+  "slug": "uncx-network-v4",
+  "category": "Token Locker",
+  "address": "0x5ea1bd7974c8a611cbab0bdcafcb1d9cc9b3ba5a",
+  "target_chains": {
+   "base": 840308,
+   "arbitrum": 36692,
+   "bsc": 23822,
+   "ethereum": 1375898
+  },
+  "tvl": 2410154,
+  "listed_age_days": 45.0,
+  "source": "adapter",
+  "module": "unicrypt-v4/index.js"
+ },
+ {
+  "protocol": "UNCX Network V4",
+  "slug": "uncx-network-v4",
+  "category": "Token Locker",
+  "address": "0xbd216513d74c8cf14cf4747e6aaa6420ff64ee9e",
+  "target_chains": {
+   "base": 840308,
+   "arbitrum": 36692,
+   "bsc": 23822,
+   "ethereum": 1375898
+  },
+  "tvl": 2410154,
+  "listed_age_days": 45.0,
+  "source": "adapter",
+  "module": "unicrypt-v4/index.js"
+ },
+ {
+  "protocol": "UNCX Network V4",
+  "slug": "uncx-network-v4",
+  "category": "Token Locker",
+  "address": "0x147aeca171a79466fe9e2c03f21b45155ff403f8",
+  "target_chains": {
+   "base": 840308,
+   "arbitrum": 36692,
+   "bsc": 23822,
+   "ethereum": 1375898
+  },
+  "tvl": 2410154,
+  "listed_age_days": 45.0,
+  "source": "adapter",
+  "module": "unicrypt-v4/index.js"
+ },
+ {
+  "protocol": "UNCX Network V4",
+  "slug": "uncx-network-v4",
+  "category": "Token Locker",
+  "address": "0x30529ac67d5ac5f33a4e7fe533149a567451f023",
+  "target_chains": {
+   "base": 840308,
+   "arbitrum": 36692,
+   "bsc": 23822,
+   "ethereum": 1375898
+  },
+  "tvl": 2410154,
+  "listed_age_days": 45.0,
+  "source": "adapter",
+  "module": "unicrypt-v4/index.js"
+ },
+ {
+  "protocol": "UNCX Network V4",
+  "slug": "uncx-network-v4",
+  "category": "Token Locker",
+  "address": "0x6a76da1eb2cbe8b0d52cfe122c4b7f0ca5a940ef",
+  "target_chains": {
+   "base": 840308,
+   "arbitrum": 36692,
+   "bsc": 23822,
+   "ethereum": 1375898
+  },
+  "tvl": 2410154,
+  "listed_age_days": 45.0,
+  "source": "adapter",
+  "module": "unicrypt-v4/index.js"
+ },
+ {
+  "protocol": "UNCX Network V4",
+  "slug": "uncx-network-v4",
+  "category": "Token Locker",
+  "address": "0x7a4a5c919ae2541aed11041a1aeee68f1287f95b",
+  "target_chains": {
+   "base": 840308,
+   "arbitrum": 36692,
+   "bsc": 23822,
+   "ethereum": 1375898
+  },
+  "tvl": 2410154,
+  "listed_age_days": 45.0,
+  "source": "adapter",
+  "module": "unicrypt-v4/index.js"
+ },
+ {
+  "protocol": "UNCX Network V4",
+  "slug": "uncx-network-v4",
+  "category": "Token Locker",
+  "address": "0x62d61d5695013a5aa29a628b83d91e240984b613",
+  "target_chains": {
+   "base": 840308,
+   "arbitrum": 36692,
+   "bsc": 23822,
+   "ethereum": 1375898
+  },
+  "tvl": 2410154,
+  "listed_age_days": 45.0,
+  "source": "adapter",
+  "module": "unicrypt-v4/index.js"
+ },
+ {
+  "protocol": "UNCX Network V4",
+  "slug": "uncx-network-v4",
+  "category": "Token Locker",
+  "address": "0xd8c5bb7137021d93e70b7814c697bed303573b21",
+  "target_chains": {
+   "base": 840308,
+   "arbitrum": 36692,
+   "bsc": 23822,
+   "ethereum": 1375898
+  },
+  "tvl": 2410154,
+  "listed_age_days": 45.0,
+  "source": "adapter",
+  "module": "unicrypt-v4/index.js"
+ },
+ {
+  "protocol": "UNCX Network V4",
+  "slug": "uncx-network-v4",
+  "category": "Token Locker",
+  "address": "0xa55d5ce984e9e933732cdf51095af8f3fb374ac8",
+  "target_chains": {
+   "base": 840308,
+   "arbitrum": 36692,
+   "bsc": 23822,
+   "ethereum": 1375898
+  },
+  "tvl": 2410154,
+  "listed_age_days": 45.0,
+  "source": "adapter",
+  "module": "unicrypt-v4/index.js"
+ },
+ {
+  "protocol": "UNCX Network V4",
+  "slug": "uncx-network-v4",
+  "category": "Token Locker",
+  "address": "0x1ec811ad6039e33b86458cdb267667af083261ed",
+  "target_chains": {
+   "base": 840308,
+   "arbitrum": 36692,
+   "bsc": 23822,
+   "ethereum": 1375898
+  },
+  "tvl": 2410154,
+  "listed_age_days": 45.0,
+  "source": "adapter",
+  "module": "unicrypt-v4/index.js"
+ },
+ {
+  "protocol": "UNCX Network V4",
+  "slug": "uncx-network-v4",
+  "category": "Token Locker",
+  "address": "0x5cff5c8e4ab3ef911dbcfc6698663f5f471899d1",
+  "target_chains": {
+   "base": 840308,
+   "arbitrum": 36692,
+   "bsc": 23822,
+   "ethereum": 1375898
+  },
+  "tvl": 2410154,
+  "listed_age_days": 45.0,
+  "source": "adapter",
+  "module": "unicrypt-v4/index.js"
+ },
+ {
+  "protocol": "UNCX Network V4",
+  "slug": "uncx-network-v4",
+  "category": "Token Locker",
+  "address": "0xd88f38f930b7952f2db2432cb002e7abbf3dd869",
+  "target_chains": {
+   "base": 840308,
+   "arbitrum": 36692,
+   "bsc": 23822,
+   "ethereum": 1375898
+  },
+  "tvl": 2410154,
+  "listed_age_days": 45.0,
+  "source": "adapter",
+  "module": "unicrypt-v4/index.js"
+ },
+ {
+  "protocol": "UNCX Network V4",
+  "slug": "uncx-network-v4",
+  "category": "Token Locker",
+  "address": "0xfd52659dd221356e0f703cfa070c1213a0a1575b",
+  "target_chains": {
+   "base": 840308,
+   "arbitrum": 36692,
+   "bsc": 23822,
+   "ethereum": 1375898
+  },
+  "tvl": 2410154,
+  "listed_age_days": 45.0,
+  "source": "adapter",
+  "module": "unicrypt-v4/index.js"
+ },
+ {
+  "protocol": "UNCX Network V4",
+  "slug": "uncx-network-v4",
+  "category": "Token Locker",
+  "address": "0x7c5f5a4bbd8fd63184577525326123b519429bdc",
+  "target_chains": {
+   "base": 840308,
+   "arbitrum": 36692,
+   "bsc": 23822,
+   "ethereum": 1375898
+  },
+  "tvl": 2410154,
+  "listed_age_days": 45.0,
+  "source": "adapter",
+  "module": "unicrypt-v4/index.js"
+ },
+ {
+  "protocol": "USDCx",
+  "slug": "usdcx",
+  "category": "Stablecoin Wrapper",
+  "address": "0x8888888199b2df864bf678259607d6d5ebb4e3ce",
+  "target_chains": {
+   "ethereum": 59132439
+  },
+  "tvl": 59130393,
+  "listed_age_days": 52.3,
+  "source": "adapter",
+  "module": "circle-xreserve/index.js"
+ },
+ {
+  "protocol": "T3tris Finance",
+  "slug": "t3tris-finance",
+  "category": "Onchain Capital Allocator",
+  "address": "0x49b4e23bfbde0e1764361eff783d90e7b2df58cb",
+  "target_chains": {
+   "arbitrum": 11349261
+  },
+  "tvl": 12022129,
+  "listed_age_days": 53.0,
+  "source": "adapter+config",
+  "module": "t3tris-finance/index.js"
+ },
+ {
+  "protocol": "T3tris Finance",
+  "slug": "t3tris-finance",
+  "category": "Onchain Capital Allocator",
+  "address": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+  "target_chains": {
+   "arbitrum": 11349261
+  },
+  "tvl": 12022129,
+  "listed_age_days": 53.0,
+  "source": "adapter+config",
+  "module": "t3tris-finance/index.js"
+ },
+ {
+  "protocol": "T3tris Finance",
+  "slug": "t3tris-finance",
+  "category": "Onchain Capital Allocator",
+  "address": "0x5b93dd3eb7fd224565498045f5e1a2ebda49e672",
+  "target_chains": {
+   "arbitrum": 11349261
+  },
+  "tvl": 12022129,
+  "listed_age_days": 53.0,
+  "source": "adapter+config",
+  "module": "t3tris-finance/index.js"
+ },
+ {
+  "protocol": "T3tris Finance",
+  "slug": "t3tris-finance",
+  "category": "Onchain Capital Allocator",
+  "address": "0x5be2a32bce47ee9edbe65a5dbc8fcabfa8a92b5e",
+  "target_chains": {
+   "arbitrum": 11349261
+  },
+  "tvl": 12022129,
+  "listed_age_days": 53.0,
+  "source": "adapter+config",
+  "module": "t3tris-finance/index.js"
+ },
+ {
+  "protocol": "T3tris Finance",
+  "slug": "t3tris-finance",
+  "category": "Onchain Capital Allocator",
+  "address": "0xaeb56590f86ceaeb0d56c605abdb324fcec47934",
+  "target_chains": {
+   "arbitrum": 11349261
+  },
+  "tvl": 12022129,
+  "listed_age_days": 53.0,
+  "source": "adapter+config",
+  "module": "t3tris-finance/index.js"
+ },
+ {
+  "protocol": "T3tris Finance",
+  "slug": "t3tris-finance",
+  "category": "Onchain Capital Allocator",
+  "address": "0xb303ddc7bf2343dd40261e773e0b18dad10708a8",
+  "target_chains": {
+   "arbitrum": 11349261
+  },
+  "tvl": 12022129,
+  "listed_age_days": 53.0,
+  "source": "adapter+config",
+  "module": "t3tris-finance/index.js"
+ },
+ {
+  "protocol": "T3tris Finance",
+  "slug": "t3tris-finance",
+  "category": "Onchain Capital Allocator",
+  "address": "0xd4d607239dcbdb5cc3a301266433810bb63c63bf",
+  "target_chains": {
+   "arbitrum": 11349261
+  },
+  "tvl": 12022129,
+  "listed_age_days": 53.0,
+  "source": "adapter+config",
+  "module": "t3tris-finance/index.js"
+ },
+ {
+  "protocol": "T3tris Finance",
+  "slug": "t3tris-finance",
+  "category": "Onchain Capital Allocator",
+  "address": "0xd5c6c79692715145098a65d1eb1f2a10c524f8e8",
+  "target_chains": {
+   "arbitrum": 11349261
+  },
+  "tvl": 12022129,
+  "listed_age_days": 53.0,
+  "source": "adapter+config",
+  "module": "t3tris-finance/index.js"
+ },
+ {
+  "protocol": "T3tris Finance",
+  "slug": "t3tris-finance",
+  "category": "Onchain Capital Allocator",
+  "address": "0x6bac06600d220ac5ac281ad1f504d2cf0f90f6e6",
+  "target_chains": {
+   "arbitrum": 11349261
+  },
+  "tvl": 12022129,
+  "listed_age_days": 53.0,
+  "source": "adapter+config",
+  "module": "t3tris-finance/index.js"
+ },
+ {
+  "protocol": "T3tris Finance",
+  "slug": "t3tris-finance",
+  "category": "Onchain Capital Allocator",
+  "address": "0xe49eeb10595ec94a0b91189e3ff411cd77c824ec",
+  "target_chains": {
+   "arbitrum": 11349261
+  },
+  "tvl": 12022129,
+  "listed_age_days": 53.0,
+  "source": "adapter+config",
+  "module": "t3tris-finance/index.js"
+ },
+ {
+  "protocol": "T3tris Finance",
+  "slug": "t3tris-finance",
+  "category": "Onchain Capital Allocator",
+  "address": "0x0b7b4b6965112a31b202be1537437fb9ccf04776",
+  "target_chains": {
+   "arbitrum": 11349261
+  },
+  "tvl": 12022129,
+  "listed_age_days": 53.0,
+  "source": "adapter+config",
+  "module": "t3tris-finance/index.js"
+ },
+ {
+  "protocol": "T3tris Finance",
+  "slug": "t3tris-finance",
+  "category": "Onchain Capital Allocator",
+  "address": "0x183413d831fec3594e617053d8969fa72d74ba80",
+  "target_chains": {
+   "arbitrum": 11349261
+  },
+  "tvl": 12022129,
+  "listed_age_days": 53.0,
+  "source": "adapter+config",
+  "module": "t3tris-finance/index.js"
+ },
+ {
+  "protocol": "T3tris Finance",
+  "slug": "t3tris-finance",
+  "category": "Onchain Capital Allocator",
+  "address": "0x271cbb50e0af266bf4a3657e8c5b4b895258d306",
+  "target_chains": {
+   "arbitrum": 11349261
+  },
+  "tvl": 12022129,
+  "listed_age_days": 53.0,
+  "source": "adapter+config",
+  "module": "t3tris-finance/index.js"
+ },
+ {
+  "protocol": "T3tris Finance",
+  "slug": "t3tris-finance",
+  "category": "Onchain Capital Allocator",
+  "address": "0x28490ce3976bffc6a2ff4f5360174aea7e881f71",
+  "target_chains": {
+   "arbitrum": 11349261
+  },
+  "tvl": 12022129,
+  "listed_age_days": 53.0,
+  "source": "adapter+config",
+  "module": "t3tris-finance/index.js"
+ },
+ {
+  "protocol": "T3tris Finance",
+  "slug": "t3tris-finance",
+  "category": "Onchain Capital Allocator",
+  "address": "0x3134e1ab2cc3487dbb39ce1e24f029469a08bbe3",
+  "target_chains": {
+   "arbitrum": 11349261
+  },
+  "tvl": 12022129,
+  "listed_age_days": 53.0,
+  "source": "adapter+config",
+  "module": "t3tris-finance/index.js"
+ },
+ {
+  "protocol": "Tori Finance",
+  "slug": "tori-finance",
+  "category": "Basis Trading",
+  "address": "0xd0580192e98ea6ceb9c7b6191ed2e27560911697",
+  "target_chains": {
+   "ethereum": 64123928
+  },
+  "tvl": 64122083,
+  "listed_age_days": 54.0,
+  "source": "adapter",
+  "module": "tori-finance/index.js"
+ },
+ {
+  "protocol": "Panoptic V2",
+  "slug": "panoptic-v2",
+  "category": "Options",
+  "address": "0x0000000000000adc9a108591e718f2aee963a2a7",
+  "target_chains": {
+   "ethereum": 1130346
+  },
+  "tvl": 1127174,
+  "listed_age_days": 58.4,
+  "source": "adapter",
+  "module": "panoptic-v2/index.js"
+ },
+ {
+  "protocol": "Panoptic V2",
+  "slug": "panoptic-v2",
+  "category": "Options",
+  "address": "0x0000000000000c51d0f8cf4bd9ade7191372a625",
+  "target_chains": {
+   "ethereum": 1130346
+  },
+  "tvl": 1127174,
+  "listed_age_days": 58.4,
+  "source": "adapter",
+  "module": "panoptic-v2/index.js"
+ }
+]

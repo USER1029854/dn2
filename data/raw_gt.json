@@ -1,0 +1,1456 @@
+[
+ {
+  "chain": "arbitrum",
+  "address": "0xdbb7d49160339254d1a37db30f5a9a2957d36249",
+  "symbol": "KJ",
+  "max_reserve": 2220414921.0936,
+  "best_quote_major": true,
+  "best_quote_sym": "USDC",
+  "earliest_created": "2026-08-15T21:45:26Z",
+  "price_usd": "1.04068581308412",
+  "fdv_usd": "3429093804.35867",
+  "pools": [
+   {
+    "name": "KJ / USDC",
+    "reserve": 2220414921.0936,
+    "quote": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+    "quote_major": true,
+    "dex": "uniswap-v4-arbitrum",
+    "created": "2026-08-15T21:45:26Z"
+   },
+   {
+    "name": "KJ / ETH",
+    "reserve": 10925080.1386,
+    "quote": "0x0000000000000000000000000000000000000000",
+    "quote_major": false,
+    "dex": "uniswap-v4-arbitrum",
+    "created": "2026-08-15T21:45:26Z"
+   }
+  ],
+  "dexes": [
+   "uniswap-v4-arbitrum"
+  ],
+  "age_days": 1.25,
+  "n_pools": 2
+ },
+ {
+  "chain": "arbitrum",
+  "address": "0xe3cf50a0f08504e19df4c993788ce958517bf15e",
+  "symbol": "HL",
+  "max_reserve": 1739105237.5855,
+  "best_quote_major": true,
+  "best_quote_sym": "USDC",
+  "earliest_created": "2026-08-15T21:45:26Z",
+  "price_usd": "1993.60885461447",
+  "fdv_usd": "2932992023.76806",
+  "pools": [
+   {
+    "name": "HL / USDC",
+    "reserve": 1739105237.5855,
+    "quote": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+    "quote_major": true,
+    "dex": "uniswap-v4-arbitrum",
+    "created": "2026-08-15T21:45:26Z"
+   },
+   {
+    "name": "HL / ETH",
+    "reserve": 8238932.604,
+    "quote": "0x0000000000000000000000000000000000000000",
+    "quote_major": false,
+    "dex": "uniswap-v4-arbitrum",
+    "created": "2026-08-15T21:45:26Z"
+   }
+  ],
+  "dexes": [
+   "uniswap-v4-arbitrum"
+  ],
+  "age_days": 1.25,
+  "n_pools": 2
+ },
+ {
+  "chain": "bsc",
+  "address": "0x277add739c6e0477616948357af9e79fe1ec9b80",
+  "symbol": "AEON",
+  "max_reserve": 1578450.5675,
+  "best_quote_major": true,
+  "best_quote_sym": "USDT",
+  "earliest_created": "2026-07-26T07:09:32Z",
+  "price_usd": "0.0767693230750083",
+  "fdv_usd": "76756134.7199716",
+  "pools": [
+   {
+    "name": "AEON / USDT 0.007%",
+    "reserve": 1578450.5675,
+    "quote": "0x55d398326f99059ff775485246999027b3197955",
+    "quote_major": true,
+    "dex": "pancakeswap-infinity-clmm",
+    "created": "2026-07-26T07:09:32Z"
+   }
+  ],
+  "dexes": [
+   "pancakeswap-infinity-clmm"
+  ],
+  "age_days": 21.86,
+  "n_pools": 1
+ },
+ {
+  "chain": "bsc",
+  "address": "0xeec6574eabba52bac3f0277f2cd5ac7e67197886",
+  "symbol": "KII",
+  "max_reserve": 1291667.7728,
+  "best_quote_major": true,
+  "best_quote_sym": "USDT",
+  "earliest_created": "2026-08-13T06:27:35Z",
+  "price_usd": "0.0673724617371978",
+  "fdv_usd": "12836692.5863799",
+  "pools": [
+   {
+    "name": "KII / USDT 0.007%",
+    "reserve": 1291667.7728,
+    "quote": "0x55d398326f99059ff775485246999027b3197955",
+    "quote_major": true,
+    "dex": "pancakeswap-infinity-clmm",
+    "created": "2026-08-13T06:27:35Z"
+   },
+   {
+    "name": "KII / USDT 0.05%",
+    "reserve": 8808.4755,
+    "quote": "0x55d398326f99059ff775485246999027b3197955",
+    "quote_major": true,
+    "dex": "pancakeswap-v3-bsc",
+    "created": "2026-08-15T01:56:25Z"
+   }
+  ],
+  "dexes": [
+   "pancakeswap-infinity-clmm",
+   "pancakeswap-v3-bsc"
+  ],
+  "age_days": 3.89,
+  "n_pools": 2
+ },
+ {
+  "chain": "ethereum",
+  "address": "0xe76c5b78f93909d34404e9eb4c1f19e7582a5de1",
+  "symbol": "H",
+  "max_reserve": 1277014.2311,
+  "best_quote_major": true,
+  "best_quote_sym": "USDT",
+  "earliest_created": "2026-08-12T06:54:47Z",
+  "price_usd": "0.141013139974624",
+  "fdv_usd": "1408832738.0",
+  "pools": [
+   {
+    "name": "H / USDT 0.25%",
+    "reserve": 1277014.2311,
+    "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-12T06:54:47Z"
+   }
+  ],
+  "dexes": [
+   "uniswap-v4-ethereum"
+  ],
+  "age_days": 4.87,
+  "n_pools": 1
+ },
+ {
+  "chain": "bsc",
+  "address": "0x46ceefda28dd7207059ed19b0acdc026955bb15c",
+  "symbol": "GMEB",
+  "max_reserve": 1235833.3989,
+  "best_quote_major": true,
+  "best_quote_sym": "USDT",
+  "earliest_created": "2026-08-11T17:03:59Z",
+  "price_usd": "18.7248901918496",
+  "fdv_usd": "6079845.08413912",
+  "pools": [
+   {
+    "name": "GMEB / USDT 0.25%",
+    "reserve": 1235833.3989,
+    "quote": "0x55d398326f99059ff775485246999027b3197955",
+    "quote_major": true,
+    "dex": "pancakeswap-v3-bsc",
+    "created": "2026-08-11T17:03:59Z"
+   }
+  ],
+  "dexes": [
+   "pancakeswap-v3-bsc"
+  ],
+  "age_days": 5.45,
+  "n_pools": 1
+ },
+ {
+  "chain": "bsc",
+  "address": "0xbeea1d618e533a387d941f58a7d4c9b7bd377777",
+  "symbol": "\u725b\u6765",
+  "max_reserve": 1216433.0203,
+  "best_quote_major": true,
+  "best_quote_sym": "USDT",
+  "earliest_created": "2026-08-14T16:18:36Z",
+  "price_usd": "0.0427415401804345",
+  "fdv_usd": "42962136.0295495",
+  "pools": [
+   {
+    "name": "\u725b\u6765 / USDT 2.7%",
+    "reserve": -0.785884195569053,
+    "quote": "0x55d398326f99059ff775485246999027b3197955",
+    "quote_major": true,
+    "dex": "uniswap-v4-bsc",
+    "created": "2026-08-17T03:40:30Z"
+   },
+   {
+    "name": "\u725b\u6765 / USDT 0.482%",
+    "reserve": 2998.9467,
+    "quote": "0x55d398326f99059ff775485246999027b3197955",
+    "quote_major": true,
+    "dex": "uniswap-v4-bsc",
+    "created": "2026-08-17T03:37:21Z"
+   },
+   {
+    "name": "\u725b\u6765 / USDT 0.523%",
+    "reserve": 3000.2035,
+    "quote": "0x55d398326f99059ff775485246999027b3197955",
+    "quote_major": true,
+    "dex": "uniswap-v4-bsc",
+    "created": "2026-08-17T03:29:49Z"
+   },
+   {
+    "name": "\u725b\u6765 / USDT 1%",
+    "reserve": 1216433.0203,
+    "quote": "0x55d398326f99059ff775485246999027b3197955",
+    "quote_major": true,
+    "dex": "pancakeswap-v3-bsc",
+    "created": "2026-08-14T16:18:36Z"
+   }
+  ],
+  "dexes": [
+   "pancakeswap-v3-bsc",
+   "uniswap-v4-bsc"
+  ],
+  "age_days": 2.48,
+  "n_pools": 4
+ },
+ {
+  "chain": "base",
+  "address": "0x1a44233fae8d50f1aeb3a5d58dd426ff4814cb53",
+  "symbol": "QUID",
+  "max_reserve": 896592.8449,
+  "best_quote_major": true,
+  "best_quote_sym": "USDC",
+  "earliest_created": "2026-08-03T15:39:01Z",
+  "price_usd": "0.0728403874952039",
+  "fdv_usd": "72863113.3798147",
+  "pools": [
+   {
+    "name": "QUID / USDC 0.01%",
+    "reserve": 896592.8449,
+    "quote": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "quote_major": true,
+    "dex": "pancakeswap-v3-base",
+    "created": "2026-08-03T15:39:01Z"
+   },
+   {
+    "name": "QUID / USDC 0.05%",
+    "reserve": 105.3618,
+    "quote": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "quote_major": true,
+    "dex": "uniswap-v3-base",
+    "created": "2026-08-05T14:06:17Z"
+   }
+  ],
+  "dexes": [
+   "pancakeswap-v3-base",
+   "uniswap-v3-base"
+  ],
+  "age_days": 13.51,
+  "n_pools": 2
+ },
+ {
+  "chain": "bsc",
+  "address": "0xb0f09ea9ae0515c3551080d4a745c8115aa30e37",
+  "symbol": "DOS",
+  "max_reserve": 867189.1069,
+  "best_quote_major": true,
+  "best_quote_sym": "USDT",
+  "earliest_created": "2026-08-10T12:26:25Z",
+  "price_usd": "0.229975232747715",
+  "fdv_usd": "7832637.21997202",
+  "pools": [
+   {
+    "name": "DOS / USDT 0.01%",
+    "reserve": 867189.1069,
+    "quote": "0x55d398326f99059ff775485246999027b3197955",
+    "quote_major": true,
+    "dex": "pancakeswap-v3-bsc",
+    "created": "2026-08-10T12:26:25Z"
+   }
+  ],
+  "dexes": [
+   "pancakeswap-v3-bsc"
+  ],
+  "age_days": 6.64,
+  "n_pools": 1
+ },
+ {
+  "chain": "bsc",
+  "address": "0x46f2564e0fa8248d15125e7e54173cfbdef91be7",
+  "symbol": "GRVT",
+  "max_reserve": 762180.9723,
+  "best_quote_major": true,
+  "best_quote_sym": "USDT",
+  "earliest_created": "2026-07-29T06:59:40Z",
+  "price_usd": "0.290898118292857",
+  "fdv_usd": "3774222.32062389",
+  "pools": [
+   {
+    "name": "GRVT / USDT 0.007%",
+    "reserve": 762180.9723,
+    "quote": "0x55d398326f99059ff775485246999027b3197955",
+    "quote_major": true,
+    "dex": "pancakeswap-infinity-clmm",
+    "created": "2026-07-29T06:59:40Z"
+   }
+  ],
+  "dexes": [
+   "pancakeswap-infinity-clmm"
+  ],
+  "age_days": 18.87,
+  "n_pools": 1
+ },
+ {
+  "chain": "base",
+  "address": "0xb2000000000000000000004c27f6523082f41d01",
+  "symbol": "Basecat",
+  "max_reserve": 715845.4187,
+  "best_quote_major": true,
+  "best_quote_sym": "USDC",
+  "earliest_created": "2026-08-15T18:03:49Z",
+  "price_usd": "0.0130284213778116",
+  "fdv_usd": "13028421.38",
+  "pools": [
+   {
+    "name": "Basecat / ETH",
+    "reserve": 481786.653,
+    "quote": "0x0000000000000000000000000000000000000000",
+    "quote_major": false,
+    "dex": "uniswap-v4-base",
+    "created": "2026-08-15T18:03:49Z"
+   },
+   {
+    "name": "Basecat / USDC 4.9%",
+    "reserve": 715845.4187,
+    "quote": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "quote_major": true,
+    "dex": "uniswap-v4-base",
+    "created": "2026-08-15T18:37:33Z"
+   }
+  ],
+  "dexes": [
+   "uniswap-v4-base"
+  ],
+  "age_days": 1.41,
+  "n_pools": 2
+ },
+ {
+  "chain": "bsc",
+  "address": "0xfe189e97832da1573e4e4ff034f4ffc3a15c7777",
+  "symbol": "MarsCoin",
+  "max_reserve": 357497.225,
+  "best_quote_major": true,
+  "best_quote_sym": "USDT",
+  "earliest_created": "2026-07-28T14:34:42Z",
+  "price_usd": "0.0400076698491965",
+  "fdv_usd": "39992157.0738202",
+  "pools": [
+   {
+    "name": "MarsCoin / USDT 0.25%",
+    "reserve": 357497.225,
+    "quote": "0x55d398326f99059ff775485246999027b3197955",
+    "quote_major": true,
+    "dex": "pancakeswap-v3-bsc",
+    "created": "2026-07-30T07:47:36Z"
+   },
+   {
+    "name": "MarsCoin / USDT 1%",
+    "reserve": 272131.3089,
+    "quote": "0x55d398326f99059ff775485246999027b3197955",
+    "quote_major": true,
+    "dex": "pancakeswap-v3-bsc",
+    "created": "2026-07-28T14:34:42Z"
+   }
+  ],
+  "dexes": [
+   "pancakeswap-v3-bsc"
+  ],
+  "age_days": 19.55,
+  "n_pools": 2
+ },
+ {
+  "chain": "bsc",
+  "address": "0x21caef8a43163eea865baee23b9c2e327696a3bf",
+  "symbol": "XAUt",
+  "max_reserve": 320297.9602,
+  "best_quote_major": false,
+  "best_quote_sym": "CETS",
+  "earliest_created": "2026-08-06T04:23:36Z",
+  "price_usd": "4372.13465786883",
+  "fdv_usd": "57465386.4450951",
+  "pools": [
+   {
+    "name": "XAUt / CETS",
+    "reserve": 320297.9602,
+    "quote": "0xb0c2ab5af4028461ace3f6e1c33a4ee1404e7777",
+    "quote_major": false,
+    "dex": "pancakeswap_v2",
+    "created": "2026-08-06T04:23:36Z"
+   }
+  ],
+  "dexes": [
+   "pancakeswap_v2"
+  ],
+  "age_days": 10.97,
+  "n_pools": 1
+ },
+ {
+  "chain": "arbitrum",
+  "address": "0x91c95440403263f60f71a2cdc8d1a824b6fbde33",
+  "symbol": "ADAP",
+  "max_reserve": 313313.3384,
+  "best_quote_major": true,
+  "best_quote_sym": "USDT",
+  "earliest_created": "2026-08-16T09:48:28Z",
+  "price_usd": "0.0815944805897757",
+  "fdv_usd": "8159448.059",
+  "pools": [
+   {
+    "name": "ADAP / USDT",
+    "reserve": 313313.3384,
+    "quote": "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9",
+    "quote_major": true,
+    "dex": "sushiswap_arbitrum",
+    "created": "2026-08-16T09:48:28Z"
+   },
+   {
+    "name": "ADAP / USDT",
+    "reserve": 313313.3384,
+    "quote": "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9",
+    "quote_major": true,
+    "dex": "sushiswap_arbitrum",
+    "created": "2026-08-16T09:48:28Z"
+   }
+  ],
+  "dexes": [
+   "sushiswap_arbitrum"
+  ],
+  "age_days": 0.75,
+  "n_pools": 2
+ },
+ {
+  "chain": "bsc",
+  "address": "0x420a001c9b04d9feb68d4f251bedb76cbc8bffff",
+  "symbol": "BEHEMOTH",
+  "max_reserve": 216687.5135,
+  "best_quote_major": true,
+  "best_quote_sym": "WBNB",
+  "earliest_created": "2026-08-17T03:25:09Z",
+  "price_usd": "0.00555815354149292",
+  "fdv_usd": "5557230.745",
+  "pools": [
+   {
+    "name": "BEHEMOTH / WBNB",
+    "reserve": 216687.5135,
+    "quote": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+    "quote_major": true,
+    "dex": "pancakeswap_v2",
+    "created": "2026-08-17T03:25:09Z"
+   }
+  ],
+  "dexes": [
+   "pancakeswap_v2"
+  ],
+  "age_days": 0.02,
+  "n_pools": 1
+ },
+ {
+  "chain": "bsc",
+  "address": "0x684a1768c8d0098811017b7812c23978dd58c276",
+  "symbol": "Monkey",
+  "max_reserve": 211561.2946,
+  "best_quote_major": false,
+  "best_quote_sym": "XAUt",
+  "earliest_created": "2026-08-04T12:31:27Z",
+  "price_usd": "0.000000000000000000000000609393789351597",
+  "fdv_usd": "6093937894000000000000000000000000000000000000000000.0",
+  "pools": [
+   {
+    "name": "Monkey / XAUt",
+    "reserve": 211561.2946,
+    "quote": "0x21caef8a43163eea865baee23b9c2e327696a3bf",
+    "quote_major": false,
+    "dex": "pancakeswap_v2",
+    "created": "2026-08-04T12:31:27Z"
+   }
+  ],
+  "dexes": [
+   "pancakeswap_v2"
+  ],
+  "age_days": 12.64,
+  "n_pools": 1
+ },
+ {
+  "chain": "bsc",
+  "address": "0xe9bc5c6a86caa44fd7b469bf3cc7c563e4f77777",
+  "symbol": "Max",
+  "max_reserve": 172139.1509,
+  "best_quote_major": true,
+  "best_quote_sym": "WBNB",
+  "earliest_created": "2026-08-01T07:50:02Z",
+  "price_usd": "0.00242129069159925",
+  "fdv_usd": "2433988.987",
+  "pools": [
+   {
+    "name": "Max / WBNB",
+    "reserve": 172139.1509,
+    "quote": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+    "quote_major": true,
+    "dex": "pancakeswap_v2",
+    "created": "2026-08-01T07:50:02Z"
+   }
+  ],
+  "dexes": [
+   "pancakeswap_v2"
+  ],
+  "age_days": 15.83,
+  "n_pools": 1
+ },
+ {
+  "chain": "bsc",
+  "address": "0xede00776439f9c49c592e43eee34777a51847777",
+  "symbol": "utility",
+  "max_reserve": 160887.5844,
+  "best_quote_major": false,
+  "best_quote_sym": "GMEB",
+  "earliest_created": "2026-08-12T12:55:18Z",
+  "price_usd": "0.00172775118862341",
+  "fdv_usd": "1727751.189",
+  "pools": [
+   {
+    "name": "utility / GMEB",
+    "reserve": 160887.5844,
+    "quote": "0x46ceefda28dd7207059ed19b0acdc026955bb15c",
+    "quote_major": false,
+    "dex": "pancakeswap_v2",
+    "created": "2026-08-12T12:55:18Z"
+   }
+  ],
+  "dexes": [
+   "pancakeswap_v2"
+  ],
+  "age_days": 4.62,
+  "n_pools": 1
+ },
+ {
+  "chain": "bsc",
+  "address": "0x4e8fc9e5a6d2b9c6e7ca8b923661ca4e78087777",
+  "symbol": "\u5de8\u517dBEHEMOTH",
+  "max_reserve": 150081.9508,
+  "best_quote_major": true,
+  "best_quote_sym": "WBNB",
+  "earliest_created": "2026-08-15T08:57:20Z",
+  "price_usd": "0.00162413116016056",
+  "fdv_usd": "1614245.535",
+  "pools": [
+   {
+    "name": "\u5de8\u517dBEHEMOTH / WBNB",
+    "reserve": 150081.9508,
+    "quote": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+    "quote_major": true,
+    "dex": "pancakeswap_v2",
+    "created": "2026-08-15T08:57:20Z"
+   }
+  ],
+  "dexes": [
+   "pancakeswap_v2"
+  ],
+  "age_days": 1.78,
+  "n_pools": 1
+ },
+ {
+  "chain": "bsc",
+  "address": "0x0d5de709615e645ada40dc2b20e67db873c27777",
+  "symbol": "\u7334\u5b50\u5e01",
+  "max_reserve": 102727.7842,
+  "best_quote_major": false,
+  "best_quote_sym": "QQQB",
+  "earliest_created": "2026-08-15T16:11:27Z",
+  "price_usd": "0.000891803895774769",
+  "fdv_usd": "891803.8958",
+  "pools": [
+   {
+    "name": "\u7334\u5b50\u5e01 / QQQB",
+    "reserve": 102727.7842,
+    "quote": "0x205812cdbed920aff76c6580abd681a46d11efc7",
+    "quote_major": false,
+    "dex": "pancakeswap_v2",
+    "created": "2026-08-15T16:11:27Z"
+   }
+  ],
+  "dexes": [
+   "pancakeswap_v2"
+  ],
+  "age_days": 1.48,
+  "n_pools": 1
+ },
+ {
+  "chain": "arbitrum",
+  "address": "0xee54606c5a9cfb35354a44c3f76987517ed5e2d8",
+  "symbol": "LACAP",
+  "max_reserve": 102041.2141,
+  "best_quote_major": true,
+  "best_quote_sym": "USDT",
+  "earliest_created": "2026-08-15T09:09:09Z",
+  "price_usd": "0.0230302854037709",
+  "fdv_usd": "2303028.54",
+  "pools": [
+   {
+    "name": "LACAP / USDT",
+    "reserve": 102041.2141,
+    "quote": "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9",
+    "quote_major": true,
+    "dex": "sushiswap_arbitrum",
+    "created": "2026-08-15T09:09:09Z"
+   }
+  ],
+  "dexes": [
+   "sushiswap_arbitrum"
+  ],
+  "age_days": 1.78,
+  "n_pools": 1
+ },
+ {
+  "chain": "ethereum",
+  "address": "0x7987f03462200b3d8a072e02c89a8a41dcb124ee",
+  "symbol": "V4",
+  "max_reserve": 82947.7866,
+  "best_quote_major": false,
+  "best_quote_sym": "ETH",
+  "earliest_created": "2026-07-27T22:12:23Z",
+  "price_usd": "0.000527032068224661",
+  "fdv_usd": "526544.262916021",
+  "pools": [
+   {
+    "name": "V4 / USDC 4.856%",
+    "reserve": 5147.7286,
+    "quote": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T01:03:23Z"
+   },
+   {
+    "name": "V4 / ETH",
+    "reserve": 82947.7866,
+    "quote": "0x0000000000000000000000000000000000000000",
+    "quote_major": false,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-07-27T22:12:23Z"
+   }
+  ],
+  "dexes": [
+   "uniswap-v4-ethereum"
+  ],
+  "age_days": 20.23,
+  "n_pools": 2
+ },
+ {
+  "chain": "bsc",
+  "address": "0x745a7e16a9db30a1a284db31608e682b0fef657f",
+  "symbol": "\u7eca\u5012\u4f53",
+  "max_reserve": 77466.5492,
+  "best_quote_major": true,
+  "best_quote_sym": "WBNB",
+  "earliest_created": "2026-08-17T03:26:33Z",
+  "price_usd": "0.00000569480533831518",
+  "fdv_usd": "42711.040035",
+  "pools": [
+   {
+    "name": "\u7eca\u5012\u4f53 / WBNB",
+    "reserve": 77466.5492,
+    "quote": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+    "quote_major": true,
+    "dex": "pancakeswap_v2",
+    "created": "2026-08-17T03:26:33Z"
+   }
+  ],
+  "dexes": [
+   "pancakeswap_v2"
+  ],
+  "age_days": 0.01,
+  "n_pools": 1
+ },
+ {
+  "chain": "bsc",
+  "address": "0xf1969f437fe3c485468fb17b0d9861c24dcd7777",
+  "symbol": "bBroker",
+  "max_reserve": 77097.141,
+  "best_quote_major": false,
+  "best_quote_sym": "SPCXB",
+  "earliest_created": "2026-08-13T13:32:14Z",
+  "price_usd": "0.000360193339821715",
+  "fdv_usd": "360193.3398",
+  "pools": [
+   {
+    "name": "bBroker / SPCXB",
+    "reserve": 77097.141,
+    "quote": "0xbe9d156892e55e7154bcd3cb0fea677f9d3103e1",
+    "quote_major": false,
+    "dex": "pancakeswap_v2",
+    "created": "2026-08-13T13:32:14Z"
+   }
+  ],
+  "dexes": [
+   "pancakeswap_v2"
+  ],
+  "age_days": 3.59,
+  "n_pools": 1
+ },
+ {
+  "chain": "arbitrum",
+  "address": "0xd99cf84c628c949fa9ebb3d64c0c83681591fa17",
+  "symbol": "VAN",
+  "max_reserve": 70925.1732,
+  "best_quote_major": true,
+  "best_quote_sym": "USDT",
+  "earliest_created": "2026-08-16T12:59:50Z",
+  "price_usd": "0.00275201653040764",
+  "fdv_usd": "275201.653",
+  "pools": [
+   {
+    "name": "VAN / USDT",
+    "reserve": 70925.1732,
+    "quote": "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9",
+    "quote_major": true,
+    "dex": "sushiswap_arbitrum",
+    "created": "2026-08-16T12:59:50Z"
+   }
+  ],
+  "dexes": [
+   "sushiswap_arbitrum"
+  ],
+  "age_days": 0.62,
+  "n_pools": 1
+ },
+ {
+  "chain": "bsc",
+  "address": "0x425e3d9d9f48095cd69bfe1f258e9694cb3d9985",
+  "symbol": "BADC",
+  "max_reserve": 60961.2846,
+  "best_quote_major": true,
+  "best_quote_sym": "WBNB",
+  "earliest_created": "2026-08-17T03:34:33Z",
+  "price_usd": "0.000286527331188051",
+  "fdv_usd": "243566.5656",
+  "pools": [
+   {
+    "name": "BADC / WBNB",
+    "reserve": 60961.2846,
+    "quote": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+    "quote_major": true,
+    "dex": "pancakeswap_v2",
+    "created": "2026-08-17T03:34:33Z"
+   }
+  ],
+  "dexes": [
+   "pancakeswap_v2"
+  ],
+  "age_days": 0.01,
+  "n_pools": 1
+ },
+ {
+  "chain": "ethereum",
+  "address": "0x5c243a9b67c18c89bf4c912047c69cfd2dfd2a0d",
+  "symbol": "UPTOBER",
+  "max_reserve": 44798.6792,
+  "best_quote_major": true,
+  "best_quote_sym": "WETH",
+  "earliest_created": "2026-08-17T02:05:47Z",
+  "price_usd": "0.00333558128205898",
+  "fdv_usd": "56704.881794",
+  "pools": [
+   {
+    "name": "UPTOBER / WETH",
+    "reserve": 44798.6792,
+    "quote": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+    "quote_major": true,
+    "dex": "uniswap_v2",
+    "created": "2026-08-17T02:05:47Z"
+   }
+  ],
+  "dexes": [
+   "uniswap_v2"
+  ],
+  "age_days": 0.07,
+  "n_pools": 1
+ },
+ {
+  "chain": "base",
+  "address": "0x5a6a8023755cd13a157e5b3f841f28625dc32e43",
+  "symbol": "MEME",
+  "max_reserve": 42542.1077,
+  "best_quote_major": false,
+  "best_quote_sym": "wtCOIN",
+  "earliest_created": "2026-08-17T03:09:57Z",
+  "price_usd": "0.000100633046723641",
+  "fdv_usd": "100633.0467",
+  "pools": [
+   {
+    "name": "MEME / USDC 88.88%",
+    "reserve": 2.2781,
+    "quote": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "quote_major": true,
+    "dex": "uniswap-v4-base",
+    "created": "2026-08-17T03:30:47Z"
+   },
+   {
+    "name": "MEME / ETH 20%",
+    "reserve": 731.2675,
+    "quote": "0x0000000000000000000000000000000000000000",
+    "quote_major": false,
+    "dex": "uniswap-v4-base",
+    "created": "2026-08-17T03:19:35Z"
+   },
+   {
+    "name": "MEME / ETH 30%",
+    "reserve": 264.2601,
+    "quote": "0x0000000000000000000000000000000000000000",
+    "quote_major": false,
+    "dex": "uniswap-v4-base",
+    "created": "2026-08-17T03:17:23Z"
+   },
+   {
+    "name": "MEME / ETH 85.002%",
+    "reserve": 1.8984,
+    "quote": "0x0000000000000000000000000000000000000000",
+    "quote_major": false,
+    "dex": "uniswap-v4-base",
+    "created": "2026-08-17T03:15:39Z"
+   },
+   {
+    "name": "MEME / USDC 89%",
+    "reserve": 24.8694,
+    "quote": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "quote_major": true,
+    "dex": "uniswap-v4-base",
+    "created": "2026-08-17T03:13:01Z"
+   },
+   {
+    "name": "MEME / wtCOIN 0.3%",
+    "reserve": 42542.1077,
+    "quote": "0x5cda0e1ca4ce2af96315f7f8963c85399c172204",
+    "quote_major": false,
+    "dex": "uniswap-v4-base",
+    "created": "2026-08-17T03:09:57Z"
+   }
+  ],
+  "dexes": [
+   "uniswap-v4-base"
+  ],
+  "age_days": 0.03,
+  "n_pools": 6
+ },
+ {
+  "chain": "bsc",
+  "address": "0x831fac23ef0d9ed163c66b6b5e127f100adf4257",
+  "symbol": "PAN\ud83e\ude99",
+  "max_reserve": 40587.5651,
+  "best_quote_major": true,
+  "best_quote_sym": "WBNB",
+  "earliest_created": "2026-08-17T03:33:56Z",
+  "price_usd": "0.000144082034147101",
+  "fdv_usd": "144082.0341",
+  "pools": [
+   {
+    "name": "PAN\ud83e\ude99 / WBNB",
+    "reserve": 40587.5651,
+    "quote": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+    "quote_major": true,
+    "dex": "pancakeswap_v2",
+    "created": "2026-08-17T03:33:56Z"
+   }
+  ],
+  "dexes": [
+   "pancakeswap_v2"
+  ],
+  "age_days": 0.01,
+  "n_pools": 1
+ },
+ {
+  "chain": "ethereum",
+  "address": "0xfac361b42cd15974b2dba41773ada8c989b87cc7",
+  "symbol": "SIGNAL",
+  "max_reserve": 39845.5376,
+  "best_quote_major": false,
+  "best_quote_sym": "ETH",
+  "earliest_created": "2026-08-17T03:25:47Z",
+  "price_usd": "0.000472543827259399",
+  "fdv_usd": "60485.6098944",
+  "pools": [
+   {
+    "name": "SIGNAL / ETH",
+    "reserve": 39845.5376,
+    "quote": "0x0000000000000000000000000000000000000000",
+    "quote_major": false,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T03:25:47Z"
+   }
+  ],
+  "dexes": [
+   "uniswap-v4-ethereum"
+  ],
+  "age_days": 0.01,
+  "n_pools": 1
+ },
+ {
+  "chain": "bsc",
+  "address": "0x52fadbd204ae2eed612976ad46666d50d55907ea",
+  "symbol": "DOGEUS",
+  "max_reserve": 38630.9514,
+  "best_quote_major": true,
+  "best_quote_sym": "WBNB",
+  "earliest_created": "2026-08-17T03:29:48Z",
+  "price_usd": "0.0000025813089805187",
+  "fdv_usd": "24779.16173",
+  "pools": [
+   {
+    "name": "DOGEUS / WBNB",
+    "reserve": 38630.9514,
+    "quote": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+    "quote_major": true,
+    "dex": "pancakeswap_v2",
+    "created": "2026-08-17T03:29:48Z"
+   }
+  ],
+  "dexes": [
+   "pancakeswap_v2"
+  ],
+  "age_days": 0.01,
+  "n_pools": 1
+ },
+ {
+  "chain": "ethereum",
+  "address": "0x0d88ed6e74bbfd96b831231638b66c05571e824f",
+  "symbol": "AVT",
+  "max_reserve": 34762.3662,
+  "best_quote_major": true,
+  "best_quote_sym": "USDC",
+  "earliest_created": "2026-08-16T23:41:47Z",
+  "price_usd": "0.168390430746738",
+  "fdv_usd": "2162912.5463915",
+  "pools": [
+   {
+    "name": "AVT / USDT 6%",
+    "reserve": 5386.4566,
+    "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T03:10:11Z"
+   },
+   {
+    "name": "AVT / USDC 10.239%",
+    "reserve": 14525.4766,
+    "quote": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T03:04:59Z"
+   },
+   {
+    "name": "AVT / USDT 8.2%",
+    "reserve": 1031.2432,
+    "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T03:01:59Z"
+   },
+   {
+    "name": "AVT / USDT 7%",
+    "reserve": 638.2454,
+    "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T02:55:23Z"
+   },
+   {
+    "name": "AVT / USDC 10.233%",
+    "reserve": 114.6458,
+    "quote": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T02:53:47Z"
+   },
+   {
+    "name": "AVT / USDC 8.76%",
+    "reserve": 34.5511,
+    "quote": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T02:53:11Z"
+   },
+   {
+    "name": "AVT / USDT 7.1%",
+    "reserve": -60.9981005071547,
+    "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T02:50:11Z"
+   },
+   {
+    "name": "AVT / USDT 3%",
+    "reserve": 446.4355,
+    "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T02:49:35Z"
+   },
+   {
+    "name": "AVT / USDT 2%",
+    "reserve": -123.993820811828,
+    "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T02:45:47Z"
+   },
+   {
+    "name": "AVT / USDT 8.95%",
+    "reserve": 579.2049,
+    "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T02:45:23Z"
+   },
+   {
+    "name": "AVT / PZD 99.86%",
+    "reserve": 2064.5209,
+    "quote": "0xd23c8f3cbafa711e5b17d7522ab3c51b0f2cd9a2",
+    "quote_major": false,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T02:45:23Z"
+   },
+   {
+    "name": "AVT / USDT 8.3%",
+    "reserve": 1802.3505,
+    "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T02:40:11Z"
+   },
+   {
+    "name": "AVT / PZD 99.87%",
+    "reserve": 2346.6246,
+    "quote": "0xd23c8f3cbafa711e5b17d7522ab3c51b0f2cd9a2",
+    "quote_major": false,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T02:39:23Z"
+   },
+   {
+    "name": "AVT / PZD 99.88%",
+    "reserve": 1334.4627,
+    "quote": "0xd23c8f3cbafa711e5b17d7522ab3c51b0f2cd9a2",
+    "quote_major": false,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T02:36:59Z"
+   },
+   {
+    "name": "AVT / USDC 10.249%",
+    "reserve": 223.9923,
+    "quote": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T02:33:23Z"
+   },
+   {
+    "name": "AVT / USDT 9.6%",
+    "reserve": 79.1566,
+    "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T02:33:23Z"
+   },
+   {
+    "name": "AVT / PZD 99.89%",
+    "reserve": 1172.0617,
+    "quote": "0xd23c8f3cbafa711e5b17d7522ab3c51b0f2cd9a2",
+    "quote_major": false,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T02:32:23Z"
+   },
+   {
+    "name": "AVT / USDT 9.931%",
+    "reserve": 2938.8552,
+    "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T02:29:59Z"
+   },
+   {
+    "name": "AVT / USDC 10.245%",
+    "reserve": 34762.3662,
+    "quote": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T02:27:47Z"
+   },
+   {
+    "name": "AVT / USDT 8.4%",
+    "reserve": 775.6849,
+    "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T02:26:11Z"
+   },
+   {
+    "name": "AVT / USDT 9.7%",
+    "reserve": 774.2921,
+    "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T02:25:47Z"
+   },
+   {
+    "name": "AVT / USDT 9.3%",
+    "reserve": 678.0722,
+    "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T02:21:47Z"
+   },
+   {
+    "name": "AVT / PZD 99.9%",
+    "reserve": 432.1737,
+    "quote": "0xd23c8f3cbafa711e5b17d7522ab3c51b0f2cd9a2",
+    "quote_major": false,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T02:17:11Z"
+   },
+   {
+    "name": "AVT / USDT 8.5%",
+    "reserve": 1456.5427,
+    "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T02:15:23Z"
+   },
+   {
+    "name": "AVT / USDT 9.963%",
+    "reserve": -44.2919813750012,
+    "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T02:14:59Z"
+   },
+   {
+    "name": "AVT / USDT 7.5%",
+    "reserve": 109.6906,
+    "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T02:14:47Z"
+   },
+   {
+    "name": "AVT / USDT 7.7%",
+    "reserve": 323.3686,
+    "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T02:10:11Z"
+   },
+   {
+    "name": "AVT / USDC 8%",
+    "reserve": 236.3005,
+    "quote": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T02:08:35Z"
+   },
+   {
+    "name": "AVT / USDC 9.777%",
+    "reserve": 219.9986,
+    "quote": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T02:06:59Z"
+   },
+   {
+    "name": "AVT / USDT 8.8%",
+    "reserve": -1574.33876293531,
+    "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T02:02:11Z"
+   },
+   {
+    "name": "AVT / USDC 9.972%",
+    "reserve": 12.7193,
+    "quote": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T02:00:23Z"
+   },
+   {
+    "name": "AVT / USDC 10.253%",
+    "reserve": 8718.0682,
+    "quote": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T01:57:11Z"
+   },
+   {
+    "name": "AVT / USDC 10.252%",
+    "reserve": 16101.9339,
+    "quote": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T01:55:23Z"
+   },
+   {
+    "name": "AVT / USDC 8.3%",
+    "reserve": 695.7673,
+    "quote": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T01:53:59Z"
+   },
+   {
+    "name": "AVT / USDT 9.999%",
+    "reserve": 2676.3784,
+    "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T01:49:59Z"
+   },
+   {
+    "name": "AVT / USDT 19.99%",
+    "reserve": 182.8169,
+    "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T01:46:23Z"
+   },
+   {
+    "name": "AVT / USDT 8.9%",
+    "reserve": 1269.2769,
+    "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T01:45:59Z"
+   },
+   {
+    "name": "AVT / USDC 20.512%",
+    "reserve": 7307.5496,
+    "quote": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T01:35:59Z"
+   },
+   {
+    "name": "AVT / USDC 16%",
+    "reserve": 57.1421,
+    "quote": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T01:35:35Z"
+   },
+   {
+    "name": "AVT / USDT 9.8%",
+    "reserve": 2764.6545,
+    "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T01:33:59Z"
+   },
+   {
+    "name": "AVT / USDC 10.24%",
+    "reserve": 1306.1061,
+    "quote": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-17T00:17:47Z"
+   },
+   {
+    "name": "AVT / USDC 10.231%",
+    "reserve": 11.5803,
+    "quote": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-16T23:55:47Z"
+   },
+   {
+    "name": "AVT / USDC 10.23%",
+    "reserve": 20.1231,
+    "quote": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-16T23:46:47Z"
+   },
+   {
+    "name": "AVT / USDT 3.33%",
+    "reserve": 29.0457,
+    "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "quote_major": true,
+    "dex": "uniswap-v4-ethereum",
+    "created": "2026-08-16T23:41:47Z"
+   }
+  ],
+  "dexes": [
+   "uniswap-v4-ethereum"
+  ],
+  "age_days": 0.17,
+  "n_pools": 44
+ },
+ {
+  "chain": "base",
+  "address": "0xb200000000000000000000245f3eec9cb5522f01",
+  "symbol": "DINO",
+  "max_reserve": 29258.8644,
+  "best_quote_major": false,
+  "best_quote_sym": "ETH",
+  "earliest_created": "2026-07-29T18:40:47Z",
+  "price_usd": "0.00012362464376905",
+  "fdv_usd": "123624.6438",
+  "pools": [
+   {
+    "name": "DINO / ETH",
+    "reserve": 29258.8644,
+    "quote": "0x0000000000000000000000000000000000000000",
+    "quote_major": false,
+    "dex": "uniswap-v4-base",
+    "created": "2026-07-29T18:40:47Z"
+   }
+  ],
+  "dexes": [
+   "uniswap-v4-base"
+  ],
+  "age_days": 18.38,
+  "n_pools": 1
+ },
+ {
+  "chain": "bsc",
+  "address": "0x42fa14c683b86994653d124c632d40b3c6bc7777",
+  "symbol": "\u5c0f\u5218\u9e2d",
+  "max_reserve": 27270.2933,
+  "best_quote_major": true,
+  "best_quote_sym": "WBNB",
+  "earliest_created": "2026-08-17T03:35:49Z",
+  "price_usd": "0.0000636734898266237",
+  "fdv_usd": "81628.29864",
+  "pools": [
+   {
+    "name": "\u5c0f\u5218\u9e2d / USDT 5%",
+    "reserve": 34.7243,
+    "quote": "0x55d398326f99059ff775485246999027b3197955",
+    "quote_major": true,
+    "dex": "uniswap-v4-bsc",
+    "created": "2026-08-17T03:39:43Z"
+   },
+   {
+    "name": "\u5c0f\u5218\u9e2d / USDT 6.982%",
+    "reserve": 13.9568,
+    "quote": "0x55d398326f99059ff775485246999027b3197955",
+    "quote_major": true,
+    "dex": "uniswap-v4-bsc",
+    "created": "2026-08-17T03:39:18Z"
+   },
+   {
+    "name": "\u5c0f\u5218\u9e2d / WBNB",
+    "reserve": 27270.2933,
+    "quote": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+    "quote_major": true,
+    "dex": "pancakeswap_v2",
+    "created": "2026-08-17T03:35:49Z"
+   }
+  ],
+  "dexes": [
+   "pancakeswap_v2",
+   "uniswap-v4-bsc"
+  ],
+  "age_days": 0.01,
+  "n_pools": 3
+ },
+ {
+  "chain": "ethereum",
+  "address": "0x3cdb41027d61c413e064e84d9c21812b6ef004f1",
+  "symbol": "Prometheus",
+  "max_reserve": 26377.0781,
+  "best_quote_major": true,
+  "best_quote_sym": "WETH",
+  "earliest_created": "2026-08-09T13:37:59Z",
+  "price_usd": "0.00189261118245201",
+  "fdv_usd": "189261.1182",
+  "pools": [
+   {
+    "name": "Prometheus / WETH",
+    "reserve": 26377.0781,
+    "quote": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+    "quote_major": true,
+    "dex": "uniswap_v2",
+    "created": "2026-08-09T13:37:59Z"
+   }
+  ],
+  "dexes": [
+   "uniswap_v2"
+  ],
+  "age_days": 7.59,
+  "n_pools": 1
+ },
+ {
+  "chain": "bsc",
+  "address": "0x5f287b36ab1e4ce4bfbc16c947f53df33cca6811",
+  "symbol": "GPT",
+  "max_reserve": 24993.6904,
+  "best_quote_major": true,
+  "best_quote_sym": "WBNB",
+  "earliest_created": "2026-08-17T03:20:25Z",
+  "price_usd": "0.0000814771376816681",
+  "fdv_usd": "80408.60129",
+  "pools": [
+   {
+    "name": "GPT / WBNB",
+    "reserve": 24993.6904,
+    "quote": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+    "quote_major": true,
+    "dex": "pancakeswap_v2",
+    "created": "2026-08-17T03:20:25Z"
+   }
+  ],
+  "dexes": [
+   "pancakeswap_v2"
+  ],
+  "age_days": 0.02,
+  "n_pools": 1
+ },
+ {
+  "chain": "bsc",
+  "address": "0xdbf2e198b0e1afb51483ced24979e8f94e06dc4e",
+  "symbol": "SKYAI",
+  "max_reserve": 24288.9608,
+  "best_quote_major": true,
+  "best_quote_sym": "WBNB",
+  "earliest_created": "2026-08-17T03:36:23Z",
+  "price_usd": "0.0000121868171913442",
+  "fdv_usd": "2365572429.99998",
+  "pools": [
+   {
+    "name": "SKYAI / WBNB",
+    "reserve": 24288.9608,
+    "quote": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+    "quote_major": true,
+    "dex": "pancakeswap_v2",
+    "created": "2026-08-17T03:36:23Z"
+   }
+  ],
+  "dexes": [
+   "pancakeswap_v2"
+  ],
+  "age_days": 0.01,
+  "n_pools": 1
+ }
+]

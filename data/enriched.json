@@ -1,0 +1,8768 @@
+{
+ "ethereum:0x5c243a9b67c18c89bf4c912047c69cfd2dfd2a0d": {
+  "chain": "ethereum",
+  "address": "0x5c243a9b67c18c89bf4c912047c69cfd2dfd2a0d",
+  "source": "gt",
+  "creation": {
+   "creator": "0x83231381ce9dd902966f6f195e0c4f413b0f1a63",
+   "ts": "1786931723",
+   "block": "25771647",
+   "factory": ""
+  },
+  "feats": {
+   "verified": true,
+   "name": "UPTOBER",
+   "proxy": false,
+   "impl": null,
+   "compiler": "v0.8.20+commit.a1b79de6",
+   "custom_verbs": [
+    "issue",
+    "supply"
+   ],
+   "nonstd_funcs": [],
+   "is_bare": true,
+   "src_hash": "b16c579b1707bfda",
+   "src_len": 17782
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.52,
+  "_complete": true,
+  "gt": {
+   "chain": "ethereum",
+   "address": "0x5c243a9b67c18c89bf4c912047c69cfd2dfd2a0d",
+   "symbol": "UPTOBER",
+   "max_reserve": 44798.6792,
+   "best_quote_major": true,
+   "best_quote_sym": "WETH",
+   "earliest_created": "2026-08-17T02:05:47Z",
+   "price_usd": "0.00333558128205898",
+   "fdv_usd": "56704.881794",
+   "pools": [
+    {
+     "name": "UPTOBER / WETH",
+     "reserve": 44798.6792,
+     "quote": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+     "quote_major": true,
+     "dex": "uniswap_v2",
+     "created": "2026-08-17T02:05:47Z"
+    }
+   ],
+   "dexes": [
+    "uniswap_v2"
+   ],
+   "age_days": 0.07,
+   "n_pools": 1
+  },
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "ethereum:0xe76c5b78f93909d34404e9eb4c1f19e7582a5de1": {
+  "chain": "ethereum",
+  "address": "0xe76c5b78f93909d34404e9eb4c1f19e7582a5de1",
+  "source": "gt",
+  "creation": {
+   "creator": "0x04a15e0850e534751a16c2b67e137e31bcef8e0f",
+   "ts": "1781107379",
+   "block": "25288117",
+   "factory": ""
+  },
+  "feats": {
+   "verified": true,
+   "name": "TransparentUpgradeableProxy",
+   "proxy": true,
+   "impl": "0x85d0b85f290ba575c50a6be38f24f9e99f94e7d3",
+   "compiler": "v0.8.28+commit.7893614a",
+   "custom_verbs": [
+    "convert",
+    "issue",
+    "lock",
+    "supply"
+   ],
+   "nonstd_funcs": [
+    "initialize"
+   ],
+   "is_bare": false,
+   "src_hash": "ec8a2269faa26e64",
+   "src_len": 37969,
+   "impl_name": "HToken",
+   "impl_verified": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "18697450000000000000"
+  },
+  "native_price": 1901.52,
+  "_complete": true,
+  "gt": {
+   "chain": "ethereum",
+   "address": "0xe76c5b78f93909d34404e9eb4c1f19e7582a5de1",
+   "symbol": "H",
+   "max_reserve": 1277014.2311,
+   "best_quote_major": true,
+   "best_quote_sym": "USDT",
+   "earliest_created": "2026-08-12T06:54:47Z",
+   "price_usd": "0.141013139974624",
+   "fdv_usd": "1408832738.0",
+   "pools": [
+    {
+     "name": "H / USDT 0.25%",
+     "reserve": 1277014.2311,
+     "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-12T06:54:47Z"
+    }
+   ],
+   "dexes": [
+    "uniswap-v4-ethereum"
+   ],
+   "age_days": 4.87,
+   "n_pools": 1
+  },
+  "holdings": {
+   "top": [
+    {
+     "sym": "H",
+     "amt": 46519.3078,
+     "usd": 10117
+    }
+   ],
+   "holdings_usd": 10117,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 2,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "ethereum:0xfac361b42cd15974b2dba41773ada8c989b87cc7": {
+  "chain": "ethereum",
+  "address": "0xfac361b42cd15974b2dba41773ada8c989b87cc7",
+  "source": "gt",
+  "creation": {
+   "creator": "0x56d1afc9bd22e4173471d1b4327d8b1a95a31b38",
+   "ts": "1786935839",
+   "block": "25771990",
+   "factory": ""
+  },
+  "feats": {
+   "verified": true,
+   "name": "ClearingSignalToken",
+   "proxy": false,
+   "impl": null,
+   "compiler": "v0.8.26+commit.8a97fa7a",
+   "custom_verbs": [
+    "accrue",
+    "claim",
+    "convert",
+    "flash",
+    "issue",
+    "lock",
+    "principal",
+    "settle",
+    "supply",
+    "swap",
+    "unlock",
+    "withdraw",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "fixed_supply"
+   ],
+   "is_bare": false,
+   "src_hash": "241677c23ee39451",
+   "src_len": 390168
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.52,
+  "_complete": true,
+  "gt": {
+   "chain": "ethereum",
+   "address": "0xfac361b42cd15974b2dba41773ada8c989b87cc7",
+   "symbol": "SIGNAL",
+   "max_reserve": 39845.5376,
+   "best_quote_major": false,
+   "best_quote_sym": "ETH",
+   "earliest_created": "2026-08-17T03:25:47Z",
+   "price_usd": "0.000472543827259399",
+   "fdv_usd": "60485.6098944",
+   "pools": [
+    {
+     "name": "SIGNAL / ETH",
+     "reserve": 39845.5376,
+     "quote": "0x0000000000000000000000000000000000000000",
+     "quote_major": false,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T03:25:47Z"
+    }
+   ],
+   "dexes": [
+    "uniswap-v4-ethereum"
+   ],
+   "age_days": 0.01,
+   "n_pools": 1
+  },
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "ethereum:0x0d88ed6e74bbfd96b831231638b66c05571e824f": {
+  "chain": "ethereum",
+  "address": "0x0d88ed6e74bbfd96b831231638b66c05571e824f",
+  "source": "gt",
+  "creation": {
+   "creator": "0x89826e7d8f1202a473a49ba149b57b66bd9885b3",
+   "ts": "1504470735",
+   "block": "4235140",
+   "factory": "0x8b7b6c61238088593bf75eec8fbf58d0a615d30c"
+  },
+  "feats": {
+   "verified": true,
+   "name": "DSToken",
+   "proxy": false,
+   "impl": null,
+   "compiler": "v0.4.11+commit.68ef5810",
+   "custom_verbs": [
+    "supply"
+   ],
+   "nonstd_funcs": [
+    "authority",
+    "pull",
+    "push",
+    "setauthority",
+    "setname",
+    "setowner",
+    "start",
+    "stop",
+    "stopped"
+   ],
+   "is_bare": false,
+   "src_hash": "0deeb405d4f899d7",
+   "src_len": 10358
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "5171494333280000000000"
+  },
+  "native_price": 1901.52,
+  "_complete": true,
+  "gt": {
+   "chain": "ethereum",
+   "address": "0x0d88ed6e74bbfd96b831231638b66c05571e824f",
+   "symbol": "AVT",
+   "max_reserve": 34762.3662,
+   "best_quote_major": true,
+   "best_quote_sym": "USDC",
+   "earliest_created": "2026-08-16T23:41:47Z",
+   "price_usd": "0.168390430746738",
+   "fdv_usd": "2162912.5463915",
+   "pools": [
+    {
+     "name": "AVT / USDT 6%",
+     "reserve": 5386.4566,
+     "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T03:10:11Z"
+    },
+    {
+     "name": "AVT / USDC 10.239%",
+     "reserve": 14525.4766,
+     "quote": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T03:04:59Z"
+    },
+    {
+     "name": "AVT / USDT 8.2%",
+     "reserve": 1031.2432,
+     "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T03:01:59Z"
+    },
+    {
+     "name": "AVT / USDT 7%",
+     "reserve": 638.2454,
+     "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T02:55:23Z"
+    },
+    {
+     "name": "AVT / USDC 10.233%",
+     "reserve": 114.6458,
+     "quote": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T02:53:47Z"
+    },
+    {
+     "name": "AVT / USDC 8.76%",
+     "reserve": 34.5511,
+     "quote": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T02:53:11Z"
+    },
+    {
+     "name": "AVT / USDT 7.1%",
+     "reserve": -60.9981005071547,
+     "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T02:50:11Z"
+    },
+    {
+     "name": "AVT / USDT 3%",
+     "reserve": 446.4355,
+     "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T02:49:35Z"
+    },
+    {
+     "name": "AVT / USDT 2%",
+     "reserve": -123.993820811828,
+     "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T02:45:47Z"
+    },
+    {
+     "name": "AVT / USDT 8.95%",
+     "reserve": 579.2049,
+     "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T02:45:23Z"
+    },
+    {
+     "name": "AVT / PZD 99.86%",
+     "reserve": 2064.5209,
+     "quote": "0xd23c8f3cbafa711e5b17d7522ab3c51b0f2cd9a2",
+     "quote_major": false,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T02:45:23Z"
+    },
+    {
+     "name": "AVT / USDT 8.3%",
+     "reserve": 1802.3505,
+     "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T02:40:11Z"
+    },
+    {
+     "name": "AVT / PZD 99.87%",
+     "reserve": 2346.6246,
+     "quote": "0xd23c8f3cbafa711e5b17d7522ab3c51b0f2cd9a2",
+     "quote_major": false,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T02:39:23Z"
+    },
+    {
+     "name": "AVT / PZD 99.88%",
+     "reserve": 1334.4627,
+     "quote": "0xd23c8f3cbafa711e5b17d7522ab3c51b0f2cd9a2",
+     "quote_major": false,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T02:36:59Z"
+    },
+    {
+     "name": "AVT / USDC 10.249%",
+     "reserve": 223.9923,
+     "quote": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T02:33:23Z"
+    },
+    {
+     "name": "AVT / USDT 9.6%",
+     "reserve": 79.1566,
+     "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T02:33:23Z"
+    },
+    {
+     "name": "AVT / PZD 99.89%",
+     "reserve": 1172.0617,
+     "quote": "0xd23c8f3cbafa711e5b17d7522ab3c51b0f2cd9a2",
+     "quote_major": false,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T02:32:23Z"
+    },
+    {
+     "name": "AVT / USDT 9.931%",
+     "reserve": 2938.8552,
+     "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T02:29:59Z"
+    },
+    {
+     "name": "AVT / USDC 10.245%",
+     "reserve": 34762.3662,
+     "quote": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T02:27:47Z"
+    },
+    {
+     "name": "AVT / USDT 8.4%",
+     "reserve": 775.6849,
+     "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T02:26:11Z"
+    },
+    {
+     "name": "AVT / USDT 9.7%",
+     "reserve": 774.2921,
+     "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T02:25:47Z"
+    },
+    {
+     "name": "AVT / USDT 9.3%",
+     "reserve": 678.0722,
+     "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T02:21:47Z"
+    },
+    {
+     "name": "AVT / PZD 99.9%",
+     "reserve": 432.1737,
+     "quote": "0xd23c8f3cbafa711e5b17d7522ab3c51b0f2cd9a2",
+     "quote_major": false,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T02:17:11Z"
+    },
+    {
+     "name": "AVT / USDT 8.5%",
+     "reserve": 1456.5427,
+     "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T02:15:23Z"
+    },
+    {
+     "name": "AVT / USDT 9.963%",
+     "reserve": -44.2919813750012,
+     "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T02:14:59Z"
+    },
+    {
+     "name": "AVT / USDT 7.5%",
+     "reserve": 109.6906,
+     "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T02:14:47Z"
+    },
+    {
+     "name": "AVT / USDT 7.7%",
+     "reserve": 323.3686,
+     "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T02:10:11Z"
+    },
+    {
+     "name": "AVT / USDC 8%",
+     "reserve": 236.3005,
+     "quote": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T02:08:35Z"
+    },
+    {
+     "name": "AVT / USDC 9.777%",
+     "reserve": 219.9986,
+     "quote": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T02:06:59Z"
+    },
+    {
+     "name": "AVT / USDT 8.8%",
+     "reserve": -1574.33876293531,
+     "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T02:02:11Z"
+    },
+    {
+     "name": "AVT / USDC 9.972%",
+     "reserve": 12.7193,
+     "quote": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T02:00:23Z"
+    },
+    {
+     "name": "AVT / USDC 10.253%",
+     "reserve": 8718.0682,
+     "quote": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T01:57:11Z"
+    },
+    {
+     "name": "AVT / USDC 10.252%",
+     "reserve": 16101.9339,
+     "quote": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T01:55:23Z"
+    },
+    {
+     "name": "AVT / USDC 8.3%",
+     "reserve": 695.7673,
+     "quote": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T01:53:59Z"
+    },
+    {
+     "name": "AVT / USDT 9.999%",
+     "reserve": 2676.3784,
+     "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T01:49:59Z"
+    },
+    {
+     "name": "AVT / USDT 19.99%",
+     "reserve": 182.8169,
+     "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T01:46:23Z"
+    },
+    {
+     "name": "AVT / USDT 8.9%",
+     "reserve": 1269.2769,
+     "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T01:45:59Z"
+    },
+    {
+     "name": "AVT / USDC 20.512%",
+     "reserve": 7307.5496,
+     "quote": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T01:35:59Z"
+    },
+    {
+     "name": "AVT / USDC 16%",
+     "reserve": 57.1421,
+     "quote": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T01:35:35Z"
+    },
+    {
+     "name": "AVT / USDT 9.8%",
+     "reserve": 2764.6545,
+     "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T01:33:59Z"
+    },
+    {
+     "name": "AVT / USDC 10.24%",
+     "reserve": 1306.1061,
+     "quote": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T00:17:47Z"
+    },
+    {
+     "name": "AVT / USDC 10.231%",
+     "reserve": 11.5803,
+     "quote": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-16T23:55:47Z"
+    },
+    {
+     "name": "AVT / USDC 10.23%",
+     "reserve": 20.1231,
+     "quote": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-16T23:46:47Z"
+    },
+    {
+     "name": "AVT / USDT 3.33%",
+     "reserve": 29.0457,
+     "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-16T23:41:47Z"
+    }
+   ],
+   "dexes": [
+    "uniswap-v4-ethereum"
+   ],
+   "age_days": 0.17,
+   "n_pools": 44
+  },
+  "holdings": {
+   "top": [
+    {
+     "sym": "AVT",
+     "amt": 5171.4943,
+     "usd": 2173
+    },
+    {
+     "sym": "SHIB",
+     "amt": 2262618.4034,
+     "usd": 10
+    },
+    {
+     "sym": "ASM",
+     "amt": 746.0352,
+     "usd": 5
+    },
+    {
+     "sym": "CTX",
+     "amt": 5.7257,
+     "usd": 2
+    },
+    {
+     "sym": "CLV",
+     "amt": 223.2074,
+     "usd": 1
+    },
+    {
+     "sym": "HEX",
+     "amt": 1.0,
+     "usd": 0
+    }
+   ],
+   "holdings_usd": 18,
+   "own_usd": 2173,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 26,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "ethereum:0x7987f03462200b3d8a072e02c89a8a41dcb124ee": {
+  "chain": "ethereum",
+  "address": "0x7987f03462200b3d8a072e02c89a8a41dcb124ee",
+  "source": "gt",
+  "creation": {
+   "creator": "0x2bb333d48dfaf1596d9036671d2e43168994249e",
+   "ts": "1785190343",
+   "block": "25627056",
+   "factory": "0x000000e200088d55c39a11f609e5f667729ad49b"
+  },
+  "feats": {
+   "verified": true,
+   "name": "UERC20",
+   "proxy": false,
+   "impl": null,
+   "compiler": "v0.8.28+commit.7893614a",
+   "custom_verbs": [
+    "convert",
+    "issue",
+    "lock",
+    "supply",
+    "swap",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "creator",
+    "graffiti",
+    "metadata",
+    "supportsinterface",
+    "tokenuri"
+   ],
+   "is_bare": false,
+   "src_hash": "ee4b440be7032e53",
+   "src_len": 148851
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.52,
+  "_complete": true,
+  "gt": {
+   "chain": "ethereum",
+   "address": "0x7987f03462200b3d8a072e02c89a8a41dcb124ee",
+   "symbol": "V4",
+   "max_reserve": 82947.7866,
+   "best_quote_major": false,
+   "best_quote_sym": "ETH",
+   "earliest_created": "2026-07-27T22:12:23Z",
+   "price_usd": "0.000527032068224661",
+   "fdv_usd": "526544.262916021",
+   "pools": [
+    {
+     "name": "V4 / USDC 4.856%",
+     "reserve": 5147.7286,
+     "quote": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+     "quote_major": true,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-08-17T01:03:23Z"
+    },
+    {
+     "name": "V4 / ETH",
+     "reserve": 82947.7866,
+     "quote": "0x0000000000000000000000000000000000000000",
+     "quote_major": false,
+     "dex": "uniswap-v4-ethereum",
+     "created": "2026-07-27T22:12:23Z"
+    }
+   ],
+   "dexes": [
+    "uniswap-v4-ethereum"
+   ],
+   "age_days": 20.23,
+   "n_pools": 2
+  },
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "ethereum:0x3cdb41027d61c413e064e84d9c21812b6ef004f1": {
+  "chain": "ethereum",
+  "address": "0x3cdb41027d61c413e064e84d9c21812b6ef004f1",
+  "source": "gt",
+  "creation": {
+   "creator": "0x29978382dabaf4e0a8f9da038aa27c8bc13dac31",
+   "ts": "1786280303",
+   "block": "25717572",
+   "factory": ""
+  },
+  "feats": {
+   "verified": true,
+   "name": "Prometheus",
+   "proxy": false,
+   "impl": null,
+   "compiler": "v0.8.23+commit.f704f362",
+   "custom_verbs": [
+    "lock",
+    "supply",
+    "swap"
+   ],
+   "nonstd_funcs": [
+    "_maxtaxswap",
+    "_maxtxamount",
+    "_maxwalletsize",
+    "_taxswapthreshold",
+    "addbots",
+    "delbots",
+    "isbot",
+    "manualsend",
+    "manualswap",
+    "opentrading",
+    "reducefee",
+    "removelimits",
+    "removetransfertax"
+   ],
+   "is_bare": false,
+   "src_hash": "af11f52e36be16d7",
+   "src_len": 12649
+  },
+  "bal": {
+   "native_wei": "51098893778652233",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "821426690773645"
+  },
+  "native_price": 1901.52,
+  "_complete": true,
+  "gt": {
+   "chain": "ethereum",
+   "address": "0x3cdb41027d61c413e064e84d9c21812b6ef004f1",
+   "symbol": "Prometheus",
+   "max_reserve": 26377.0781,
+   "best_quote_major": true,
+   "best_quote_sym": "WETH",
+   "earliest_created": "2026-08-09T13:37:59Z",
+   "price_usd": "0.00189261118245201",
+   "fdv_usd": "189261.1182",
+   "pools": [
+    {
+     "name": "Prometheus / WETH",
+     "reserve": 26377.0781,
+     "quote": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+     "quote_major": true,
+     "dex": "uniswap_v2",
+     "created": "2026-08-09T13:37:59Z"
+    }
+   ],
+   "dexes": [
+    "uniswap_v2"
+   ],
+   "age_days": 7.59,
+   "n_pools": 1
+  },
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0511,
+   "native_usd": 97,
+   "n_erc20": 2,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "ethereum:0xb5c50c5d5f038404f85970b7f5b7259c4ac0e198": {
+  "chain": "ethereum",
+  "address": "0xb5c50c5d5f038404f85970b7f5b7259c4ac0e198",
+  "source": "llama",
+  "creation": {
+   "creator": "0xf0d26d482785285e21b6d22f46719dbad2f7d87e",
+   "ts": "1777557575",
+   "block": "24993378",
+   "factory": ""
+  },
+  "feats": {
+   "verified": true,
+   "name": "Sera",
+   "proxy": false,
+   "impl": null,
+   "compiler": "v0.8.24+commit.e11b9ed9",
+   "custom_verbs": [
+    "compound",
+    "convert",
+    "deposit",
+    "distribut",
+    "issue",
+    "lock",
+    "payout",
+    "settle",
+    "supply",
+    "swap",
+    "vault",
+    "withdraw",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "batchmodifywhitelistedtokens",
+    "consumeintentuuid",
+    "default_admin_role",
+    "depositfund",
+    "depositfundwithpermit",
+    "emergencywithdraw",
+    "executeinstantwithdrawdualsig",
+    "executor_role",
+    "filledamount",
+    "getintentdigest",
+    "getroleadmin",
+    "grantrole",
+    "hasrole",
+    "isintentuuidused",
+    "isuuidexecuted",
+    "matchorders",
+    "max_expiration",
+    "pauser_role",
+    "renouncerole",
+    "rescuetoken",
+    "revokerole",
+    "setslippageshares",
+    "settleroutedleg",
+    "settreasury",
+    "settrustedrouter",
+    "slippageshares",
+    "supportsinterface",
+    "tokenconfigs",
+    "treasury",
+    "trustedrouter",
+    "vault",
+    "withdraw_delay_blocks",
+    "withdraw_expiration_blocks",
+    "withdrawrequests"
+   ],
+   "is_bare": false,
+   "src_hash": "f8199da71dc14195",
+   "src_len": 226022
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.52,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "Sera",
+    "slug": "sera",
+    "category": "Dexs",
+    "address": "0xb5c50c5d5f038404f85970b7f5b7259c4ac0e198",
+    "target_chains": {
+     "ethereum": 153637
+    },
+    "tvl": 153637,
+    "listed_age_days": 44.2,
+    "source": "adapter",
+    "module": "sera/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "ethereum:0x7fe802b891734db681b7353bff9e6c85ce0ab200": {
+  "chain": "ethereum",
+  "address": "0x7fe802b891734db681b7353bff9e6c85ce0ab200",
+  "source": "llama",
+  "creation": {
+   "creator": "0xb5ac95f643dbcc2ccfbaced200c654572e6f66b0",
+   "ts": "1769546423",
+   "block": "24328619",
+   "factory": ""
+  },
+  "feats": {
+   "verified": true,
+   "name": "RestrictedVaultFactory",
+   "proxy": false,
+   "impl": null,
+   "compiler": "v0.8.18+commit.87f61d96",
+   "custom_verbs": [
+    "convert",
+    "deposit",
+    "lock",
+    "settle",
+    "swap",
+    "vault",
+    "withdraw",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "acceptownership",
+    "adaptertypebytecode",
+    "addadaptertype",
+    "addvaulttype",
+    "createadapter",
+    "createvault",
+    "defaultdeposittolerance",
+    "deployedadapteraddrtoid",
+    "deployedadapterinfo",
+    "feebps",
+    "feereceiver",
+    "initializevault",
+    "nextadaptertypeid",
+    "nextdeployedadapterid",
+    "nextvaultid",
+    "nextvaulttypeid",
+    "pendingowner",
+    "positionmanager",
+    "revokeadaptertype",
+    "revokevaulttype",
+    "setdefaultdeposittolerance",
+    "setfeebps",
+    "setfeereceiver",
+    "vaultaddrtoid",
+    "vaultinfo",
+    "vaulttypebytecode",
+    "wasdeployedbyfactory"
+   ],
+   "is_bare": false,
+   "src_hash": "ad812d856d24cf61",
+   "src_len": 63348
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.52,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "Saffron Vaults",
+    "slug": "saffron-vaults",
+    "category": "Yield",
+    "address": "0x7fe802b891734db681b7353bff9e6c85ce0ab200",
+    "target_chains": {
+     "ethereum": 56276,
+     "arbitrum": 111303
+    },
+    "tvl": 453522,
+    "listed_age_days": 20.0,
+    "source": "adapter",
+    "module": "saffron-v2/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [
+    {
+     "sym": "HEX",
+     "amt": 1.0,
+     "usd": 0
+    }
+   ],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 1,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "ethereum:0xa5cdee01aa7a5e0620df5f27f26e552fdf7f5f20": {
+  "chain": "ethereum",
+  "address": "0xa5cdee01aa7a5e0620df5f27f26e552fdf7f5f20",
+  "source": "llama",
+  "creation": {
+   "creator": "0x8b975f5fd2afe9d61a916812a0d825e00af877d8",
+   "ts": "1782559295",
+   "block": "25408645",
+   "factory": ""
+  },
+  "feats": {
+   "verified": true,
+   "name": "VaultV2",
+   "proxy": false,
+   "impl": null,
+   "compiler": "v0.8.28+commit.7893614a",
+   "custom_verbs": [
+    "accrue",
+    "borrow",
+    "convert",
+    "deposit",
+    "distribut",
+    "flash",
+    "issue",
+    "lock",
+    "nav",
+    "redeem",
+    "supply",
+    "vault",
+    "vest",
+    "withdraw"
+   ],
+   "nonstd_funcs": [
+    "_totalassets",
+    "abdicate",
+    "abdicated",
+    "absolutecap",
+    "accrueinterest",
+    "accrueinterestview",
+    "adapterregistry",
+    "adapters",
+    "adapterslength",
+    "addadapter",
+    "allocate",
+    "allocation",
+    "asset",
+    "canreceiveassets",
+    "canreceiveshares",
+    "cansendassets",
+    "cansendshares",
+    "converttoassets",
+    "converttoshares",
+    "curator",
+    "deallocate",
+    "deallocateasync",
+    "decreaseabsolutecap",
+    "decreaserelativecap",
+    "decreasetimelock",
+    "deposit",
+    "executableat",
+    "firsttotalassets",
+    "increaseabsolutecap",
+    "increaserelativecap",
+    "increasetimelock",
+    "isadapter",
+    "isallocator",
+    "isoperator",
+    "issentinel",
+    "lastupdate",
+    "liquidityadapter",
+    "liquiditydata",
+    "managementfee",
+    "managementfeerecipient"
+   ],
+   "is_bare": false,
+   "src_hash": "5797f6fcd42e3434",
+   "src_len": 93733
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.52,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "Byzanlink RWA Markets",
+    "slug": "byzanlink-rwa-markets",
+    "category": "RWA",
+    "address": "0xa5cdee01aa7a5e0620df5f27f26e552fdf7f5f20",
+    "target_chains": {
+     "ethereum": 2070
+    },
+    "tvl": 1474073,
+    "listed_age_days": 39.4,
+    "source": "adapter",
+    "module": "byzanlink/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "ethereum:0x0000000000000adc9a108591e718f2aee963a2a7": {
+  "chain": "ethereum",
+  "address": "0x0000000000000adc9a108591e718f2aee963a2a7",
+  "source": "llama",
+  "creation": {
+   "creator": "0xcae438c8505be86b1a200d1c737a580170d5bf22",
+   "ts": "1780965347",
+   "block": "25276320",
+   "factory": "0x4844f1c953677d6e1331ede1c0619f986d819e7a"
+  },
+  "feats": {
+   "verified": true,
+   "name": "PanopticFactoryV3",
+   "proxy": false,
+   "impl": null,
+   "compiler": "v0.8.28+commit.7893614a",
+   "custom_verbs": [
+    "accrue",
+    "borrow",
+    "claim",
+    "collateral",
+    "compound",
+    "convert",
+    "deposit",
+    "distribut",
+    "flash",
+    "issue",
+    "leverage",
+    "liquidat",
+    "lock",
+    "oracle",
+    "payout",
+    "principal",
+    "rebase",
+    "recycle",
+    "redeem",
+    "reward",
+    "settle",
+    "strateg",
+    "stream",
+    "supply",
+    "swap",
+    "unlock",
+    "vault",
+    "withdraw",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "constructmetadata",
+    "deploynewpool",
+    "getapproved",
+    "getpanopticpool",
+    "isapprovedforall",
+    "minepooladdress",
+    "multicall",
+    "ownerof",
+    "safetransferfrom",
+    "setapprovalforall",
+    "supportsinterface",
+    "tokenuri"
+   ],
+   "is_bare": false,
+   "src_hash": "29fa9cc84cb80c96",
+   "src_len": 900625
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.52,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "Panoptic V2",
+    "slug": "panoptic-v2",
+    "category": "Options",
+    "address": "0x0000000000000adc9a108591e718f2aee963a2a7",
+    "target_chains": {
+     "ethereum": 1130346
+    },
+    "tvl": 1127174,
+    "listed_age_days": 58.4,
+    "source": "adapter",
+    "module": "panoptic-v2/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "ethereum:0x7c5f5a4bbd8fd63184577525326123b519429bdc": {
+  "chain": "ethereum",
+  "address": "0x7c5f5a4bbd8fd63184577525326123b519429bdc",
+  "source": "llama",
+  "creation": {
+   "creator": "0xb1b81ef25844044e17a7d14f90a78ecea7c356f8",
+   "ts": "1766094443",
+   "block": "24042264",
+   "factory": "0x4e59b44847b379578588920ca78fbf26c0b4956c"
+  },
+  "feats": {
+   "verified": true,
+   "name": "PositionManager",
+   "proxy": false,
+   "impl": null,
+   "compiler": "v0.8.26+commit.8a97fa7a",
+   "custom_verbs": [
+    "accrue",
+    "claim",
+    "convert",
+    "deposit",
+    "flash",
+    "issue",
+    "lock",
+    "principal",
+    "settle",
+    "supply",
+    "swap",
+    "unlock",
+    "withdraw",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "getapproved",
+    "getpoolandpositioninfo",
+    "getpositionliquidity",
+    "initializepool",
+    "isapprovedforall",
+    "modifyliquidities",
+    "modifyliquiditieswithoutunlock",
+    "msgsender",
+    "multicall",
+    "nexttokenid",
+    "ownerof",
+    "permit2",
+    "permitbatch",
+    "permitforall",
+    "poolkeys",
+    "poolmanager",
+    "positioninfo",
+    "revokenonce",
+    "safetransferfrom",
+    "setapprovalforall",
+    "subscribe",
+    "subscriber",
+    "supportsinterface",
+    "tokendescriptor",
+    "tokenuri",
+    "unlockcallback",
+    "unsubscribe",
+    "unsubscribegaslimit",
+    "weth9"
+   ],
+   "is_bare": false,
+   "src_hash": "e222f8ca82eedff8",
+   "src_len": 247204
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.52,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "UNCX Network V4",
+    "slug": "uncx-network-v4",
+    "category": "Token Locker",
+    "address": "0x7c5f5a4bbd8fd63184577525326123b519429bdc",
+    "target_chains": {
+     "base": 840308,
+     "arbitrum": 36692,
+     "bsc": 23822,
+     "ethereum": 1375898
+    },
+    "tvl": 2410154,
+    "listed_age_days": 45.0,
+    "source": "adapter",
+    "module": "unicrypt-v4/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [
+    {
+     "sym": "HEX",
+     "amt": 1.0,
+     "usd": 0
+    }
+   ],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 1,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "ethereum:0x27f6c8289550fce67f6b50bed1f519966afe5287": {
+  "chain": "ethereum",
+  "address": "0x27f6c8289550fce67f6b50bed1f519966afe5287",
+  "source": "llama",
+  "creation": {
+   "creator": "0xbf9d9b47b0eec1799e657edaf9df8274cc860560",
+   "ts": "1754053223",
+   "block": "23046391",
+   "factory": ""
+  },
+  "feats": {
+   "verified": true,
+   "name": "TransparentUpgradeableProxy",
+   "proxy": true,
+   "impl": "0x94321d80d3c5cdac63b75f723ae64ca7f94be547",
+   "compiler": "v0.8.10+commit.fc410830",
+   "custom_verbs": [
+    "convert",
+    "flash",
+    "issue",
+    "lock",
+    "nav",
+    "supply",
+    "swap",
+    "withdraw",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "admin",
+    "allowinitializepath",
+    "approvalrequired",
+    "ban",
+    "batchban",
+    "changeadmin",
+    "combineoptions",
+    "decimalconversionrate",
+    "endpoint",
+    "enforcedoptions",
+    "getban",
+    "implementation",
+    "initialize",
+    "isbanned",
+    "iscomposemsgsender",
+    "ispeer",
+    "listbanned",
+    "lzreceive",
+    "lzreceiveandrevert",
+    "lzreceivesimulate",
+    "msginspector",
+    "nextnonce",
+    "oapp",
+    "oappversion",
+    "oftversion",
+    "peers",
+    "precrime",
+    "proxiableuuid",
+    "quoteoft",
+    "quotesend",
+    "rescueerc20",
+    "revokeapproval",
+    "revokepermit",
+    "send",
+    "send_and_call",
+    "setdelegate",
+    "setenforcedoptions",
+    "setmsginspector",
+    "setpeer",
+    "setprecrime"
+   ],
+   "is_bare": false,
+   "src_hash": "2908a11caed7abe3",
+   "src_len": 30487,
+   "impl_name": "StableTokenV1OFT",
+   "impl_verified": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.52,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "wstGBP",
+    "slug": "wstgbp",
+    "category": "RWA",
+    "address": "0x27f6c8289550fce67f6b50bed1f519966afe5287",
+    "target_chains": {
+     "ethereum": 113871
+    },
+    "tvl": 113871,
+    "listed_age_days": 25.3,
+    "source": "adapter",
+    "module": "wstgbp/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [
+    {
+     "sym": "HEX",
+     "amt": 1.0,
+     "usd": 0
+    }
+   ],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 1,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "ethereum:0x8cda03e2004c35e07963fb792c6b7511dabee369": {
+  "chain": "ethereum",
+  "address": "0x8cda03e2004c35e07963fb792c6b7511dabee369",
+  "source": "llama",
+  "creation": {
+   "creator": "0x996ae88bbb88b1d0435ebbd08d620d6ebb9e4f96",
+   "ts": "1781172743",
+   "block": "25293539",
+   "factory": ""
+  },
+  "feats": {
+   "verified": true,
+   "name": "TransparentUpgradeableProxy",
+   "proxy": true,
+   "impl": "0x03e0116b73f493a6ab6c1a5066f30a11350b9cfb",
+   "compiler": "v0.8.35+commit.47b9dedd",
+   "custom_verbs": [
+    "convert",
+    "lock",
+    "strateg",
+    "swap",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "acceptdefaultadmintransfer",
+    "baseasset",
+    "begindefaultadmintransfer",
+    "bound_percentage_denominator",
+    "canceldefaultadmintransfer",
+    "changedefaultadmindelay",
+    "config_role",
+    "default_admin_role",
+    "defaultadmin",
+    "defaultadmindelay",
+    "defaultadmindelayincreasewait",
+    "getprice",
+    "getroleadmin",
+    "grantrole",
+    "hasrole",
+    "initialize",
+    "isstale",
+    "lastprice",
+    "lowerboundpercentage",
+    "max_min_update_interval",
+    "maxprice",
+    "maxstaleness",
+    "min_heartbeat",
+    "min_percentage",
+    "minprice",
+    "minupdateinterval",
+    "pendingdefaultadmin",
+    "pendingdefaultadmindelay",
+    "price_setter_role",
+    "pricedecimals",
+    "prices",
+    "quoteasset",
+    "renouncerole",
+    "revokerole",
+    "rollbackdefaultadmindelay",
+    "setlowerboundpercentage",
+    "setmaxprice",
+    "setmaxstaleness",
+    "setminprice",
+    "setminupdateinterval"
+   ],
+   "is_bare": false,
+   "src_hash": "484faae385813af6",
+   "src_len": 46405,
+   "impl_name": "PriceStorage",
+   "impl_verified": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.52,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "Vault Street primeUSD",
+    "slug": "vault-street-primeusd",
+    "category": "RWA",
+    "address": "0x8cda03e2004c35e07963fb792c6b7511dabee369",
+    "target_chains": {
+     "ethereum": 6365306
+    },
+    "tvl": 6365073,
+    "listed_age_days": 37.4,
+    "source": "adapter",
+    "module": "vaultstreet/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "ethereum:0x0000000000000c51d0f8cf4bd9ade7191372a625": {
+  "chain": "ethereum",
+  "address": "0x0000000000000c51d0f8cf4bd9ade7191372a625",
+  "source": "llama",
+  "creation": {
+   "creator": "0xcae438c8505be86b1a200d1c737a580170d5bf22",
+   "ts": "1780965215",
+   "block": "25276309",
+   "factory": "0x58e869256c69827eebd072fda3be8e130dfb35e7"
+  },
+  "feats": {
+   "verified": true,
+   "name": "PanopticFactoryV4",
+   "proxy": false,
+   "impl": null,
+   "compiler": "v0.8.28+commit.7893614a",
+   "custom_verbs": [
+    "accrue",
+    "borrow",
+    "claim",
+    "collateral",
+    "compound",
+    "convert",
+    "deposit",
+    "distribut",
+    "flash",
+    "issue",
+    "leverage",
+    "liquidat",
+    "lock",
+    "oracle",
+    "payout",
+    "principal",
+    "rebase",
+    "recycle",
+    "redeem",
+    "reward",
+    "settle",
+    "strateg",
+    "stream",
+    "supply",
+    "swap",
+    "unlock",
+    "vault",
+    "withdraw",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "constructmetadata",
+    "deploynewpool",
+    "getapproved",
+    "getpanopticpool",
+    "isapprovedforall",
+    "minepooladdress",
+    "multicall",
+    "ownerof",
+    "safetransferfrom",
+    "setapprovalforall",
+    "supportsinterface",
+    "tokenuri"
+   ],
+   "is_bare": false,
+   "src_hash": "5a115c5c65201d18",
+   "src_len": 913340
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.52,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "Panoptic V2",
+    "slug": "panoptic-v2",
+    "category": "Options",
+    "address": "0x0000000000000c51d0f8cf4bd9ade7191372a625",
+    "target_chains": {
+     "ethereum": 1130346
+    },
+    "tvl": 1127174,
+    "listed_age_days": 58.4,
+    "source": "adapter",
+    "module": "panoptic-v2/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "ethereum:0x57c3571f10767e49c9d7b60feb6c67804783b7ae": {
+  "chain": "ethereum",
+  "address": "0x57c3571f10767e49c9d7b60feb6c67804783b7ae",
+  "source": "llama",
+  "creation": {
+   "creator": "0xdeed2376ad1d9cc54e0cca449b1d7a96939120f9",
+   "ts": "1775859863",
+   "block": "24852292",
+   "factory": ""
+  },
+  "feats": {
+   "verified": true,
+   "name": "MaseerOne",
+   "proxy": false,
+   "impl": null,
+   "compiler": "v0.8.34+commit.80d5c536",
+   "custom_verbs": [
+    "claim",
+    "distribut",
+    "issue",
+    "lock",
+    "nav",
+    "oracle",
+    "redeem",
+    "settle",
+    "supply"
+   ],
+   "nonstd_funcs": [
+    "act",
+    "adm",
+    "burnable",
+    "burncost",
+    "canpass",
+    "capacity",
+    "cooldown",
+    "cop",
+    "exit",
+    "flo",
+    "gem",
+    "issue",
+    "mintable",
+    "mintcost",
+    "navprice",
+    "obligated",
+    "pip",
+    "redeem",
+    "redemptionaddr",
+    "redemptionamount",
+    "redemptioncount",
+    "redemptiondate",
+    "redemptions",
+    "settle",
+    "smelt",
+    "terms",
+    "totalpending",
+    "unsettled"
+   ],
+   "is_bare": false,
+   "src_hash": "232917795d2ea460",
+   "src_len": 22554
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.52,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "wstGBP",
+    "slug": "wstgbp",
+    "category": "RWA",
+    "address": "0x57c3571f10767e49c9d7b60feb6c67804783b7ae",
+    "target_chains": {
+     "ethereum": 113871
+    },
+    "tvl": 113871,
+    "listed_age_days": 25.3,
+    "source": "adapter",
+    "module": "wstgbp/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [
+    {
+     "sym": "TGBP",
+     "amt": 84071.6972,
+     "usd": 111815
+    }
+   ],
+   "holdings_usd": 111815,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 1,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "ethereum:0xc36442b4a4522e871399cd717abdd847ab11fe88": {
+  "chain": "ethereum",
+  "address": "0xc36442b4a4522e871399cd717abdd847ab11fe88",
+  "source": "llama",
+  "creation": {
+   "creator": "0x6c9fc64a53c1b71fb3f9af64d1ae3a4931a5f4e9",
+   "ts": "1620156913",
+   "block": "12369651",
+   "factory": ""
+  },
+  "feats": {
+   "verified": true,
+   "name": "NonfungiblePositionManager",
+   "proxy": true,
+   "impl": "0xc36442b4a4522e871399cd717abdd847ab11fe88",
+   "compiler": "v0.7.6+commit.7338295f",
+   "custom_verbs": [
+    "accrue",
+    "convert",
+    "deposit",
+    "flash",
+    "issue",
+    "lock",
+    "oracle",
+    "supply",
+    "swap",
+    "unlock",
+    "withdraw",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "baseuri",
+    "collect",
+    "createandinitializepoolifnecessary",
+    "decreaseliquidity",
+    "factory",
+    "getapproved",
+    "increaseliquidity",
+    "isapprovedforall",
+    "multicall",
+    "ownerof",
+    "permit_typehash",
+    "positions",
+    "refundeth",
+    "safetransferfrom",
+    "selfpermit",
+    "selfpermitallowed",
+    "selfpermitallowedifnecessary",
+    "selfpermitifnecessary",
+    "setapprovalforall",
+    "supportsinterface",
+    "sweeptoken",
+    "tokenbyindex",
+    "tokenofownerbyindex",
+    "tokenuri",
+    "uniswapv3mintcallback",
+    "unwrapweth9",
+    "weth9"
+   ],
+   "is_bare": false,
+   "src_hash": "069b7b79eb03d373",
+   "src_len": 185695,
+   "impl_name": "NonfungiblePositionManager",
+   "impl_verified": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.52,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "Saffron Vaults",
+    "slug": "saffron-vaults",
+    "category": "Yield",
+    "address": "0xc36442b4a4522e871399cd717abdd847ab11fe88",
+    "target_chains": {
+     "ethereum": 56276,
+     "arbitrum": 111303
+    },
+    "tvl": 453522,
+    "listed_age_days": 20.0,
+    "source": "adapter",
+    "module": "saffron-v2/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [
+    {
+     "sym": "KAIJU",
+     "amt": 52.2125,
+     "usd": 0
+    },
+    {
+     "sym": "STETH",
+     "amt": 0.0,
+     "usd": 0
+    }
+   ],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 193,
+   "n_nft_positions": 81,
+   "nft_syms": [
+    "$WORLDS",
+    "+amlwarning",
+    "M2M",
+    "Maverick Reward",
+    "UNI-V3-POS",
+    "Uniswap V3 Rewards"
+   ]
+  },
+  "_holdings_done": true
+ },
+ "ethereum:0x0000f07d2b5f1ddf3244b8780f972f306efd2888": {
+  "chain": "ethereum",
+  "address": "0x0000f07d2b5f1ddf3244b8780f972f306efd2888",
+  "source": "llama",
+  "creation": {
+   "creator": "0xc1d3bdf90a3a61281d31e9ae25e1153fb488c3ec",
+   "ts": "1777818827",
+   "block": "25015094",
+   "factory": "0x4e59b44847b379578588920ca78fbf26c0b4956c"
+  },
+  "feats": {
+   "verified": true,
+   "name": "SatoHook",
+   "proxy": false,
+   "impl": null,
+   "compiler": "v0.8.26+commit.8a97fa7a",
+   "custom_verbs": [
+    "accrue",
+    "bond",
+    "claim",
+    "convert",
+    "flash",
+    "issue",
+    "lock",
+    "principal",
+    "settle",
+    "supply",
+    "swap",
+    "unlock",
+    "withdraw",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "afteraddliquidity",
+    "afterdonate",
+    "afterinitialize",
+    "afterremoveliquidity",
+    "afterswap",
+    "beforeaddliquidity",
+    "beforedonate",
+    "beforeinitialize",
+    "beforeremoveliquidity",
+    "beforeswap",
+    "cooldown_blocks",
+    "curvereserveeth",
+    "entropy_blocks",
+    "eth_currency",
+    "ethcum",
+    "exhaustion_threshold_denominator",
+    "exhaustion_threshold_numerator",
+    "feesaccrued",
+    "genesis_block",
+    "genesis_hash",
+    "gethookpermissions",
+    "k_supply",
+    "lastbuyblock",
+    "max_buy_wei",
+    "philosophy",
+    "pool_fee",
+    "pool_manager",
+    "poolinitialized",
+    "s",
+    "sato_currency",
+    "sato_token",
+    "selfdeprecated",
+    "totalmintedfair"
+   ],
+   "is_bare": false,
+   "src_hash": "7e61231543aff761",
+   "src_len": 262992
+  },
+  "bal": {
+   "native_wei": "1232431510245881291417",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.52,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "SATO",
+    "slug": "sato",
+    "category": "Dexs",
+    "address": "0x0000f07d2b5f1ddf3244b8780f972f306efd2888",
+    "target_chains": {
+     "ethereum": 2140402
+    },
+    "tvl": 2140402,
+    "listed_age_days": 33.4,
+    "source": "adapter",
+    "module": "sato/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 1232.43151,
+   "native_usd": 2343493,
+   "n_erc20": 8,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "ethereum:0x7ea76108975ec0998b9bc2db04b4eca986400dd7": {
+  "chain": "ethereum",
+  "address": "0x7ea76108975ec0998b9bc2db04b4eca986400dd7",
+  "source": "llama",
+  "creation": {
+   "creator": "0x996ae88bbb88b1d0435ebbd08d620d6ebb9e4f96",
+   "ts": "1781172707",
+   "block": "25293536",
+   "factory": ""
+  },
+  "feats": {
+   "verified": true,
+   "name": "TransparentUpgradeableProxy",
+   "proxy": true,
+   "impl": "0xb0b01a72b6d32142bb6794a7033769f0e2fcf493",
+   "compiler": "v0.8.35+commit.47b9dedd",
+   "custom_verbs": [
+    "convert",
+    "issue",
+    "lock",
+    "oracle",
+    "strateg",
+    "supply",
+    "swap",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "acceptdefaultadmintransfer",
+    "begindefaultadmintransfer",
+    "burner_role",
+    "canceldefaultadmintransfer",
+    "changedefaultadmindelay",
+    "default_admin_role",
+    "defaultadmin",
+    "defaultadmindelay",
+    "defaultadmindelayincreasewait",
+    "getroleadmin",
+    "grantrole",
+    "guard_config_role",
+    "hasrole",
+    "initialize",
+    "minter_role",
+    "mintguard",
+    "pauser_role",
+    "pendingdefaultadmin",
+    "pendingdefaultadmindelay",
+    "renouncerole",
+    "revokerole",
+    "rollbackdefaultadmindelay",
+    "setmintguard",
+    "setwhitelist",
+    "supportsinterface",
+    "unpauser_role",
+    "whitelist",
+    "whitelist_config_role"
+   ],
+   "is_bare": false,
+   "src_hash": "9a395d3d2a0029a1",
+   "src_len": 46405,
+   "impl_name": "PermissionedToken",
+   "impl_verified": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.52,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "Vault Street primeUSD",
+    "slug": "vault-street-primeusd",
+    "category": "RWA",
+    "address": "0x7ea76108975ec0998b9bc2db04b4eca986400dd7",
+    "target_chains": {
+     "ethereum": 6365306
+    },
+    "tvl": 6365073,
+    "listed_age_days": 37.4,
+    "source": "adapter",
+    "module": "vaultstreet/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "ethereum:0x30529ac67d5ac5f33a4e7fe533149a567451f023": {
+  "chain": "ethereum",
+  "address": "0x30529ac67d5ac5f33a4e7fe533149a567451f023",
+  "source": "llama",
+  "creation": {
+   "creator": "0x90cf3e1fb9d1b35fad621649ca503ea13cf37163",
+   "ts": "1748201771",
+   "block": "22561956",
+   "factory": ""
+  },
+  "feats": {
+   "verified": true,
+   "name": "UniV4LiquidityLockerV2",
+   "proxy": false,
+   "impl": null,
+   "compiler": "v0.8.26+commit.8a97fa7a",
+   "custom_verbs": [
+    "accrue",
+    "claim",
+    "convert",
+    "flash",
+    "issue",
+    "lock",
+    "principal",
+    "settle",
+    "stake",
+    "supply",
+    "swap",
+    "unlock",
+    "withdraw",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "adminrescueeth",
+    "adminrescuetokens",
+    "auto_collect_account",
+    "baseextension",
+    "baseuri",
+    "blacklistedhooks",
+    "collect",
+    "collectfee",
+    "decreaseliquidity",
+    "eternal_lock",
+    "fee_addr_collect",
+    "fee_addr_lp",
+    "fee_denominator",
+    "flatfee",
+    "getapproved",
+    "getlockinfo",
+    "getuserlockat",
+    "getuserlockcount",
+    "isapprovedforall",
+    "islocked",
+    "lockfrommigration",
+    "locknftposition",
+    "locks",
+    "lpfee",
+    "migrate",
+    "migrator",
+    "native_eth",
+    "onerc721received",
+    "ownerof",
+    "permissionmode",
+    "poolmanager",
+    "positionmanager",
+    "relock",
+    "safetransferfrom",
+    "setapprovalforall",
+    "setbaseextension",
+    "setbaseuri",
+    "setcollectaddress",
+    "setfeeaddresses",
+    "setfees"
+   ],
+   "is_bare": false,
+   "src_hash": "947096267735fe04",
+   "src_len": 326001
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.52,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "UNCX Network V4",
+    "slug": "uncx-network-v4",
+    "category": "Token Locker",
+    "address": "0x30529ac67d5ac5f33a4e7fe533149a567451f023",
+    "target_chains": {
+     "base": 840308,
+     "arbitrum": 36692,
+     "bsc": 23822,
+     "ethereum": 1375898
+    },
+    "tvl": 2410154,
+    "listed_age_days": 45.0,
+    "source": "adapter",
+    "module": "unicrypt-v4/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [
+    {
+     "sym": "HEX",
+     "amt": 1.0,
+     "usd": 0
+    }
+   ],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 1,
+   "n_nft_positions": 1,
+   "nft_syms": [
+    "UNI-V4-POSM"
+   ]
+  },
+  "_holdings_done": true
+ },
+ "ethereum:0x6a76da1eb2cbe8b0d52cfe122c4b7f0ca5a940ef": {
+  "chain": "ethereum",
+  "address": "0x6a76da1eb2cbe8b0d52cfe122c4b7f0ca5a940ef",
+  "source": "llama",
+  "creation": {
+   "creator": "0x90cf3e1fb9d1b35fad621649ca503ea13cf37163",
+   "ts": "1739287703",
+   "block": "21824176",
+   "factory": ""
+  },
+  "feats": {
+   "verified": true,
+   "name": "UniV4LiquidityLocker",
+   "proxy": false,
+   "impl": null,
+   "compiler": "v0.8.26+commit.8a97fa7a",
+   "custom_verbs": [
+    "accrue",
+    "claim",
+    "convert",
+    "flash",
+    "issue",
+    "lock",
+    "principal",
+    "settle",
+    "stake",
+    "supply",
+    "swap",
+    "unlock",
+    "withdraw",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "adminrescueeth",
+    "adminrescuetokens",
+    "auto_collect_account",
+    "baseextension",
+    "baseuri",
+    "blacklistedhooks",
+    "collect",
+    "collectfee",
+    "decreaseliquidity",
+    "eternal_lock",
+    "fee_addr_collect",
+    "fee_addr_lp",
+    "fee_denominator",
+    "flatfee",
+    "getapproved",
+    "getlockinfo",
+    "getuserlockat",
+    "getuserlockcount",
+    "isapprovedforall",
+    "islocked",
+    "locknftposition",
+    "locks",
+    "lpfee",
+    "migrate",
+    "migrator",
+    "onerc721received",
+    "ownerof",
+    "permissionmode",
+    "poolmanager",
+    "positionmanager",
+    "relock",
+    "safetransferfrom",
+    "setapprovalforall",
+    "setbaseextension",
+    "setbaseuri",
+    "setcollectaddress",
+    "setfeeaddresses",
+    "setfees",
+    "setflatfee",
+    "sethookblacklist"
+   ],
+   "is_bare": false,
+   "src_hash": "6d0431848eaeab60",
+   "src_len": 317832
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.52,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "UNCX Network V4",
+    "slug": "uncx-network-v4",
+    "category": "Token Locker",
+    "address": "0x6a76da1eb2cbe8b0d52cfe122c4b7f0ca5a940ef",
+    "target_chains": {
+     "base": 840308,
+     "arbitrum": 36692,
+     "bsc": 23822,
+     "ethereum": 1375898
+    },
+    "tvl": 2410154,
+    "listed_age_days": 45.0,
+    "source": "adapter",
+    "module": "unicrypt-v4/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 1,
+   "nft_syms": [
+    "UNI-V4-POSM"
+   ]
+  },
+  "_holdings_done": true
+ },
+ "ethereum:0x5cff5c8e4ab3ef911dbcfc6698663f5f471899d1": {
+  "chain": "ethereum",
+  "address": "0x5cff5c8e4ab3ef911dbcfc6698663f5f471899d1",
+  "source": "llama",
+  "creation": {
+   "creator": "0x90cf3e1fb9d1b35fad621649ca503ea13cf37163",
+   "ts": "1754482223",
+   "block": "23081937",
+   "factory": ""
+  },
+  "feats": {
+   "verified": false,
+   "name": "",
+   "proxy": false,
+   "impl": null,
+   "compiler": "",
+   "custom_verbs": [],
+   "nonstd_funcs": [],
+   "is_bare": true,
+   "src_hash": null,
+   "src_len": 0,
+   "selector_groups": {},
+   "code_hash": "55fb6cbb86dcf233",
+   "_bytecode_scanned": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.52,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "UNCX Network V4",
+    "slug": "uncx-network-v4",
+    "category": "Token Locker",
+    "address": "0x5cff5c8e4ab3ef911dbcfc6698663f5f471899d1",
+    "target_chains": {
+     "base": 840308,
+     "arbitrum": 36692,
+     "bsc": 23822,
+     "ethereum": 1375898
+    },
+    "tvl": 2410154,
+    "listed_age_days": 45.0,
+    "source": "adapter",
+    "module": "unicrypt-v4/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "ethereum:0xb7da7b8ffca7ca4bff6b68024d4ba50ef337d049": {
+  "chain": "ethereum",
+  "address": "0xb7da7b8ffca7ca4bff6b68024d4ba50ef337d049",
+  "source": "llama",
+  "creation": {
+   "creator": "0x099cc0f5065fcb446504b1a3781c465346eaf241",
+   "ts": "1785409043",
+   "block": "25645219",
+   "factory": ""
+  },
+  "feats": {
+   "verified": true,
+   "name": "ERC1967Proxy",
+   "proxy": true,
+   "impl": "0xa023c7514ae65033d5db439ba52f9ed876a7574d",
+   "compiler": "v0.8.28+commit.7893614a",
+   "custom_verbs": [
+    "accrue",
+    "buyback",
+    "claim",
+    "collateral",
+    "convert",
+    "deposit",
+    "distribut",
+    "issue",
+    "liquidat",
+    "lock",
+    "principal",
+    "redeem",
+    "repay",
+    "reward",
+    "settle",
+    "stake",
+    "strateg",
+    "supply",
+    "swap",
+    "vault",
+    "vest",
+    "withdraw",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "buyback",
+    "canceldeposit",
+    "cancelwithdraw",
+    "claimactive",
+    "claimpremium",
+    "claimprotocolfees",
+    "claimwithdraw",
+    "createorder",
+    "createvault",
+    "cumcollateral",
+    "cumpremium",
+    "cyclerecords",
+    "deposit",
+    "endvault",
+    "enhancedoptions",
+    "getmyposition",
+    "getpendingdeposits",
+    "getpendingwithdrawrequests",
+    "getpendingwithdraws",
+    "getqueueprogress",
+    "getqueueusers",
+    "getvaultids",
+    "initialize",
+    "marginpool",
+    "nextcycle",
+    "operator",
+    "pausevault",
+    "processqueuedusers",
+    "protocolfeeaccrued",
+    "protocolfeerecipient",
+    "proxiableuuid",
+    "queued",
+    "setassetapprovalmarginpool",
+    "setassetapprovalswaprouter",
+    "setautobuyenabled",
+    "setbuybackenabled",
+    "setenhancedoptions",
+    "setoperator",
+    "setprotocolfeerecipient",
+    "setswaprouter"
+   ],
+   "is_bare": false,
+   "src_hash": "0e23e5afd1ff940a",
+   "src_len": 33094,
+   "impl_name": "EnhancedVault",
+   "impl_verified": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "48",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.52,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "Enhanced",
+    "slug": "enhanced",
+    "category": "Yield",
+    "address": "0xb7da7b8ffca7ca4bff6b68024d4ba50ef337d049",
+    "target_chains": {
+     "ethereum": 149282
+    },
+    "tvl": 149282,
+    "listed_age_days": 2.4,
+    "source": "adapter",
+    "module": "enhanced/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [
+    {
+     "sym": "PAXG",
+     "amt": 0.1968,
+     "usd": 794
+    },
+    {
+     "sym": "USDC",
+     "amt": 0.0,
+     "usd": 0
+    }
+   ],
+   "holdings_usd": 794,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 2,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "ethereum:0xd0580192e98ea6ceb9c7b6191ed2e27560911697": {
+  "chain": "ethereum",
+  "address": "0xd0580192e98ea6ceb9c7b6191ed2e27560911697",
+  "source": "llama",
+  "creation": {
+   "creator": "0xb5afef3ae424336de90ec1127ff7fec239b02b72",
+   "ts": "1780952687",
+   "block": "25275271",
+   "factory": "0x9b35af71d77eaf8d7e40252370304687390a1a52"
+  },
+  "feats": {
+   "verified": true,
+   "name": "ERC1967Proxy",
+   "proxy": true,
+   "impl": "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+   "compiler": "v0.8.29+commit.ab55807c",
+   "custom_verbs": [
+    "convert",
+    "issue",
+    "lock",
+    "supply",
+    "swap",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "acceptdefaultadmintransfer",
+    "begindefaultadmintransfer",
+    "canceldefaultadmintransfer",
+    "changedefaultadmindelay",
+    "default_admin_role",
+    "defaultadmin",
+    "defaultadmindelay",
+    "defaultadmindelayincreasewait",
+    "getroleadmin",
+    "grantrole",
+    "hasrole",
+    "initialize",
+    "initializetimelockadmin",
+    "minter",
+    "pendingdefaultadmin",
+    "pendingdefaultadmindelay",
+    "proxiableuuid",
+    "renouncerole",
+    "revokerole",
+    "rollbackdefaultadmindelay",
+    "setminter",
+    "settimelockadmin",
+    "supportsinterface",
+    "timelock_admin_role",
+    "upgrade_interface_version",
+    "upgradetoandcall"
+   ],
+   "is_bare": false,
+   "src_hash": "2de3c3bc8eba1740",
+   "src_len": 42761,
+   "impl_name": "TrUSD",
+   "impl_verified": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.52,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "Tori Finance",
+    "slug": "tori-finance",
+    "category": "Basis Trading",
+    "address": "0xd0580192e98ea6ceb9c7b6191ed2e27560911697",
+    "target_chains": {
+     "ethereum": 64123928
+    },
+    "tvl": 64122083,
+    "listed_age_days": 54.0,
+    "source": "adapter",
+    "module": "tori-finance/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "ethereum:0xd88f38f930b7952f2db2432cb002e7abbf3dd869": {
+  "chain": "ethereum",
+  "address": "0xd88f38f930b7952f2db2432cb002e7abbf3dd869",
+  "source": "llama",
+  "creation": {
+   "creator": "0x629f191ea025a68025457275599c81bf418cade3",
+   "ts": "1781477087",
+   "block": "25318797",
+   "factory": "0x4e59b44847b379578588920ca78fbf26c0b4956c"
+  },
+  "feats": {
+   "verified": true,
+   "name": "PositionManager",
+   "proxy": false,
+   "impl": null,
+   "compiler": "v0.8.26+commit.8a97fa7a",
+   "custom_verbs": [
+    "accrue",
+    "claim",
+    "convert",
+    "deposit",
+    "flash",
+    "issue",
+    "lock",
+    "principal",
+    "settle",
+    "supply",
+    "swap",
+    "unlock",
+    "withdraw",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "getapproved",
+    "getpoolandpositioninfo",
+    "getpositionliquidity",
+    "initializepool",
+    "isapprovedforall",
+    "modifyliquidities",
+    "modifyliquiditieswithoutunlock",
+    "msgsender",
+    "multicall",
+    "nexttokenid",
+    "ownerof",
+    "permit2",
+    "permitbatch",
+    "permitforall",
+    "poolkeys",
+    "poolmanager",
+    "positioninfo",
+    "revokenonce",
+    "safetransferfrom",
+    "setapprovalforall",
+    "subscribe",
+    "subscriber",
+    "supportsinterface",
+    "tokendescriptor",
+    "tokenuri",
+    "unlockcallback",
+    "unsubscribe",
+    "unsubscribegaslimit",
+    "weth9"
+   ],
+   "is_bare": false,
+   "src_hash": "e222f8ca82eedff8",
+   "src_len": 247204
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.52,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "UNCX Network V4",
+    "slug": "uncx-network-v4",
+    "category": "Token Locker",
+    "address": "0xd88f38f930b7952f2db2432cb002e7abbf3dd869",
+    "target_chains": {
+     "base": 840308,
+     "arbitrum": 36692,
+     "bsc": 23822,
+     "ethereum": 1375898
+    },
+    "tvl": 2410154,
+    "listed_age_days": 45.0,
+    "source": "adapter",
+    "module": "unicrypt-v4/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [
+    {
+     "sym": "HEX",
+     "amt": 1.0,
+     "usd": 0
+    }
+   ],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 1,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "ethereum:0x147aeca171a79466fe9e2c03f21b45155ff403f8": {
+  "chain": "ethereum",
+  "address": "0x147aeca171a79466fe9e2c03f21b45155ff403f8",
+  "source": "llama",
+  "creation": {
+   "creator": "0x90cf3e1fb9d1b35fad621649ca503ea13cf37163",
+   "ts": "1767089879",
+   "block": "24124800",
+   "factory": ""
+  },
+  "feats": {
+   "verified": true,
+   "name": "UniV4LiquidityLockerV3",
+   "proxy": false,
+   "impl": null,
+   "compiler": "v0.8.26+commit.8a97fa7a",
+   "custom_verbs": [
+    "accrue",
+    "claim",
+    "convert",
+    "flash",
+    "issue",
+    "lock",
+    "principal",
+    "settle",
+    "stake",
+    "supply",
+    "swap",
+    "unlock",
+    "withdraw",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "adminrescueeth",
+    "adminrescuetokens",
+    "auto_collect_account",
+    "baseextension",
+    "baseuri",
+    "blacklistedhooks",
+    "collect",
+    "collectfee",
+    "eternal_lock",
+    "fee_addr_collect",
+    "fee_addr_lp",
+    "fee_denominator",
+    "flatfee",
+    "getapproved",
+    "getlockinfo",
+    "getuserlockat",
+    "getuserlockcount",
+    "isapprovedforall",
+    "islocked",
+    "lockfrommigration",
+    "locknftposition",
+    "locks",
+    "lpfee",
+    "migrate",
+    "migrator",
+    "native_eth",
+    "onerc721received",
+    "ownerof",
+    "permissionmode",
+    "poolmanager",
+    "positionmanager",
+    "relock",
+    "safetransferfrom",
+    "setapprovalforall",
+    "setbaseextension",
+    "setbaseuri",
+    "setcollectaddress",
+    "setfeeaddresses",
+    "setfees",
+    "setflatfee"
+   ],
+   "is_bare": false,
+   "src_hash": "f1bb48df433b1800",
+   "src_len": 326857
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.52,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "UNCX Network V4",
+    "slug": "uncx-network-v4",
+    "category": "Token Locker",
+    "address": "0x147aeca171a79466fe9e2c03f21b45155ff403f8",
+    "target_chains": {
+     "base": 840308,
+     "arbitrum": 36692,
+     "bsc": 23822,
+     "ethereum": 1375898
+    },
+    "tvl": 2410154,
+    "listed_age_days": 45.0,
+    "source": "adapter",
+    "module": "unicrypt-v4/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [
+    {
+     "sym": "HEX",
+     "amt": 1.0,
+     "usd": 0
+    }
+   ],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 1,
+   "n_nft_positions": 1,
+   "nft_syms": [
+    "UNI-V4-POSM"
+   ]
+  },
+  "_holdings_done": true
+ },
+ "ethereum:0xa55d5ce984e9e933732cdf51095af8f3fb374ac8": {
+  "chain": "ethereum",
+  "address": "0xa55d5ce984e9e933732cdf51095af8f3fb374ac8",
+  "source": "llama",
+  "creation": {
+   "creator": "0x90cf3e1fb9d1b35fad621649ca503ea13cf37163",
+   "ts": "1773464411",
+   "block": "24653489",
+   "factory": ""
+  },
+  "feats": {
+   "verified": false,
+   "name": "",
+   "proxy": false,
+   "impl": null,
+   "compiler": "",
+   "custom_verbs": [],
+   "nonstd_funcs": [],
+   "is_bare": true,
+   "src_hash": null,
+   "src_len": 0,
+   "selector_groups": {},
+   "code_hash": "dceb6c561ee49598",
+   "_bytecode_scanned": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.52,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "UNCX Network V4",
+    "slug": "uncx-network-v4",
+    "category": "Token Locker",
+    "address": "0xa55d5ce984e9e933732cdf51095af8f3fb374ac8",
+    "target_chains": {
+     "base": 840308,
+     "arbitrum": 36692,
+     "bsc": 23822,
+     "ethereum": 1375898
+    },
+    "tvl": 2410154,
+    "listed_age_days": 45.0,
+    "source": "adapter",
+    "module": "unicrypt-v4/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "ethereum:0x50ae1e4a612a4623b747aeefb30afba82804e12c": {
+  "chain": "ethereum",
+  "address": "0x50ae1e4a612a4623b747aeefb30afba82804e12c",
+  "source": "llama",
+  "creation": {
+   "creator": "0xd9eb55aa9d7df03dfa022f71dad7bada1185a368",
+   "ts": "1777650095",
+   "block": "25001057",
+   "factory": ""
+  },
+  "feats": {
+   "verified": true,
+   "name": "ERC1967Proxy",
+   "proxy": true,
+   "impl": "0xe1cffb8b6d403f3e38c1e17d0509cef4f39845ce",
+   "compiler": "v0.8.28+commit.7893614a",
+   "custom_verbs": [
+    "claim",
+    "compound",
+    "convert",
+    "deposit",
+    "issue",
+    "lock",
+    "redeem",
+    "stake",
+    "supply",
+    "vault",
+    "withdraw",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "_doacceptredeemrequest",
+    "_dorejectredeemrequest",
+    "acceptownership",
+    "acceptredeemrequests",
+    "addkeeper",
+    "asset",
+    "assetvault",
+    "default_admin_role",
+    "deposit",
+    "depositunchecked",
+    "depositwithpermit",
+    "depositwithpermitunchecked",
+    "getroleadmin",
+    "grantrole",
+    "hasrole",
+    "initialize",
+    "keeper_role",
+    "max_deadline",
+    "nuvaasset",
+    "nuvavault",
+    "pendingowner",
+    "proxiableuuid",
+    "reclaimexpiredshares",
+    "redemptionimplementationepoch",
+    "redemptionproxyimplementation",
+    "redemptionproxytofunds",
+    "redemptionproxytouser",
+    "rejectredeemrequests",
+    "removekeeper",
+    "renouncerole",
+    "requestredeem",
+    "requestredeemunchecked",
+    "requestredeemwithpermit",
+    "requestredeemwithpermitunchecked",
+    "revokerole",
+    "setredemptionproxyimplementation",
+    "stakingasset",
+    "stakingvault",
+    "supportsinterface",
+    "sweepredemptions"
+   ],
+   "is_bare": false,
+   "src_hash": "36fcd4cca6be2378",
+   "src_len": 24672,
+   "impl_name": "DedicatedVaultRouter",
+   "impl_verified": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.52,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "NUVA",
+    "slug": "nuva",
+    "category": "Yield",
+    "address": "0x50ae1e4a612a4623b747aeefb30afba82804e12c",
+    "target_chains": {
+     "ethereum": 5157889
+    },
+    "tvl": 5239119,
+    "listed_age_days": 40.9,
+    "source": "adapter",
+    "module": "nuva/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 1,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "ethereum:0x8888888199b2df864bf678259607d6d5ebb4e3ce": {
+  "chain": "ethereum",
+  "address": "0x8888888199b2df864bf678259607d6d5ebb4e3ce",
+  "source": "llama",
+  "creation": {
+   "creator": "0xadb384f7fa7486422051d2a896417eaab9e5a9d1",
+   "ts": "1760506235",
+   "block": "23581017",
+   "factory": "0xe7b84d8846c96bb83155da5537625c75e42d6e42"
+  },
+  "feats": {
+   "verified": true,
+   "name": "ERC1967Proxy",
+   "proxy": true,
+   "impl": "0x7d817ce411839c4a5716c5b8e85bdd2cf40e3915",
+   "compiler": "v0.8.29+commit.ab55807c",
+   "custom_verbs": [
+    "collateral",
+    "convert",
+    "deposit",
+    "distribut",
+    "issue",
+    "lock",
+    "relay",
+    "stake",
+    "supply",
+    "swap",
+    "withdraw",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "acceptownership",
+    "addsupportedtoken",
+    "balanceofnativecollateral",
+    "blocklist",
+    "blocklister",
+    "decodedepositintent",
+    "deposittoremote",
+    "deregisterremotedomain",
+    "deregisterremotetoken",
+    "domain",
+    "domaindepositspaused",
+    "domainwithdrawalspaused",
+    "encodedepositintent",
+    "gatewayminter",
+    "gatewaywallet",
+    "getremotedomaindepositor",
+    "getremotedomainhookexecutor",
+    "getremotetoken",
+    "initialize",
+    "isblocklisted",
+    "isremotedomainregistered",
+    "isremotetokenregistered",
+    "istokensupported",
+    "pauser",
+    "pendingowner",
+    "proxiableuuid",
+    "registerremotedomain",
+    "registerremotetoken",
+    "registrationmanager",
+    "remotedomaindepositorimplementation",
+    "setdomainpausestate",
+    "setpersistentsignaturebufferdelay",
+    "setremotedomainhookexecutor",
+    "setunlimitedallowances",
+    "tokenmessenger",
+    "tokenmessengerv2",
+    "unblocklist",
+    "updateblocklister",
+    "updatedomainmanager",
+    "updatepauser"
+   ],
+   "is_bare": false,
+   "src_hash": "cbc1aad9ee3d6177",
+   "src_len": 24633,
+   "impl_name": "xReserve",
+   "impl_verified": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "8661550",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.52,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "USDCx",
+    "slug": "usdcx",
+    "category": "Stablecoin Wrapper",
+    "address": "0x8888888199b2df864bf678259607d6d5ebb4e3ce",
+    "target_chains": {
+     "ethereum": 59132439
+    },
+    "tvl": 59130393,
+    "listed_age_days": 52.3,
+    "source": "adapter",
+    "module": "circle-xreserve/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [
+    {
+     "sym": "USDC",
+     "amt": 8.6616,
+     "usd": 9
+    },
+    {
+     "sym": "HEX",
+     "amt": 1.0,
+     "usd": 0
+    }
+   ],
+   "holdings_usd": 9,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 8,
+   "n_nft_positions": 1,
+   "nft_syms": [
+    "Unisocks"
+   ]
+  },
+  "_holdings_done": true
+ },
+ "ethereum:0x50c42deacd8fc9773493ed674b675be577f2634b": {
+  "chain": "ethereum",
+  "address": "0x50c42deacd8fc9773493ed674b675be577f2634b",
+  "source": "llama",
+  "creation": {
+   "creator": "0x80957d62c7cc252e5dd2f8691a9afb3087f88fa1",
+   "ts": "1736498243",
+   "block": "21592929",
+   "factory": ""
+  },
+  "feats": {
+   "verified": true,
+   "name": "UpdateManager",
+   "proxy": false,
+   "impl": null,
+   "compiler": "v0.8.27+commit.40a35a09",
+   "custom_verbs": [
+    "bridge",
+    "convert",
+    "lock",
+    "oracle",
+    "relay",
+    "reward"
+   ],
+   "nonstd_funcs": [
+    "activitymonitor",
+    "chainid",
+    "default_admin_role",
+    "fastlanefee",
+    "fastlaneinuse",
+    "fastlanepadding",
+    "fee_setter_role",
+    "getroleadmin",
+    "grantrole",
+    "hasrole",
+    "heartbeat",
+    "heartbeat_role",
+    "initialize",
+    "initializerelayrole",
+    "lastblocknum",
+    "monitor_setter_role",
+    "payfastlane",
+    "proofverifier",
+    "provingcontract",
+    "proxiableuuid",
+    "relay_admin_role",
+    "relay_role",
+    "renouncerole",
+    "revokerole",
+    "setactivitymonitor",
+    "setfastlanefee",
+    "setfastlanepadding",
+    "setheartbeat",
+    "stateoracle",
+    "supportsinterface",
+    "update",
+    "updateverifier",
+    "upgrade_interface_version",
+    "upgradetoandcall"
+   ],
+   "is_bare": false,
+   "src_hash": "9c63a62c8eddd62f",
+   "src_len": 64005
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.52,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "SODAX",
+    "slug": "sodax",
+    "category": "Bridge",
+    "address": "0x50c42deacd8fc9773493ed674b675be577f2634b",
+    "target_chains": {
+     "base": 59055,
+     "ethereum": 292197,
+     "arbitrum": 556034,
+     "bsc": 428722
+    },
+    "tvl": 1851134,
+    "listed_age_days": 5.2,
+    "source": "adapter",
+    "module": "sodax/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "ethereum:0xd4e8582e36af0e0d5c1bcd8303984870b086d3d2": {
+  "chain": "ethereum",
+  "address": "0xd4e8582e36af0e0d5c1bcd8303984870b086d3d2",
+  "source": "llama",
+  "creation": {
+   "creator": "0xb5ac95f643dbcc2ccfbaced200c654572e6f66b0",
+   "ts": "1763243255",
+   "block": "23807366",
+   "factory": ""
+  },
+  "feats": {
+   "verified": true,
+   "name": "VaultFactory",
+   "proxy": false,
+   "impl": null,
+   "compiler": "v0.8.18+commit.87f61d96",
+   "custom_verbs": [
+    "convert",
+    "deposit",
+    "lock",
+    "settle",
+    "swap",
+    "vault",
+    "withdraw",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "acceptownership",
+    "adaptertypebytecode",
+    "addadaptertype",
+    "addvaulttype",
+    "createadapter",
+    "createvault",
+    "defaultdeposittolerance",
+    "deployedadapteraddrtoid",
+    "deployedadapterinfo",
+    "feebps",
+    "feereceiver",
+    "initializevault",
+    "nextadaptertypeid",
+    "nextdeployedadapterid",
+    "nextvaultid",
+    "nextvaulttypeid",
+    "pendingowner",
+    "positionmanager",
+    "revokeadaptertype",
+    "revokevaulttype",
+    "setdefaultdeposittolerance",
+    "setfeebps",
+    "setfeereceiver",
+    "vaultaddrtoid",
+    "vaultinfo",
+    "vaulttypebytecode",
+    "wasdeployedbyfactory"
+   ],
+   "is_bare": false,
+   "src_hash": "f4ba5e14486b2be6",
+   "src_len": 62073
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.52,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "Saffron Vaults",
+    "slug": "saffron-vaults",
+    "category": "Yield",
+    "address": "0xd4e8582e36af0e0d5c1bcd8303984870b086d3d2",
+    "target_chains": {
+     "ethereum": 56276,
+     "arbitrum": 111303
+    },
+    "tvl": 453522,
+    "listed_age_days": 20.0,
+    "source": "adapter",
+    "module": "saffron-v2/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "ethereum:0xbd216513d74c8cf14cf4747e6aaa6420ff64ee9e": {
+  "chain": "ethereum",
+  "address": "0xbd216513d74c8cf14cf4747e6aaa6420ff64ee9e",
+  "source": "llama",
+  "creation": {
+   "creator": "0x2179a60856e37dfeaaca0ab043b931fe224b27b6",
+   "ts": "1737658151",
+   "block": "21689089",
+   "factory": "0x4e59b44847b379578588920ca78fbf26c0b4956c"
+  },
+  "feats": {
+   "verified": true,
+   "name": "PositionManager",
+   "proxy": false,
+   "impl": null,
+   "compiler": "v0.8.26+commit.8a97fa7a",
+   "custom_verbs": [
+    "accrue",
+    "claim",
+    "convert",
+    "deposit",
+    "flash",
+    "issue",
+    "lock",
+    "principal",
+    "settle",
+    "supply",
+    "swap",
+    "unlock",
+    "withdraw",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "getapproved",
+    "getpoolandpositioninfo",
+    "getpositionliquidity",
+    "initializepool",
+    "isapprovedforall",
+    "modifyliquidities",
+    "modifyliquiditieswithoutunlock",
+    "msgsender",
+    "multicall",
+    "nexttokenid",
+    "ownerof",
+    "permit2",
+    "permitbatch",
+    "permitforall",
+    "poolkeys",
+    "poolmanager",
+    "positioninfo",
+    "revokenonce",
+    "safetransferfrom",
+    "setapprovalforall",
+    "subscribe",
+    "subscriber",
+    "supportsinterface",
+    "tokendescriptor",
+    "tokenuri",
+    "unlockcallback",
+    "unsubscribe",
+    "unsubscribegaslimit",
+    "weth9"
+   ],
+   "is_bare": false,
+   "src_hash": "e222f8ca82eedff8",
+   "src_len": 247204
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.52,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "UNCX Network V4",
+    "slug": "uncx-network-v4",
+    "category": "Token Locker",
+    "address": "0xbd216513d74c8cf14cf4747e6aaa6420ff64ee9e",
+    "target_chains": {
+     "base": 840308,
+     "arbitrum": 36692,
+     "bsc": 23822,
+     "ethereum": 1375898
+    },
+    "tvl": 2410154,
+    "listed_age_days": 45.0,
+    "source": "adapter",
+    "module": "unicrypt-v4/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 25,
+   "n_nft_positions": 1,
+   "nft_syms": [
+    "UNI-V4-POSM"
+   ]
+  },
+  "_holdings_done": true
+ },
+ "ethereum:0xc7d4fd2638e6630c8c61329878676b88a8a24d43": {
+  "chain": "ethereum",
+  "address": "0xc7d4fd2638e6630c8c61329878676b88a8a24d43",
+  "source": "llama",
+  "creation": {
+   "creator": "0xf0d26d482785285e21b6d22f46719dbad2f7d87e",
+   "ts": "1777557563",
+   "block": "24993377",
+   "factory": ""
+  },
+  "feats": {
+   "verified": true,
+   "name": "Vault",
+   "proxy": false,
+   "impl": null,
+   "compiler": "v0.8.24+commit.e11b9ed9",
+   "custom_verbs": [
+    "compound",
+    "deposit",
+    "issue",
+    "lock",
+    "supply",
+    "vault",
+    "withdraw",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "creditledger",
+    "default_admin_role",
+    "deposit",
+    "getroleadmin",
+    "grantrole",
+    "hasrole",
+    "isblacklisted",
+    "renouncerole",
+    "rescuetoken",
+    "revokerole",
+    "setblacklisted",
+    "supportsinterface",
+    "trader_role",
+    "transferledger",
+    "withdraw"
+   ],
+   "is_bare": false,
+   "src_hash": "9f6609f62b422379",
+   "src_len": 54694
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "6206351275",
+   "stable2": "127065447003",
+   "own": "0"
+  },
+  "native_price": 1901.52,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "Sera",
+    "slug": "sera",
+    "category": "Dexs",
+    "address": "0xc7d4fd2638e6630c8c61329878676b88a8a24d43",
+    "target_chains": {
+     "ethereum": 153637
+    },
+    "tvl": 153637,
+    "listed_age_days": 44.2,
+    "source": "adapter",
+    "module": "sera/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [
+    {
+     "sym": "USDT",
+     "amt": 127065.447,
+     "usd": 126887
+    },
+    {
+     "sym": "XSGD",
+     "amt": 26179.463,
+     "usd": 20457
+    },
+    {
+     "sym": "USDC",
+     "amt": 6206.3513,
+     "usd": 6203
+    }
+   ],
+   "holdings_usd": 153547,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 8,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "arbitrum:0x91c95440403263f60f71a2cdc8d1a824b6fbde33": {
+  "chain": "arbitrum",
+  "address": "0x91c95440403263f60f71a2cdc8d1a824b6fbde33",
+  "source": "gt",
+  "creation": {
+   "creator": "0xe7ed0af9395d657604616ec5f17bf112f33c3293",
+   "ts": "1786861761",
+   "block": "495054011",
+   "factory": ""
+  },
+  "feats": {
+   "verified": false,
+   "name": "",
+   "proxy": false,
+   "impl": null,
+   "compiler": "",
+   "custom_verbs": [],
+   "nonstd_funcs": [],
+   "is_bare": true,
+   "src_hash": null,
+   "src_len": 0,
+   "selector_groups": {},
+   "code_hash": "8ac88bf0ecf1a869",
+   "_bytecode_scanned": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.88,
+  "_complete": true,
+  "gt": {
+   "chain": "arbitrum",
+   "address": "0x91c95440403263f60f71a2cdc8d1a824b6fbde33",
+   "symbol": "ADAP",
+   "max_reserve": 313313.3384,
+   "best_quote_major": true,
+   "best_quote_sym": "USDT",
+   "earliest_created": "2026-08-16T09:48:28Z",
+   "price_usd": "0.0815944805897757",
+   "fdv_usd": "8159448.059",
+   "pools": [
+    {
+     "name": "ADAP / USDT",
+     "reserve": 313313.3384,
+     "quote": "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9",
+     "quote_major": true,
+     "dex": "sushiswap_arbitrum",
+     "created": "2026-08-16T09:48:28Z"
+    },
+    {
+     "name": "ADAP / USDT",
+     "reserve": 313313.3384,
+     "quote": "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9",
+     "quote_major": true,
+     "dex": "sushiswap_arbitrum",
+     "created": "2026-08-16T09:48:28Z"
+    }
+   ],
+   "dexes": [
+    "sushiswap_arbitrum"
+   ],
+   "age_days": 0.75,
+   "n_pools": 2
+  },
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "arbitrum:0xd99cf84c628c949fa9ebb3d64c0c83681591fa17": {
+  "chain": "arbitrum",
+  "address": "0xd99cf84c628c949fa9ebb3d64c0c83681591fa17",
+  "source": "gt",
+  "creation": {
+   "creator": "0x388ec1ddcca2cf413aa3649af992dcf7de330f3f",
+   "ts": "1786885190",
+   "block": "495146633",
+   "factory": ""
+  },
+  "feats": {
+   "verified": false,
+   "name": "",
+   "proxy": false,
+   "impl": null,
+   "compiler": "",
+   "custom_verbs": [],
+   "nonstd_funcs": [],
+   "is_bare": true,
+   "src_hash": null,
+   "src_len": 0,
+   "selector_groups": {},
+   "code_hash": "266f5c413c760b3e",
+   "_bytecode_scanned": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.88,
+  "_complete": true,
+  "gt": {
+   "chain": "arbitrum",
+   "address": "0xd99cf84c628c949fa9ebb3d64c0c83681591fa17",
+   "symbol": "VAN",
+   "max_reserve": 70925.1732,
+   "best_quote_major": true,
+   "best_quote_sym": "USDT",
+   "earliest_created": "2026-08-16T12:59:50Z",
+   "price_usd": "0.00275201653040764",
+   "fdv_usd": "275201.653",
+   "pools": [
+    {
+     "name": "VAN / USDT",
+     "reserve": 70925.1732,
+     "quote": "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9",
+     "quote_major": true,
+     "dex": "sushiswap_arbitrum",
+     "created": "2026-08-16T12:59:50Z"
+    }
+   ],
+   "dexes": [
+    "sushiswap_arbitrum"
+   ],
+   "age_days": 0.62,
+   "n_pools": 1
+  },
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "arbitrum:0xee54606c5a9cfb35354a44c3f76987517ed5e2d8": {
+  "chain": "arbitrum",
+  "address": "0xee54606c5a9cfb35354a44c3f76987517ed5e2d8",
+  "source": "gt",
+  "creation": {
+   "creator": "0x3bd8f1313fc48744a4a56adf735ebf6b95802fc1",
+   "ts": "1786784949",
+   "block": "494749208",
+   "factory": ""
+  },
+  "feats": {
+   "verified": false,
+   "name": "",
+   "proxy": false,
+   "impl": null,
+   "compiler": "",
+   "custom_verbs": [],
+   "nonstd_funcs": [],
+   "is_bare": true,
+   "src_hash": null,
+   "src_len": 0,
+   "selector_groups": {},
+   "code_hash": "9cda72a61d719c9a",
+   "_bytecode_scanned": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.88,
+  "_complete": true,
+  "gt": {
+   "chain": "arbitrum",
+   "address": "0xee54606c5a9cfb35354a44c3f76987517ed5e2d8",
+   "symbol": "LACAP",
+   "max_reserve": 102041.2141,
+   "best_quote_major": true,
+   "best_quote_sym": "USDT",
+   "earliest_created": "2026-08-15T09:09:09Z",
+   "price_usd": "0.0230302854037709",
+   "fdv_usd": "2303028.54",
+   "pools": [
+    {
+     "name": "LACAP / USDT",
+     "reserve": 102041.2141,
+     "quote": "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9",
+     "quote_major": true,
+     "dex": "sushiswap_arbitrum",
+     "created": "2026-08-15T09:09:09Z"
+    }
+   ],
+   "dexes": [
+    "sushiswap_arbitrum"
+   ],
+   "age_days": 1.78,
+   "n_pools": 1
+  },
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "arbitrum:0xdbb7d49160339254d1a37db30f5a9a2957d36249": {
+  "chain": "arbitrum",
+  "address": "0xdbb7d49160339254d1a37db30f5a9a2957d36249",
+  "source": "gt",
+  "creation": {
+   "creator": "0xec08eff77496601be56c11028a516366dbf03f13",
+   "ts": "1786830326",
+   "block": "494929768",
+   "factory": "0x1b6e01139bceba444ff4ac04261d263d68af6888"
+  },
+  "feats": {
+   "verified": false,
+   "name": "",
+   "proxy": false,
+   "impl": null,
+   "compiler": "",
+   "custom_verbs": [],
+   "nonstd_funcs": [],
+   "is_bare": true,
+   "src_hash": null,
+   "src_len": 0,
+   "selector_groups": {},
+   "code_hash": "e0d408ff7bd3c5a4",
+   "_bytecode_scanned": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.88,
+  "_complete": true,
+  "gt": {
+   "chain": "arbitrum",
+   "address": "0xdbb7d49160339254d1a37db30f5a9a2957d36249",
+   "symbol": "KJ",
+   "max_reserve": 2220414921.0936,
+   "best_quote_major": true,
+   "best_quote_sym": "USDC",
+   "earliest_created": "2026-08-15T21:45:26Z",
+   "price_usd": "1.04068581308412",
+   "fdv_usd": "3429093804.35867",
+   "pools": [
+    {
+     "name": "KJ / USDC",
+     "reserve": 2220414921.0936,
+     "quote": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+     "quote_major": true,
+     "dex": "uniswap-v4-arbitrum",
+     "created": "2026-08-15T21:45:26Z"
+    },
+    {
+     "name": "KJ / ETH",
+     "reserve": 10925080.1386,
+     "quote": "0x0000000000000000000000000000000000000000",
+     "quote_major": false,
+     "dex": "uniswap-v4-arbitrum",
+     "created": "2026-08-15T21:45:26Z"
+    }
+   ],
+   "dexes": [
+    "uniswap-v4-arbitrum"
+   ],
+   "age_days": 1.25,
+   "n_pools": 2
+  },
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "arbitrum:0xe3cf50a0f08504e19df4c993788ce958517bf15e": {
+  "chain": "arbitrum",
+  "address": "0xe3cf50a0f08504e19df4c993788ce958517bf15e",
+  "source": "gt",
+  "creation": {
+   "creator": "0xec08eff77496601be56c11028a516366dbf03f13",
+   "ts": "1786830326",
+   "block": "494929768",
+   "factory": "0x1b6e01139bceba444ff4ac04261d263d68af6888"
+  },
+  "feats": {
+   "verified": false,
+   "name": "",
+   "proxy": false,
+   "impl": null,
+   "compiler": "",
+   "custom_verbs": [],
+   "nonstd_funcs": [],
+   "is_bare": true,
+   "src_hash": null,
+   "src_len": 0,
+   "selector_groups": {},
+   "code_hash": "1b039e792f879376",
+   "_bytecode_scanned": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.88,
+  "_complete": true,
+  "gt": {
+   "chain": "arbitrum",
+   "address": "0xe3cf50a0f08504e19df4c993788ce958517bf15e",
+   "symbol": "HL",
+   "max_reserve": 1739105237.5855,
+   "best_quote_major": true,
+   "best_quote_sym": "USDC",
+   "earliest_created": "2026-08-15T21:45:26Z",
+   "price_usd": "1993.60885461447",
+   "fdv_usd": "2932992023.76806",
+   "pools": [
+    {
+     "name": "HL / USDC",
+     "reserve": 1739105237.5855,
+     "quote": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+     "quote_major": true,
+     "dex": "uniswap-v4-arbitrum",
+     "created": "2026-08-15T21:45:26Z"
+    },
+    {
+     "name": "HL / ETH",
+     "reserve": 8238932.604,
+     "quote": "0x0000000000000000000000000000000000000000",
+     "quote_major": false,
+     "dex": "uniswap-v4-arbitrum",
+     "created": "2026-08-15T21:45:26Z"
+    }
+   ],
+   "dexes": [
+    "uniswap-v4-arbitrum"
+   ],
+   "age_days": 1.25,
+   "n_pools": 2
+  },
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "arbitrum:0x3134e1ab2cc3487dbb39ce1e24f029469a08bbe3": {
+  "chain": "arbitrum",
+  "address": "0x3134e1ab2cc3487dbb39ce1e24f029469a08bbe3",
+  "source": "llama",
+  "creation": {
+   "creator": "0xa0a06c7118cba5fbe03f1c8b4f8b635c96733796",
+   "ts": "1783882585",
+   "block": "483166395",
+   "factory": "0x6179d1081676e3c11017a65f3d962666455e00ce"
+  },
+  "feats": {
+   "verified": false,
+   "name": "",
+   "proxy": true,
+   "impl": "0x0000000000ac46824e664881581f0e105bb5e492",
+   "compiler": "",
+   "custom_verbs": [],
+   "nonstd_funcs": [],
+   "is_bare": false,
+   "src_hash": null,
+   "src_len": 0,
+   "impl_name": "",
+   "impl_verified": false,
+   "selector_groups": {},
+   "code_hash": "c7d1b103cd435b0a",
+   "proxy_or_minimal": true,
+   "_bytecode_scanned": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.88,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "T3tris Finance",
+    "slug": "t3tris-finance",
+    "category": "Onchain Capital Allocator",
+    "address": "0x3134e1ab2cc3487dbb39ce1e24f029469a08bbe3",
+    "target_chains": {
+     "arbitrum": 11349261
+    },
+    "tvl": 12022129,
+    "listed_age_days": 53.0,
+    "source": "adapter+config",
+    "module": "t3tris-finance/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 1,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "arbitrum:0x271cbb50e0af266bf4a3657e8c5b4b895258d306": {
+  "chain": "arbitrum",
+  "address": "0x271cbb50e0af266bf4a3657e8c5b4b895258d306",
+  "source": "llama",
+  "creation": {
+   "creator": "0xf739646dadc1e75bd4090ab98ae895c5327300dc",
+   "ts": "1782579606",
+   "block": "477950763",
+   "factory": "0xddb2d0cf3af4f50007845e4d5f4905fd7ad29197"
+  },
+  "feats": {
+   "verified": false,
+   "name": "",
+   "proxy": true,
+   "impl": "0x0000000000ac46824e664881581f0e105bb5e492",
+   "compiler": "",
+   "custom_verbs": [],
+   "nonstd_funcs": [],
+   "is_bare": false,
+   "src_hash": null,
+   "src_len": 0,
+   "impl_name": "",
+   "impl_verified": false,
+   "selector_groups": {},
+   "code_hash": "c7d1b103cd435b0a",
+   "proxy_or_minimal": true,
+   "_bytecode_scanned": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.88,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "T3tris Finance",
+    "slug": "t3tris-finance",
+    "category": "Onchain Capital Allocator",
+    "address": "0x271cbb50e0af266bf4a3657e8c5b4b895258d306",
+    "target_chains": {
+     "arbitrum": 11349261
+    },
+    "tvl": 12022129,
+    "listed_age_days": 53.0,
+    "source": "adapter+config",
+    "module": "t3tris-finance/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "arbitrum:0x7c5f5a4bbd8fd63184577525326123b519429bdc": {
+  "chain": "arbitrum",
+  "address": "0x7c5f5a4bbd8fd63184577525326123b519429bdc",
+  "source": "llama",
+  "creation": {
+   "creator": "0x629f191ea025a68025457275599c81bf418cade3",
+   "ts": "1752268545",
+   "block": "356698092",
+   "factory": "0x4e59b44847b379578588920ca78fbf26c0b4956c"
+  },
+  "feats": {
+   "verified": true,
+   "name": "PositionManager",
+   "proxy": false,
+   "impl": null,
+   "compiler": "v0.8.26+commit.8a97fa7a",
+   "custom_verbs": [
+    "accrue",
+    "claim",
+    "convert",
+    "deposit",
+    "flash",
+    "issue",
+    "lock",
+    "principal",
+    "settle",
+    "supply",
+    "swap",
+    "unlock",
+    "withdraw",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "getapproved",
+    "getpoolandpositioninfo",
+    "getpositionliquidity",
+    "initializepool",
+    "isapprovedforall",
+    "modifyliquidities",
+    "modifyliquiditieswithoutunlock",
+    "msgsender",
+    "multicall",
+    "nexttokenid",
+    "ownerof",
+    "permit2",
+    "permitbatch",
+    "permitforall",
+    "poolkeys",
+    "poolmanager",
+    "positioninfo",
+    "revokenonce",
+    "safetransferfrom",
+    "setapprovalforall",
+    "subscribe",
+    "subscriber",
+    "supportsinterface",
+    "tokendescriptor",
+    "tokenuri",
+    "unlockcallback",
+    "unsubscribe",
+    "unsubscribegaslimit",
+    "weth9"
+   ],
+   "is_bare": false,
+   "src_hash": "e222f8ca82eedff8",
+   "src_len": 247204
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.88,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "UNCX Network V4",
+    "slug": "uncx-network-v4",
+    "category": "Token Locker",
+    "address": "0x7c5f5a4bbd8fd63184577525326123b519429bdc",
+    "target_chains": {
+     "base": 840308,
+     "arbitrum": 36692,
+     "bsc": 23822,
+     "ethereum": 1375898
+    },
+    "tvl": 2410154,
+    "listed_age_days": 45.0,
+    "source": "adapter",
+    "module": "unicrypt-v4/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "arbitrum:0x6bd780e7fdf01d77e4d475c821f1e7ae05409072": {
+  "chain": "arbitrum",
+  "address": "0x6bd780e7fdf01d77e4d475c821f1e7ae05409072",
+  "source": "llama",
+  "creation": {
+   "creator": "0x4427040bbbc8084acf86ff409e84a83b3fad9e85",
+   "ts": "1664829269",
+   "block": "28220369",
+   "factory": ""
+  },
+  "feats": {
+   "verified": true,
+   "name": "DolomiteMargin",
+   "proxy": false,
+   "impl": null,
+   "compiler": "v0.5.16+commit.9c3226ce",
+   "custom_verbs": [
+    "borrow",
+    "collateral",
+    "compound",
+    "convert",
+    "deposit",
+    "distribut",
+    "issue",
+    "liquidat",
+    "lock",
+    "oracle",
+    "principal",
+    "recycle",
+    "repay",
+    "reward",
+    "stake",
+    "supply",
+    "swap",
+    "withdraw",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "getaccountbalances",
+    "getaccountmarketswithbalances",
+    "getaccountmarketwithbalanceatindex",
+    "getaccountmaxnumberofmarketswithbalances",
+    "getaccountnumberofmarketswithbalances",
+    "getaccountnumberofmarketswithdebt",
+    "getaccountpar",
+    "getaccountparnomarketcheck",
+    "getaccountstatus",
+    "getaccountvalues",
+    "getaccountwei",
+    "getadjustedaccountvalues",
+    "getearningsrate",
+    "getisautotraderspecial",
+    "getisglobaloperator",
+    "getislocaloperator",
+    "getliquidationspread",
+    "getliquidationspreadforpair",
+    "getmarginratio",
+    "getmarket",
+    "getmarketcachedindex",
+    "getmarketcurrentindex",
+    "getmarketidbytokenaddress",
+    "getmarketinterestrate",
+    "getmarketinterestsetter",
+    "getmarketisclosing",
+    "getmarketisrecyclable",
+    "getmarketmarginpremium",
+    "getmarketmaxwei",
+    "getmarketprice",
+    "getmarketpriceoracle",
+    "getmarketspreadpremium",
+    "getmarkettokenaddress",
+    "getmarkettotalpar",
+    "getmarketwithinfo",
+    "getminborrowedvalue",
+    "getnumexcesstokens",
+    "getnummarkets",
+    "getrecyclablemarkets",
+    "getrisklimits"
+   ],
+   "is_bare": false,
+   "src_hash": "7fdc835cd50116c8",
+   "src_len": 270226
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "351788080447443801734",
+   "stable": "1370036297751",
+   "stable2": "91268603049",
+   "own": "0"
+  },
+  "native_price": 1901.88,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "Basalt Vault",
+    "slug": "basalt-vault",
+    "category": "Yield",
+    "address": "0x6bd780e7fdf01d77e4d475c821f1e7ae05409072",
+    "target_chains": {
+     "arbitrum": 120221
+    },
+    "tvl": 120221,
+    "listed_age_days": 35.4,
+    "source": "adapter",
+    "module": "basalt-vault/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [
+    {
+     "sym": "WBTC",
+     "amt": 24.6873,
+     "usd": 1583665
+    },
+    {
+     "sym": "UNI",
+     "amt": 377730.6758,
+     "usd": 1529809
+    },
+    {
+     "sym": "USDC",
+     "amt": 1370036.2978,
+     "usd": 1369664
+    },
+    {
+     "sym": "WETH",
+     "amt": 351.7881,
+     "usd": 672341
+    },
+    {
+     "sym": "PENDLE",
+     "amt": 306215.7701,
+     "usd": 428702
+    },
+    {
+     "sym": "LINK",
+     "amt": 47453.6807,
+     "usd": 394815
+    },
+    {
+     "sym": "WEETH",
+     "amt": 47.8495,
+     "usd": 100625
+    },
+    {
+     "sym": "USDT0",
+     "amt": 91268.603,
+     "usd": 91145
+    }
+   ],
+   "holdings_usd": 6362677,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 128,
+   "n_nft_positions": 4,
+   "nft_syms": [
+    "ARB Airdrop PASS",
+    "box-treasure.lol",
+    "gtrade.fi genesis rewards",
+    "nft-radiant.capital"
+   ]
+  },
+  "_holdings_done": true
+ },
+ "arbitrum:0x47c031236e19d024b42f8ae6780e44a573170703": {
+  "chain": "arbitrum",
+  "address": "0x47c031236e19d024b42f8ae6780e44a573170703",
+  "source": "llama",
+  "creation": {
+   "creator": "0xe7bfff2ab721264887230037940490351700a068",
+   "ts": "1688463118",
+   "block": "107748264",
+   "factory": "0xf5f30b10141e1f63fc11ed772931a8294a591996"
+  },
+  "feats": {
+   "verified": true,
+   "name": "MarketToken",
+   "proxy": false,
+   "impl": null,
+   "compiler": "v0.8.18+commit.87f61d96",
+   "custom_verbs": [
+    "borrow",
+    "claim",
+    "collateral",
+    "convert",
+    "deposit",
+    "flash",
+    "issue",
+    "liquidat",
+    "lock",
+    "oracle",
+    "reward",
+    "supply",
+    "swap",
+    "vest",
+    "withdraw",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "datastore",
+    "rolestore",
+    "transferout",
+    "transferoutnativetoken"
+   ],
+   "is_bare": false,
+   "src_hash": "93707e0b372ae345",
+   "src_len": 275671
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "28777681663883",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.88,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "Basalt Vault",
+    "slug": "basalt-vault",
+    "category": "Yield",
+    "address": "0x47c031236e19d024b42f8ae6780e44a573170703",
+    "target_chains": {
+     "arbitrum": 120221
+    },
+    "tvl": 120221,
+    "listed_age_days": 35.4,
+    "source": "adapter",
+    "module": "basalt-vault/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [
+    {
+     "sym": "USDC",
+     "amt": 28777592.8999,
+     "usd": 28769765
+    },
+    {
+     "sym": "WBTC",
+     "amt": 412.0354,
+     "usd": 26431659
+    }
+   ],
+   "holdings_usd": 55201424,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 39,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "arbitrum:0x183413d831fec3594e617053d8969fa72d74ba80": {
+  "chain": "arbitrum",
+  "address": "0x183413d831fec3594e617053d8969fa72d74ba80",
+  "source": "llama",
+  "creation": {
+   "creator": "0x668c1e4e6c7f49765a67225d9777e3cf12eaa995",
+   "ts": "1783704642",
+   "block": "482454541",
+   "factory": "0xfa88e9f96015f46dc3e9380916aa99868f44fcb1"
+  },
+  "feats": {
+   "verified": false,
+   "name": "",
+   "proxy": true,
+   "impl": "0x0000000000ac46824e664881581f0e105bb5e492",
+   "compiler": "",
+   "custom_verbs": [],
+   "nonstd_funcs": [],
+   "is_bare": false,
+   "src_hash": null,
+   "src_len": 0,
+   "impl_name": "",
+   "impl_verified": false,
+   "selector_groups": {},
+   "code_hash": "c7d1b103cd435b0a",
+   "proxy_or_minimal": true,
+   "_bytecode_scanned": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.88,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "T3tris Finance",
+    "slug": "t3tris-finance",
+    "category": "Onchain Capital Allocator",
+    "address": "0x183413d831fec3594e617053d8969fa72d74ba80",
+    "target_chains": {
+     "arbitrum": 11349261
+    },
+    "tvl": 12022129,
+    "listed_age_days": 53.0,
+    "source": "adapter+config",
+    "module": "t3tris-finance/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "arbitrum:0x28490ce3976bffc6a2ff4f5360174aea7e881f71": {
+  "chain": "arbitrum",
+  "address": "0x28490ce3976bffc6a2ff4f5360174aea7e881f71",
+  "source": "llama",
+  "creation": {
+   "creator": "0x3ec3e1c65ba24d5b2473def86111e677079bbc7e",
+   "ts": "1781440069",
+   "block": "473404148",
+   "factory": "0x0acbe9d0c6217a6868fb77724e851543721e08f7"
+  },
+  "feats": {
+   "verified": false,
+   "name": "",
+   "proxy": true,
+   "impl": "0x0000000000ac46824e664881581f0e105bb5e492",
+   "compiler": "",
+   "custom_verbs": [],
+   "nonstd_funcs": [],
+   "is_bare": false,
+   "src_hash": null,
+   "src_len": 0,
+   "impl_name": "",
+   "impl_verified": false,
+   "selector_groups": {},
+   "code_hash": "c7d1b103cd435b0a",
+   "proxy_or_minimal": true,
+   "_bytecode_scanned": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.88,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "T3tris Finance",
+    "slug": "t3tris-finance",
+    "category": "Onchain Capital Allocator",
+    "address": "0x28490ce3976bffc6a2ff4f5360174aea7e881f71",
+    "target_chains": {
+     "arbitrum": 11349261
+    },
+    "tvl": 12022129,
+    "listed_age_days": 53.0,
+    "source": "adapter+config",
+    "module": "t3tris-finance/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "arbitrum:0x62d61d5695013a5aa29a628b83d91e240984b613": {
+  "chain": "arbitrum",
+  "address": "0x62d61d5695013a5aa29a628b83d91e240984b613",
+  "source": "llama",
+  "creation": {
+   "creator": "0x90cf3e1fb9d1b35fad621649ca503ea13cf37163",
+   "ts": "1755235596",
+   "block": "368579416",
+   "factory": ""
+  },
+  "feats": {
+   "verified": true,
+   "name": "UniV4LiquidityLockerV2",
+   "proxy": false,
+   "impl": null,
+   "compiler": "v0.8.26+commit.8a97fa7a",
+   "custom_verbs": [
+    "accrue",
+    "claim",
+    "convert",
+    "flash",
+    "issue",
+    "lock",
+    "principal",
+    "settle",
+    "stake",
+    "supply",
+    "swap",
+    "unlock",
+    "withdraw",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "adminrescueeth",
+    "adminrescuetokens",
+    "auto_collect_account",
+    "baseextension",
+    "baseuri",
+    "blacklistedhooks",
+    "collect",
+    "collectfee",
+    "decreaseliquidity",
+    "eternal_lock",
+    "fee_addr_collect",
+    "fee_addr_lp",
+    "fee_denominator",
+    "flatfee",
+    "getapproved",
+    "getlockinfo",
+    "getuserlockat",
+    "getuserlockcount",
+    "isapprovedforall",
+    "islocked",
+    "lockfrommigration",
+    "locknftposition",
+    "locks",
+    "lpfee",
+    "migrate",
+    "migrator",
+    "native_eth",
+    "onerc721received",
+    "ownerof",
+    "permissionmode",
+    "poolmanager",
+    "positionmanager",
+    "relock",
+    "safetransferfrom",
+    "setapprovalforall",
+    "setbaseextension",
+    "setbaseuri",
+    "setcollectaddress",
+    "setfeeaddresses",
+    "setfees"
+   ],
+   "is_bare": false,
+   "src_hash": "63d37a14cfa34645",
+   "src_len": 325979
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.88,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "UNCX Network V4",
+    "slug": "uncx-network-v4",
+    "category": "Token Locker",
+    "address": "0x62d61d5695013a5aa29a628b83d91e240984b613",
+    "target_chains": {
+     "base": 840308,
+     "arbitrum": 36692,
+     "bsc": 23822,
+     "ethereum": 1375898
+    },
+    "tvl": 2410154,
+    "listed_age_days": 45.0,
+    "source": "adapter",
+    "module": "unicrypt-v4/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 1,
+   "nft_syms": [
+    "UNI-V4-POSM"
+   ]
+  },
+  "_holdings_done": true
+ },
+ "arbitrum:0x91ba525861c16aa8cd4d6974e4058cc846f42ebe": {
+  "chain": "arbitrum",
+  "address": "0x91ba525861c16aa8cd4d6974e4058cc846f42ebe",
+  "source": "llama",
+  "creation": {
+   "creator": "0x8a04473c3fa9f9c159717f9ec7731fde056828d1",
+   "ts": "1783598783",
+   "block": "482030474",
+   "factory": ""
+  },
+  "feats": {
+   "verified": true,
+   "name": "ERC1967Proxy",
+   "proxy": true,
+   "impl": "0x94a99081475d0b5b887c5a03fcd9b81e52c264de",
+   "compiler": "v0.8.25+commit.b61c2a91",
+   "custom_verbs": [
+    "convert",
+    "deposit",
+    "issue",
+    "lock",
+    "strateg",
+    "supply",
+    "swap",
+    "vault",
+    "withdraw",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "addtoken",
+    "addvalidators",
+    "admin_role",
+    "availablevalidators",
+    "batchflushwithdrawals",
+    "batchresetwithdrawhotamount",
+    "batchtogglependingwithdrawal",
+    "default_admin_role",
+    "deposit_role",
+    "depositonbehalf",
+    "executeexpiredpendingwithdrawal",
+    "fees",
+    "gethardcap",
+    "getroleadmin",
+    "grantrole",
+    "hasrole",
+    "initialize",
+    "nonceused",
+    "operator_role",
+    "pause_role",
+    "pendingwithdrawchallengeperiod",
+    "proxiableuuid",
+    "rebalancereceiver",
+    "rebalancewithdraw",
+    "removevalidators",
+    "renouncerole",
+    "requestwithdraw",
+    "revokerole",
+    "setrebalancereceiver",
+    "supportedtokens",
+    "supportsinterface",
+    "toggle",
+    "token_role",
+    "updatependingwithdrawchallengeperiod",
+    "updatetoken",
+    "updatevalidatorrequiredpower",
+    "upgrade_interface_version",
+    "upgrade_role",
+    "upgradetoandcall",
+    "validator_role"
+   ],
+   "is_bare": false,
+   "src_hash": "d2bbc1e2dd73fc9d",
+   "src_len": 32935,
+   "impl_name": "AssetVault",
+   "impl_verified": true
+  },
+  "bal": {
+   "native_wei": "2000000000",
+   "wnative": "0",
+   "stable": "50002020000",
+   "stable2": "48094596592",
+   "own": "0"
+  },
+  "native_price": 1901.88,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "AZverse Perps",
+    "slug": "azverse-perps",
+    "category": "Derivatives",
+    "address": "0x91ba525861c16aa8cd4d6974e4058cc846f42ebe",
+    "target_chains": {
+     "arbitrum": 50394355,
+     "ethereum": 590783,
+     "bsc": 580749
+    },
+    "tvl": 51636991,
+    "listed_age_days": 17.0,
+    "source": "adapter",
+    "module": "azverse/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [
+    {
+     "sym": "USDC",
+     "amt": 50002.02,
+     "usd": 49988
+    },
+    {
+     "sym": "USDT0",
+     "amt": 48094.5966,
+     "usd": 48029
+    },
+    {
+     "sym": "USDE",
+     "amt": 16.3663,
+     "usd": 16
+    }
+   ],
+   "holdings_usd": 98034,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 3,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "arbitrum:0xc36442b4a4522e871399cd717abdd847ab11fe88": {
+  "chain": "arbitrum",
+  "address": "0xc36442b4a4522e871399cd717abdd847ab11fe88",
+  "source": "llama",
+  "creation": {
+   "creator": "0x6c9fc64a53c1b71fb3f9af64d1ae3a4931a5f4e9",
+   "ts": "1622557730",
+   "block": "173",
+   "factory": ""
+  },
+  "feats": {
+   "verified": true,
+   "name": "NonfungiblePositionManager",
+   "proxy": true,
+   "impl": "0xc36442b4a4522e871399cd717abdd847ab11fe88",
+   "compiler": "v0.7.6+commit.7338295f",
+   "custom_verbs": [
+    "accrue",
+    "convert",
+    "deposit",
+    "flash",
+    "issue",
+    "lock",
+    "oracle",
+    "supply",
+    "swap",
+    "unlock",
+    "withdraw",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "baseuri",
+    "collect",
+    "createandinitializepoolifnecessary",
+    "decreaseliquidity",
+    "factory",
+    "getapproved",
+    "increaseliquidity",
+    "isapprovedforall",
+    "multicall",
+    "ownerof",
+    "permit_typehash",
+    "positions",
+    "refundeth",
+    "safetransferfrom",
+    "selfpermit",
+    "selfpermitallowed",
+    "selfpermitallowedifnecessary",
+    "selfpermitifnecessary",
+    "setapprovalforall",
+    "supportsinterface",
+    "sweeptoken",
+    "tokenbyindex",
+    "tokenofownerbyindex",
+    "tokenuri",
+    "uniswapv3mintcallback",
+    "unwrapweth9",
+    "weth9"
+   ],
+   "is_bare": false,
+   "src_hash": "d501d3dd46dc8596",
+   "src_len": 185398,
+   "impl_name": "NonfungiblePositionManager",
+   "impl_verified": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.88,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "Saffron Vaults",
+    "slug": "saffron-vaults",
+    "category": "Yield",
+    "address": "0xc36442b4a4522e871399cd717abdd847ab11fe88",
+    "target_chains": {
+     "ethereum": 56276,
+     "arbitrum": 111303
+    },
+    "tvl": 453522,
+    "listed_age_days": 20.0,
+    "source": "adapter",
+    "module": "saffron-v2/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 30,
+   "n_nft_positions": 3,
+   "nft_syms": [
+    "AIDOGE404",
+    "SORA404",
+    "UNI-V3-POS"
+   ]
+  },
+  "_holdings_done": true
+ },
+ "arbitrum:0x08e466fb09617d16ed27da9ea43ba601665f3b89": {
+  "chain": "arbitrum",
+  "address": "0x08e466fb09617d16ed27da9ea43ba601665f3b89",
+  "source": "llama",
+  "creation": {
+   "creator": "0x6e31db49bb37c96aab9178d6c1fcd706d626bc93",
+   "ts": "1778244025",
+   "block": "460673243",
+   "factory": ""
+  },
+  "feats": {
+   "verified": true,
+   "name": "VaultCoreNftFactory",
+   "proxy": false,
+   "impl": null,
+   "compiler": "v0.8.28+commit.7893614a",
+   "custom_verbs": [
+    "accrue",
+    "borrow",
+    "collateral",
+    "convert",
+    "deposit",
+    "flash",
+    "issue",
+    "lock",
+    "nav",
+    "oracle",
+    "redeem",
+    "stake",
+    "strateg",
+    "supply",
+    "swap",
+    "unlock",
+    "vault",
+    "withdraw",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "acceptownership",
+    "address_book_cooldown_change_period",
+    "addressbookcooldownendsat",
+    "createvaultcore",
+    "getapproved",
+    "initialcoreaddressbook",
+    "isapprovedforall",
+    "nexttokenid",
+    "ownerof",
+    "ownerofvault",
+    "pendingowner",
+    "protocolmanager",
+    "safetransferfrom",
+    "setapprovalforall",
+    "setinitialcoreaddressbook",
+    "setprotocolmanager",
+    "supportsinterface",
+    "tokenidbyvault",
+    "tokenuri",
+    "vaultbytokenid"
+   ],
+   "is_bare": false,
+   "src_hash": "2a21afeb24cbdb7f",
+   "src_len": 239896
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.88,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "Basalt Vault",
+    "slug": "basalt-vault",
+    "category": "Yield",
+    "address": "0x08e466fb09617d16ed27da9ea43ba601665f3b89",
+    "target_chains": {
+     "arbitrum": 120221
+    },
+    "tvl": 120221,
+    "listed_age_days": 35.4,
+    "source": "adapter",
+    "module": "basalt-vault/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "arbitrum:0x30529ac67d5ac5f33a4e7fe533149a567451f023": {
+  "chain": "arbitrum",
+  "address": "0x30529ac67d5ac5f33a4e7fe533149a567451f023",
+  "source": "llama",
+  "creation": {
+   "creator": "0x90cf3e1fb9d1b35fad621649ca503ea13cf37163",
+   "ts": "1727761455",
+   "block": "259167809",
+   "factory": ""
+  },
+  "feats": {
+   "verified": false,
+   "name": "",
+   "proxy": false,
+   "impl": null,
+   "compiler": "",
+   "custom_verbs": [],
+   "nonstd_funcs": [],
+   "is_bare": true,
+   "src_hash": null,
+   "src_len": 0,
+   "selector_groups": {},
+   "code_hash": "f1ddf42c415cdce1",
+   "_bytecode_scanned": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.88,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "UNCX Network V4",
+    "slug": "uncx-network-v4",
+    "category": "Token Locker",
+    "address": "0x30529ac67d5ac5f33a4e7fe533149a567451f023",
+    "target_chains": {
+     "base": 840308,
+     "arbitrum": 36692,
+     "bsc": 23822,
+     "ethereum": 1375898
+    },
+    "tvl": 2410154,
+    "listed_age_days": 45.0,
+    "source": "adapter",
+    "module": "unicrypt-v4/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "arbitrum:0x6a76da1eb2cbe8b0d52cfe122c4b7f0ca5a940ef": {
+  "chain": "arbitrum",
+  "address": "0x6a76da1eb2cbe8b0d52cfe122c4b7f0ca5a940ef",
+  "source": "llama",
+  "creation": {
+   "creator": "0x90cf3e1fb9d1b35fad621649ca503ea13cf37163",
+   "ts": "1724675014",
+   "block": "246903069",
+   "factory": ""
+  },
+  "feats": {
+   "verified": false,
+   "name": "",
+   "proxy": false,
+   "impl": null,
+   "compiler": "",
+   "custom_verbs": [],
+   "nonstd_funcs": [],
+   "is_bare": true,
+   "src_hash": null,
+   "src_len": 0,
+   "selector_groups": {},
+   "code_hash": "3fd2797524ea39ad",
+   "_bytecode_scanned": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.88,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "UNCX Network V4",
+    "slug": "uncx-network-v4",
+    "category": "Token Locker",
+    "address": "0x6a76da1eb2cbe8b0d52cfe122c4b7f0ca5a940ef",
+    "target_chains": {
+     "base": 840308,
+     "arbitrum": 36692,
+     "bsc": 23822,
+     "ethereum": 1375898
+    },
+    "tvl": 2410154,
+    "listed_age_days": 45.0,
+    "source": "adapter",
+    "module": "unicrypt-v4/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "arbitrum:0x93590f9a18ed444dd90ecbeca094aa9367452472": {
+  "chain": "arbitrum",
+  "address": "0x93590f9a18ed444dd90ecbeca094aa9367452472",
+  "source": "llama",
+  "creation": {
+   "creator": "0xbbc5a34000b7655ac469020944d4a550727bd0a4",
+   "ts": "1784341037",
+   "block": "485000685",
+   "factory": "",
+   "clone_impl": "0x0000007f00000000000000000000000003825da2"
+  },
+  "feats": {
+   "verified": false,
+   "name": "",
+   "proxy": true,
+   "impl": "0x0000007f00000000000000000000000003825da2",
+   "compiler": "",
+   "custom_verbs": [],
+   "nonstd_funcs": [],
+   "is_bare": false,
+   "src_hash": null,
+   "src_len": 0,
+   "selector_groups": {},
+   "code_hash": "fd488f04f2c74a7f",
+   "_bytecode_scanned": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.88,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "AutoRange",
+    "slug": "autorange",
+    "category": "Dexs",
+    "address": "0x93590f9a18ed444dd90ecbeca094aa9367452472",
+    "target_chains": {
+     "arbitrum": 99150
+    },
+    "tvl": 104057,
+    "listed_age_days": 25.2,
+    "source": "adapter",
+    "module": "autorange/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "arbitrum:0xd88f38f930b7952f2db2432cb002e7abbf3dd869": {
+  "chain": "arbitrum",
+  "address": "0xd88f38f930b7952f2db2432cb002e7abbf3dd869",
+  "source": "llama",
+  "creation": {
+   "creator": "0x2179a60856e37dfeaaca0ab043b931fe224b27b6",
+   "ts": "1737487326",
+   "block": "297842893",
+   "factory": "0x4e59b44847b379578588920ca78fbf26c0b4956c"
+  },
+  "feats": {
+   "verified": true,
+   "name": "PositionManager",
+   "proxy": true,
+   "impl": "0xd88f38f930b7952f2db2432cb002e7abbf3dd869",
+   "compiler": "v0.8.26+commit.8a97fa7a",
+   "custom_verbs": [
+    "accrue",
+    "claim",
+    "convert",
+    "deposit",
+    "flash",
+    "issue",
+    "lock",
+    "principal",
+    "settle",
+    "supply",
+    "swap",
+    "unlock",
+    "withdraw",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "getapproved",
+    "getpoolandpositioninfo",
+    "getpositionliquidity",
+    "initializepool",
+    "isapprovedforall",
+    "modifyliquidities",
+    "modifyliquiditieswithoutunlock",
+    "msgsender",
+    "multicall",
+    "nexttokenid",
+    "ownerof",
+    "permit2",
+    "permitbatch",
+    "permitforall",
+    "poolkeys",
+    "poolmanager",
+    "positioninfo",
+    "revokenonce",
+    "safetransferfrom",
+    "setapprovalforall",
+    "subscribe",
+    "subscriber",
+    "supportsinterface",
+    "tokendescriptor",
+    "tokenuri",
+    "unlockcallback",
+    "unsubscribe",
+    "unsubscribegaslimit",
+    "weth9"
+   ],
+   "is_bare": false,
+   "src_hash": "e222f8ca82eedff8",
+   "src_len": 247204,
+   "impl_name": "PositionManager",
+   "impl_verified": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.88,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "UNCX Network V4",
+    "slug": "uncx-network-v4",
+    "category": "Token Locker",
+    "address": "0xd88f38f930b7952f2db2432cb002e7abbf3dd869",
+    "target_chains": {
+     "base": 840308,
+     "arbitrum": 36692,
+     "bsc": 23822,
+     "ethereum": 1375898
+    },
+    "tvl": 2410154,
+    "listed_age_days": 45.0,
+    "source": "adapter",
+    "module": "unicrypt-v4/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 20,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "arbitrum:0xfd52659dd221356e0f703cfa070c1213a0a1575b": {
+  "chain": "arbitrum",
+  "address": "0xfd52659dd221356e0f703cfa070c1213a0a1575b",
+  "source": "llama",
+  "creation": {
+   "creator": "0x90cf3e1fb9d1b35fad621649ca503ea13cf37163",
+   "ts": "1768455235",
+   "block": "421515019",
+   "factory": ""
+  },
+  "feats": {
+   "verified": true,
+   "name": "UniV4LiquidityLockerV3",
+   "proxy": false,
+   "impl": null,
+   "compiler": "v0.8.26+commit.8a97fa7a",
+   "custom_verbs": [
+    "accrue",
+    "claim",
+    "convert",
+    "flash",
+    "issue",
+    "lock",
+    "principal",
+    "settle",
+    "stake",
+    "supply",
+    "swap",
+    "unlock",
+    "withdraw",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "adminrescueeth",
+    "adminrescuetokens",
+    "auto_collect_account",
+    "baseextension",
+    "baseuri",
+    "blacklistedhooks",
+    "collect",
+    "collectfee",
+    "eternal_lock",
+    "fee_addr_collect",
+    "fee_addr_lp",
+    "fee_denominator",
+    "flatfee",
+    "getapproved",
+    "getlockinfo",
+    "getuserlockat",
+    "getuserlockcount",
+    "isapprovedforall",
+    "islocked",
+    "lockfrommigration",
+    "locknftposition",
+    "locks",
+    "lpfee",
+    "migrate",
+    "migrator",
+    "native_eth",
+    "onerc721received",
+    "ownerof",
+    "permissionmode",
+    "poolmanager",
+    "positionmanager",
+    "relock",
+    "safetransferfrom",
+    "setapprovalforall",
+    "setbaseextension",
+    "setbaseuri",
+    "setcollectaddress",
+    "setfeeaddresses",
+    "setfees",
+    "setflatfee"
+   ],
+   "is_bare": false,
+   "src_hash": "f1bb48df433b1800",
+   "src_len": 326857
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.88,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "UNCX Network V4",
+    "slug": "uncx-network-v4",
+    "category": "Token Locker",
+    "address": "0xfd52659dd221356e0f703cfa070c1213a0a1575b",
+    "target_chains": {
+     "base": 840308,
+     "arbitrum": 36692,
+     "bsc": 23822,
+     "ethereum": 1375898
+    },
+    "tvl": 2410154,
+    "listed_age_days": 45.0,
+    "source": "adapter",
+    "module": "unicrypt-v4/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 1,
+   "nft_syms": [
+    "UNI-V4-POSM"
+   ]
+  },
+  "_holdings_done": true
+ },
+ "arbitrum:0x0b7b4b6965112a31b202be1537437fb9ccf04776": {
+  "chain": "arbitrum",
+  "address": "0x0b7b4b6965112a31b202be1537437fb9ccf04776",
+  "source": "llama",
+  "creation": {
+   "creator": "0xdc382cdf2a25790f535a518ec26958c227e9dcf2",
+   "ts": "1783935765",
+   "block": "483378961",
+   "factory": "0xf51de054253a23f95775294623d03b0d74530ebb"
+  },
+  "feats": {
+   "verified": false,
+   "name": "",
+   "proxy": true,
+   "impl": "0x0000000000ac46824e664881581f0e105bb5e492",
+   "compiler": "",
+   "custom_verbs": [],
+   "nonstd_funcs": [],
+   "is_bare": false,
+   "src_hash": null,
+   "src_len": 0,
+   "impl_name": "",
+   "impl_verified": false,
+   "selector_groups": {},
+   "code_hash": "c7d1b103cd435b0a",
+   "proxy_or_minimal": true,
+   "_bytecode_scanned": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.88,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "T3tris Finance",
+    "slug": "t3tris-finance",
+    "category": "Onchain Capital Allocator",
+    "address": "0x0b7b4b6965112a31b202be1537437fb9ccf04776",
+    "target_chains": {
+     "arbitrum": 11349261
+    },
+    "tvl": 12022129,
+    "listed_age_days": 53.0,
+    "source": "adapter+config",
+    "module": "t3tris-finance/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 1,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "arbitrum:0xd4e8582e36af0e0d5c1bcd8303984870b086d3d2": {
+  "chain": "arbitrum",
+  "address": "0xd4e8582e36af0e0d5c1bcd8303984870b086d3d2",
+  "source": "llama",
+  "creation": {
+   "creator": "0xb5ac95f643dbcc2ccfbaced200c654572e6f66b0",
+   "ts": "1765851233",
+   "block": "411090938",
+   "factory": ""
+  },
+  "feats": {
+   "verified": true,
+   "name": "RestrictedVaultFactory",
+   "proxy": false,
+   "impl": null,
+   "compiler": "v0.8.18+commit.87f61d96",
+   "custom_verbs": [
+    "convert",
+    "deposit",
+    "lock",
+    "settle",
+    "swap",
+    "vault",
+    "withdraw",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "acceptownership",
+    "adaptertypebytecode",
+    "addadaptertype",
+    "addvaulttype",
+    "createadapter",
+    "createvault",
+    "defaultdeposittolerance",
+    "deployedadapteraddrtoid",
+    "deployedadapterinfo",
+    "feebps",
+    "feereceiver",
+    "initializevault",
+    "nextadaptertypeid",
+    "nextdeployedadapterid",
+    "nextvaultid",
+    "nextvaulttypeid",
+    "pendingowner",
+    "positionmanager",
+    "revokeadaptertype",
+    "revokevaulttype",
+    "setdefaultdeposittolerance",
+    "setfeebps",
+    "setfeereceiver",
+    "vaultaddrtoid",
+    "vaultinfo",
+    "vaulttypebytecode",
+    "wasdeployedbyfactory"
+   ],
+   "is_bare": false,
+   "src_hash": "ad812d856d24cf61",
+   "src_len": 63348
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.88,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "Saffron Vaults",
+    "slug": "saffron-vaults",
+    "category": "Yield",
+    "address": "0xd4e8582e36af0e0d5c1bcd8303984870b086d3d2",
+    "target_chains": {
+     "ethereum": 56276,
+     "arbitrum": 111303
+    },
+    "tvl": 453522,
+    "listed_age_days": 20.0,
+    "source": "adapter",
+    "module": "saffron-v2/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "arbitrum:0xbd216513d74c8cf14cf4747e6aaa6420ff64ee9e": {
+  "chain": "arbitrum",
+  "address": "0xbd216513d74c8cf14cf4747e6aaa6420ff64ee9e",
+  "source": "llama",
+  "creation": {
+   "creator": "0x629f191ea025a68025457275599c81bf418cade3",
+   "ts": "1752268734",
+   "block": "356698846",
+   "factory": "0x4e59b44847b379578588920ca78fbf26c0b4956c"
+  },
+  "feats": {
+   "verified": true,
+   "name": "PositionManager",
+   "proxy": false,
+   "impl": null,
+   "compiler": "v0.8.26+commit.8a97fa7a",
+   "custom_verbs": [
+    "accrue",
+    "claim",
+    "convert",
+    "deposit",
+    "flash",
+    "issue",
+    "lock",
+    "principal",
+    "settle",
+    "supply",
+    "swap",
+    "unlock",
+    "withdraw",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "getapproved",
+    "getpoolandpositioninfo",
+    "getpositionliquidity",
+    "initializepool",
+    "isapprovedforall",
+    "modifyliquidities",
+    "modifyliquiditieswithoutunlock",
+    "msgsender",
+    "multicall",
+    "nexttokenid",
+    "ownerof",
+    "permit2",
+    "permitbatch",
+    "permitforall",
+    "poolkeys",
+    "poolmanager",
+    "positioninfo",
+    "revokenonce",
+    "safetransferfrom",
+    "setapprovalforall",
+    "subscribe",
+    "subscriber",
+    "supportsinterface",
+    "tokendescriptor",
+    "tokenuri",
+    "unlockcallback",
+    "unsubscribe",
+    "unsubscribegaslimit",
+    "weth9"
+   ],
+   "is_bare": false,
+   "src_hash": "e222f8ca82eedff8",
+   "src_len": 247204
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.88,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "UNCX Network V4",
+    "slug": "uncx-network-v4",
+    "category": "Token Locker",
+    "address": "0xbd216513d74c8cf14cf4747e6aaa6420ff64ee9e",
+    "target_chains": {
+     "base": 840308,
+     "arbitrum": 36692,
+     "bsc": 23822,
+     "ethereum": 1375898
+    },
+    "tvl": 2410154,
+    "listed_age_days": 45.0,
+    "source": "adapter",
+    "module": "unicrypt-v4/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "base:0x1a44233fae8d50f1aeb3a5d58dd426ff4814cb53": {
+  "chain": "base",
+  "address": "0x1a44233fae8d50f1aeb3a5d58dd426ff4814cb53",
+  "source": "gt",
+  "creation": {
+   "creator": "0x2d43434479d217405d47a81bf9311508e32259e9",
+   "ts": "1782769681",
+   "block": "47990167",
+   "factory": ""
+  },
+  "feats": {
+   "verified": true,
+   "name": "SquidToken",
+   "proxy": false,
+   "impl": null,
+   "compiler": "v0.8.24+commit.e11b9ed9",
+   "custom_verbs": [
+    "convert",
+    "issue",
+    "lock",
+    "reflect",
+    "supply",
+    "swap",
+    "wrap"
+   ],
+   "nonstd_funcs": [],
+   "is_bare": false,
+   "src_hash": "cb240938e00abb77",
+   "src_len": 175346
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.88,
+  "_complete": true,
+  "gt": {
+   "chain": "base",
+   "address": "0x1a44233fae8d50f1aeb3a5d58dd426ff4814cb53",
+   "symbol": "QUID",
+   "max_reserve": 896592.8449,
+   "best_quote_major": true,
+   "best_quote_sym": "USDC",
+   "earliest_created": "2026-08-03T15:39:01Z",
+   "price_usd": "0.0728403874952039",
+   "fdv_usd": "72863113.3798147",
+   "pools": [
+    {
+     "name": "QUID / USDC 0.01%",
+     "reserve": 896592.8449,
+     "quote": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+     "quote_major": true,
+     "dex": "pancakeswap-v3-base",
+     "created": "2026-08-03T15:39:01Z"
+    },
+    {
+     "name": "QUID / USDC 0.05%",
+     "reserve": 105.3618,
+     "quote": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+     "quote_major": true,
+     "dex": "uniswap-v3-base",
+     "created": "2026-08-05T14:06:17Z"
+    }
+   ],
+   "dexes": [
+    "pancakeswap-v3-base",
+    "uniswap-v3-base"
+   ],
+   "age_days": 13.51,
+   "n_pools": 2
+  },
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "base:0xefdf2e686099bd2a8d6af226652735503deb74f1": {
+  "chain": "base",
+  "address": "0xefdf2e686099bd2a8d6af226652735503deb74f1",
+  "source": "llama",
+  "creation": {
+   "creator": "0xc1149cda92b99cd17ce66d82e599707f91d24bca",
+   "ts": "1781691085",
+   "block": "47450869",
+   "factory": "0xba5ed099633d3b313e4d5f7bdc1305d3c28ba5ed"
+  },
+  "feats": {
+   "verified": true,
+   "name": "SharedVaultFactory",
+   "proxy": false,
+   "impl": null,
+   "compiler": "v0.8.28+commit.7893614a",
+   "custom_verbs": [
+    "deposit",
+    "harvest",
+    "issue",
+    "lock",
+    "nav",
+    "strateg",
+    "supply",
+    "swap",
+    "vault",
+    "vest",
+    "withdraw",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "allvaults",
+    "allvaultslength",
+    "configmanager",
+    "createvault",
+    "getvaultsbyaddress",
+    "initialize",
+    "isvault",
+    "isvaultaddress",
+    "setconfigmanager",
+    "setvaultimplementation",
+    "sweeperc1155",
+    "sweeperc20",
+    "sweeperc721",
+    "sweepnativetoken",
+    "vaultimplementation",
+    "vaultsbyaddress",
+    "weth"
+   ],
+   "is_bare": false,
+   "src_hash": "e2be27768141e5c6",
+   "src_len": 89945
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.88,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "Krystal Community Vault",
+    "slug": "krystal-community-vault",
+    "category": "Liquidity Manager",
+    "address": "0xefdf2e686099bd2a8d6af226652735503deb74f1",
+    "target_chains": {
+     "base": 199922
+    },
+    "tvl": 204971,
+    "listed_age_days": 11.5,
+    "source": "adapter",
+    "module": "krystal-community-vault/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "base:0x0d5d12de1cc71060a38f25dd9d24da1dd6eb705a": {
+  "chain": "base",
+  "address": "0x0d5d12de1cc71060a38f25dd9d24da1dd6eb705a",
+  "source": "llama",
+  "creation": {
+   "creator": "0xfd741b1c9844d7bf83671c96c95bf8ad8aca4ca4",
+   "ts": "1770017039",
+   "block": "41613846",
+   "factory": ""
+  },
+  "feats": {
+   "verified": true,
+   "name": "TransparentUpgradeableProxy",
+   "proxy": true,
+   "impl": "0x1eb6899407e9b85f7b430bcc18c737a88b2a3222",
+   "compiler": "v0.8.29+commit.ab55807c",
+   "custom_verbs": [
+    "convert",
+    "lock"
+   ],
+   "nonstd_funcs": [],
+   "is_bare": null,
+   "src_hash": "14d3c530372e57cf",
+   "src_len": 35448,
+   "impl_name": "",
+   "impl_verified": false
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.88,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "Surge Credit",
+    "slug": "surge-credit",
+    "category": "Lending",
+    "address": "0x0d5d12de1cc71060a38f25dd9d24da1dd6eb705a",
+    "target_chains": {
+     "base": 399036
+    },
+    "tvl": 812903,
+    "listed_age_days": 18.2,
+    "source": "adapter",
+    "module": "surgecredit/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 2,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "base:0xadedd8ab6de832766fedf0fac4992e5c4d3ea18a": {
+  "chain": "base",
+  "address": "0xadedd8ab6de832766fedf0fac4992e5c4d3ea18a",
+  "source": "llama",
+  "creation": {
+   "creator": "0x3448f8c366047d76b6b58bb4ef225e4454b1b5ff",
+   "ts": "1783363115",
+   "block": "48286884",
+   "factory": "0x64f0a91eb4466267a9331d0c1c493b350263a8ad"
+  },
+  "feats": {
+   "verified": true,
+   "name": "Midnight",
+   "proxy": false,
+   "impl": null,
+   "compiler": "0.8.34+commit.80d5c536",
+   "custom_verbs": [
+    "accrue",
+    "borrow",
+    "claim",
+    "collateral",
+    "flash",
+    "issue",
+    "liquidat",
+    "lock",
+    "maturity",
+    "oracle",
+    "repay",
+    "settle",
+    "supply",
+    "unlock",
+    "withdraw"
+   ],
+   "nonstd_funcs": [
+    "claimablesettlementfee",
+    "claimcontinuousfee",
+    "claimsettlementfee",
+    "collateral",
+    "collateralbitmap",
+    "configurator",
+    "consumed",
+    "continuousfee",
+    "continuousfeecredit",
+    "credit",
+    "debt",
+    "defaultcontinuousfee",
+    "defaultsettlementfeecbp",
+    "enableliquidationcursor",
+    "enablelltv",
+    "feeclaimer",
+    "feesetter",
+    "flashloan",
+    "isauthorized",
+    "ishealthy",
+    "isliquidationcursorenabled",
+    "islltvenabled",
+    "lastaccrual",
+    "lastlossfactor",
+    "liquidate",
+    "liquidationlocked",
+    "lossfactor",
+    "marketstate",
+    "multicall",
+    "pendingfee",
+    "position",
+    "repay",
+    "setconfigurator",
+    "setconsumed",
+    "setdefaultcontinuousfee",
+    "setdefaultsettlementfee",
+    "setfeeclaimer",
+    "setfeesetter",
+    "setisauthorized",
+    "setmarketcontinuousfee"
+   ],
+   "is_bare": false,
+   "src_hash": "18dad6b55c55aafe",
+   "src_len": 80460
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.88,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "Morpho Midnight",
+    "slug": "morpho-midnight",
+    "category": "Lending",
+    "address": "0xadedd8ab6de832766fedf0fac4992e5c4d3ea18a",
+    "target_chains": {
+     "base": 5928834
+    },
+    "tvl": 3369678,
+    "listed_age_days": 25.3,
+    "source": "adapter",
+    "module": "morpho-midnight/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [
+    {
+     "sym": "CBBTC",
+     "amt": 30.9745,
+     "usd": 1988502
+    },
+    {
+     "sym": "WETH",
+     "amt": 454.4078,
+     "usd": 869050
+    },
+    {
+     "sym": "CBETH",
+     "amt": 241.3458,
+     "usd": 524469
+    },
+    {
+     "sym": "USDC",
+     "amt": 14478.6493,
+     "usd": 14475
+    },
+    {
+     "sym": "EURC",
+     "amt": 8.8118,
+     "usd": 10
+    },
+    {
+     "sym": "MORPHO",
+     "amt": 4.0054,
+     "usd": 8
+    }
+   ],
+   "holdings_usd": 3396513,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 19,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "base:0xf6a70085b7f79fa76b04ebf7a2d7d87c3c5c04bc": {
+  "chain": "base",
+  "address": "0xf6a70085b7f79fa76b04ebf7a2d7d87c3c5c04bc",
+  "source": "llama",
+  "creation": {
+   "creator": "0xff706eaeef1b13d7b5231c236c25e4f815522bde",
+   "ts": "1783800053",
+   "block": "48505353",
+   "factory": "0x4501125508079a99ebbebce205dec9593c2b5857"
+  },
+  "feats": {
+   "verified": true,
+   "name": "VaultV2",
+   "proxy": false,
+   "impl": null,
+   "compiler": "v0.8.28+commit.7893614a",
+   "custom_verbs": [
+    "accrue",
+    "convert",
+    "deposit",
+    "distribut",
+    "flash",
+    "issue",
+    "lock",
+    "redeem",
+    "supply",
+    "vault",
+    "vest",
+    "withdraw"
+   ],
+   "nonstd_funcs": [
+    "_totalassets",
+    "abdicate",
+    "abdicated",
+    "absolutecap",
+    "accrueinterest",
+    "accrueinterestview",
+    "adapterregistry",
+    "adapters",
+    "adapterslength",
+    "addadapter",
+    "allocate",
+    "allocation",
+    "asset",
+    "canreceiveassets",
+    "canreceiveshares",
+    "cansendassets",
+    "cansendshares",
+    "converttoassets",
+    "converttoshares",
+    "curator",
+    "deallocate",
+    "decreaseabsolutecap",
+    "decreaserelativecap",
+    "decreasetimelock",
+    "deposit",
+    "executableat",
+    "firsttotalassets",
+    "forcedeallocate",
+    "forcedeallocatepenalty",
+    "increaseabsolutecap",
+    "increaserelativecap",
+    "increasetimelock",
+    "isadapter",
+    "isallocator",
+    "issentinel",
+    "lastupdate",
+    "liquidityadapter",
+    "liquiditydata",
+    "managementfee",
+    "managementfeerecipient"
+   ],
+   "is_bare": false,
+   "src_hash": "40b8eab2b02cde64",
+   "src_len": 62406
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.88,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "Morpho Midnight",
+    "slug": "morpho-midnight",
+    "category": "Lending",
+    "address": "0xf6a70085b7f79fa76b04ebf7a2d7d87c3c5c04bc",
+    "target_chains": {
+     "base": 5928834
+    },
+    "tvl": 3369678,
+    "listed_age_days": 25.3,
+    "source": "adapter",
+    "module": "morpho-midnight/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "base:0xe690a58ef52854513462745237f6a213a0d54df1": {
+  "chain": "base",
+  "address": "0xe690a58ef52854513462745237f6a213a0d54df1",
+  "source": "llama",
+  "creation": {
+   "creator": "0xff706eaeef1b13d7b5231c236c25e4f815522bde",
+   "ts": "1783800061",
+   "block": "48505357",
+   "factory": "0x4501125508079a99ebbebce205dec9593c2b5857"
+  },
+  "feats": {
+   "verified": true,
+   "name": "VaultV2",
+   "proxy": false,
+   "impl": null,
+   "compiler": "v0.8.28+commit.7893614a",
+   "custom_verbs": [
+    "accrue",
+    "convert",
+    "deposit",
+    "distribut",
+    "flash",
+    "issue",
+    "lock",
+    "redeem",
+    "supply",
+    "vault",
+    "vest",
+    "withdraw"
+   ],
+   "nonstd_funcs": [
+    "_totalassets",
+    "abdicate",
+    "abdicated",
+    "absolutecap",
+    "accrueinterest",
+    "accrueinterestview",
+    "adapterregistry",
+    "adapters",
+    "adapterslength",
+    "addadapter",
+    "allocate",
+    "allocation",
+    "asset",
+    "canreceiveassets",
+    "canreceiveshares",
+    "cansendassets",
+    "cansendshares",
+    "converttoassets",
+    "converttoshares",
+    "curator",
+    "deallocate",
+    "decreaseabsolutecap",
+    "decreaserelativecap",
+    "decreasetimelock",
+    "deposit",
+    "executableat",
+    "firsttotalassets",
+    "forcedeallocate",
+    "forcedeallocatepenalty",
+    "increaseabsolutecap",
+    "increaserelativecap",
+    "increasetimelock",
+    "isadapter",
+    "isallocator",
+    "issentinel",
+    "lastupdate",
+    "liquidityadapter",
+    "liquiditydata",
+    "managementfee",
+    "managementfeerecipient"
+   ],
+   "is_bare": false,
+   "src_hash": "f2ab052e1b3ae335",
+   "src_len": 62406
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.88,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "Morpho Midnight",
+    "slug": "morpho-midnight",
+    "category": "Lending",
+    "address": "0xe690a58ef52854513462745237f6a213a0d54df1",
+    "target_chains": {
+     "base": 5928834
+    },
+    "tvl": 3369678,
+    "listed_age_days": 25.3,
+    "source": "adapter",
+    "module": "morpho-midnight/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "base:0xfa750dd0099eadb72d401244de73ce7b89edf90f": {
+  "chain": "base",
+  "address": "0xfa750dd0099eadb72d401244de73ce7b89edf90f",
+  "source": "llama",
+  "creation": {
+   "creator": "0xff706eaeef1b13d7b5231c236c25e4f815522bde",
+   "ts": "1783800067",
+   "block": "48505360",
+   "factory": "0x4501125508079a99ebbebce205dec9593c2b5857"
+  },
+  "feats": {
+   "verified": true,
+   "name": "VaultV2",
+   "proxy": false,
+   "impl": null,
+   "compiler": "v0.8.28+commit.7893614a",
+   "custom_verbs": [
+    "accrue",
+    "convert",
+    "deposit",
+    "distribut",
+    "flash",
+    "issue",
+    "lock",
+    "redeem",
+    "supply",
+    "vault",
+    "vest",
+    "withdraw"
+   ],
+   "nonstd_funcs": [
+    "_totalassets",
+    "abdicate",
+    "abdicated",
+    "absolutecap",
+    "accrueinterest",
+    "accrueinterestview",
+    "adapterregistry",
+    "adapters",
+    "adapterslength",
+    "addadapter",
+    "allocate",
+    "allocation",
+    "asset",
+    "canreceiveassets",
+    "canreceiveshares",
+    "cansendassets",
+    "cansendshares",
+    "converttoassets",
+    "converttoshares",
+    "curator",
+    "deallocate",
+    "decreaseabsolutecap",
+    "decreaserelativecap",
+    "decreasetimelock",
+    "deposit",
+    "executableat",
+    "firsttotalassets",
+    "forcedeallocate",
+    "forcedeallocatepenalty",
+    "increaseabsolutecap",
+    "increaserelativecap",
+    "increasetimelock",
+    "isadapter",
+    "isallocator",
+    "issentinel",
+    "lastupdate",
+    "liquidityadapter",
+    "liquiditydata",
+    "managementfee",
+    "managementfeerecipient"
+   ],
+   "is_bare": false,
+   "src_hash": "d30ac70edfec9f17",
+   "src_len": 62406
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.88,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "Morpho Midnight",
+    "slug": "morpho-midnight",
+    "category": "Lending",
+    "address": "0xfa750dd0099eadb72d401244de73ce7b89edf90f",
+    "target_chains": {
+     "base": 5928834
+    },
+    "tvl": 3369678,
+    "listed_age_days": 25.3,
+    "source": "adapter",
+    "module": "morpho-midnight/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "base:0x6a76da1eb2cbe8b0d52cfe122c4b7f0ca5a940ef": {
+  "chain": "base",
+  "address": "0x6a76da1eb2cbe8b0d52cfe122c4b7f0ca5a940ef",
+  "source": "llama",
+  "creation": {
+   "creator": "0x90cf3e1fb9d1b35fad621649ca503ea13cf37163",
+   "ts": "1727761095",
+   "block": "20485874",
+   "factory": ""
+  },
+  "feats": {
+   "verified": false,
+   "name": "",
+   "proxy": false,
+   "impl": null,
+   "compiler": null,
+   "custom_verbs": [],
+   "nonstd_funcs": [],
+   "is_bare": true,
+   "src_hash": null,
+   "src_len": 0,
+   "selector_groups": {},
+   "code_hash": "5ca9424414c47277",
+   "_bytecode_scanned": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.88,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "UNCX Network V4",
+    "slug": "uncx-network-v4",
+    "category": "Token Locker",
+    "address": "0x6a76da1eb2cbe8b0d52cfe122c4b7f0ca5a940ef",
+    "target_chains": {
+     "base": 840308,
+     "arbitrum": 36692,
+     "bsc": 23822,
+     "ethereum": 1375898
+    },
+    "tvl": 2410154,
+    "listed_age_days": 45.0,
+    "source": "adapter",
+    "module": "unicrypt-v4/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 8,
+   "nft_syms": [
+    "ABSTRACT-AIRDROP",
+    "CAKE",
+    "JUP",
+    "SUI-NFT",
+    "ZKSYNC-NFT - claim : zk-reward.top/claim"
+   ]
+  },
+  "_holdings_done": true
+ },
+ "base:0xa55d5ce984e9e933732cdf51095af8f3fb374ac8": {
+  "chain": "base",
+  "address": "0xa55d5ce984e9e933732cdf51095af8f3fb374ac8",
+  "source": "llama",
+  "creation": {
+   "creator": "0x90cf3e1fb9d1b35fad621649ca503ea13cf37163",
+   "ts": "1741601463",
+   "block": "27406058",
+   "factory": ""
+  },
+  "feats": {
+   "verified": false,
+   "name": "",
+   "proxy": false,
+   "impl": null,
+   "compiler": null,
+   "custom_verbs": [],
+   "nonstd_funcs": [],
+   "is_bare": true,
+   "src_hash": null,
+   "src_len": 0,
+   "selector_groups": {},
+   "code_hash": "a63a8c14d82a9f9c",
+   "_bytecode_scanned": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.88,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "UNCX Network V4",
+    "slug": "uncx-network-v4",
+    "category": "Token Locker",
+    "address": "0xa55d5ce984e9e933732cdf51095af8f3fb374ac8",
+    "target_chains": {
+     "base": 840308,
+     "arbitrum": 36692,
+     "bsc": 23822,
+     "ethereum": 1375898
+    },
+    "tvl": 2410154,
+    "listed_age_days": 45.0,
+    "source": "adapter",
+    "module": "unicrypt-v4/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 0,
+   "n_nft_positions": 0,
+   "nft_syms": []
+  },
+  "_holdings_done": true
+ },
+ "base:0x1ec811ad6039e33b86458cdb267667af083261ed": {
+  "chain": "base",
+  "address": "0x1ec811ad6039e33b86458cdb267667af083261ed",
+  "source": "llama",
+  "creation": {
+   "creator": "0x90cf3e1fb9d1b35fad621649ca503ea13cf37163",
+   "ts": "1738434055",
+   "block": "25822354",
+   "factory": ""
+  },
+  "feats": {
+   "verified": true,
+   "name": "UniV4LiquidityLocker",
+   "proxy": false,
+   "impl": null,
+   "compiler": "0.8.26+commit.8a97fa7a",
+   "custom_verbs": [
+    "accrue",
+    "claim",
+    "convert",
+    "flash",
+    "issue",
+    "lock",
+    "principal",
+    "settle",
+    "stake",
+    "supply",
+    "swap",
+    "unlock",
+    "withdraw",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "adminrescueeth",
+    "adminrescuetokens",
+    "auto_collect_account",
+    "baseextension",
+    "baseuri",
+    "blacklistedhooks",
+    "collect",
+    "collectfee",
+    "decreaseliquidity",
+    "eternal_lock",
+    "fee_addr_collect",
+    "fee_addr_lp",
+    "fee_denominator",
+    "flatfee",
+    "getapproved",
+    "getlockinfo",
+    "getuserlockat",
+    "getuserlockcount",
+    "isapprovedforall",
+    "islocked",
+    "locknftposition",
+    "locks",
+    "lpfee",
+    "migrate",
+    "migrator",
+    "onerc721received",
+    "ownerof",
+    "permissionmode",
+    "poolmanager",
+    "positionmanager",
+    "relock",
+    "safetransferfrom",
+    "setapprovalforall",
+    "setbaseextension",
+    "setbaseuri",
+    "setcollectaddress",
+    "setfeeaddresses",
+    "setfees",
+    "setflatfee",
+    "sethookblacklist"
+   ],
+   "is_bare": false,
+   "src_hash": "9b0fa60ca715e285",
+   "src_len": 302946
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.88,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "UNCX Network V4",
+    "slug": "uncx-network-v4",
+    "category": "Token Locker",
+    "address": "0x1ec811ad6039e33b86458cdb267667af083261ed",
+    "target_chains": {
+     "base": 840308,
+     "arbitrum": 36692,
+     "bsc": 23822,
+     "ethereum": 1375898
+    },
+    "tvl": 2410154,
+    "listed_age_days": 45.0,
+    "source": "adapter",
+    "module": "unicrypt-v4/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 2,
+   "n_nft_positions": 1,
+   "nft_syms": [
+    "UNI-V4-POSM"
+   ]
+  },
+  "_holdings_done": true
+ },
+ "base:0x7c5f5a4bbd8fd63184577525326123b519429bdc": {
+  "chain": "base",
+  "address": "0x7c5f5a4bbd8fd63184577525326123b519429bdc",
+  "source": "llama",
+  "creation": {
+   "creator": "0x2179a60856e37dfeaaca0ab043b931fe224b27b6",
+   "ts": "1737491333",
+   "block": "25350993",
+   "factory": "0x4e59b44847b379578588920ca78fbf26c0b4956c"
+  },
+  "feats": {
+   "verified": true,
+   "name": "PositionManager",
+   "proxy": false,
+   "impl": null,
+   "compiler": "0.8.26+commit.8a97fa7a",
+   "custom_verbs": [
+    "accrue",
+    "claim",
+    "convert",
+    "deposit",
+    "flash",
+    "issue",
+    "lock",
+    "principal",
+    "settle",
+    "supply",
+    "swap",
+    "unlock",
+    "withdraw",
+    "wrap"
+   ],
+   "nonstd_funcs": [
+    "getapproved",
+    "getpoolandpositioninfo",
+    "getpositionliquidity",
+    "initializepool",
+    "isapprovedforall",
+    "modifyliquidities",
+    "modifyliquiditieswithoutunlock",
+    "msgsender",
+    "multicall",
+    "nexttokenid",
+    "ownerof",
+    "permit2",
+    "permitbatch",
+    "permitforall",
+    "poolkeys",
+    "poolmanager",
+    "positioninfo",
+    "revokenonce",
+    "safetransferfrom",
+    "setapprovalforall",
+    "subscribe",
+    "subscriber",
+    "supportsinterface",
+    "tokendescriptor",
+    "tokenuri",
+    "unlockcallback",
+    "unsubscribe",
+    "unsubscribegaslimit",
+    "weth9"
+   ],
+   "is_bare": false,
+   "src_hash": "6aeafe0237b3b78c",
+   "src_len": 464105
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "own": "0"
+  },
+  "native_price": 1901.88,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "UNCX Network V4",
+    "slug": "uncx-network-v4",
+    "category": "Token Locker",
+    "address": "0x7c5f5a4bbd8fd63184577525326123b519429bdc",
+    "target_chains": {
+     "base": 840308,
+     "arbitrum": 36692,
+     "bsc": 23822,
+     "ethereum": 1375898
+    },
+    "tvl": 2410154,
+    "listed_age_days": 45.0,
+    "source": "adapter",
+    "module": "unicrypt-v4/index.js"
+   }
+  ],
+  "holdings": {
+   "top": [
+    {
+     "sym": "CYPR",
+     "amt": 0.0936,
+     "usd": 0
+    },
+    {
+     "sym": "RISE",
+     "amt": 0.0035,
+     "usd": 0
+    },
+    {
+     "sym": "REPPO",
+     "amt": 0.0001,
+     "usd": 0
+    },
+    {
+     "sym": "TRUST",
+     "amt": 0.0,
+     "usd": 0
+    },
+    {
+     "sym": "KAT",
+     "amt": 0.0002,
+     "usd": 0
+    },
+    {
+     "sym": "CLAWD",
+     "amt": 0.0536,
+     "usd": 0
+    },
+    {
+     "sym": "MEZO",
+     "amt": 0.0,
+     "usd": 0
+    }
+   ],
+   "holdings_usd": 0,
+   "own_usd": 0,
+   "native_amt": 0.0,
+   "native_usd": 0,
+   "n_erc20": 445,
+   "n_nft_positions": 9,
+   "nft_syms": [
+    "CAKE",
+    "HYPEDROP",
+    "INT",
+    "JUP",
+    "SUI-NFT",
+    "SUI52"
+   ]
+  },
+  "_holdings_done": true
+ },
+ "bsc:0x277add739c6e0477616948357af9e79fe1ec9b80": {
+  "chain": "bsc",
+  "address": "0x277add739c6e0477616948357af9e79fe1ec9b80",
+  "source": "gt",
+  "creation": {
+   "creator": null,
+   "ts": null,
+   "factory": "",
+   "clone_impl": null
+  },
+  "feats": {
+   "verified": false,
+   "name": "AEON",
+   "proxy": false,
+   "impl": null,
+   "custom_verbs": [],
+   "selector_groups": {},
+   "code_hash": "6824e851d72052a5",
+   "decimals": 8,
+   "is_bare": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "5000000000000000000",
+   "stable2": "0",
+   "busd": "0",
+   "btcb": "0",
+   "own": "55493447422"
+  },
+  "native_price": null,
+  "_complete": true,
+  "gt": {
+   "chain": "bsc",
+   "address": "0x277add739c6e0477616948357af9e79fe1ec9b80",
+   "symbol": "AEON",
+   "max_reserve": 1578450.5675,
+   "best_quote_major": true,
+   "best_quote_sym": "USDT",
+   "earliest_created": "2026-07-26T07:09:32Z",
+   "price_usd": "0.0767693230750083",
+   "fdv_usd": "76756134.7199716",
+   "pools": [
+    {
+     "name": "AEON / USDT 0.007%",
+     "reserve": 1578450.5675,
+     "quote": "0x55d398326f99059ff775485246999027b3197955",
+     "quote_major": true,
+     "dex": "pancakeswap-infinity-clmm",
+     "created": "2026-07-26T07:09:32Z"
+    }
+   ],
+   "dexes": [
+    "pancakeswap-infinity-clmm"
+   ],
+   "age_days": 21.86,
+   "n_pools": 1
+  }
+ },
+ "bsc:0xeec6574eabba52bac3f0277f2cd5ac7e67197886": {
+  "chain": "bsc",
+  "address": "0xeec6574eabba52bac3f0277f2cd5ac7e67197886",
+  "source": "gt",
+  "creation": {
+   "creator": null,
+   "ts": null,
+   "factory": "",
+   "clone_impl": null
+  },
+  "feats": {
+   "verified": false,
+   "name": "KII",
+   "proxy": false,
+   "impl": null,
+   "custom_verbs": [],
+   "selector_groups": {},
+   "code_hash": "f7869d822cd7289d",
+   "decimals": 18,
+   "is_bare": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "busd": "0",
+   "btcb": "0",
+   "own": "0"
+  },
+  "native_price": null,
+  "_complete": true,
+  "gt": {
+   "chain": "bsc",
+   "address": "0xeec6574eabba52bac3f0277f2cd5ac7e67197886",
+   "symbol": "KII",
+   "max_reserve": 1291667.7728,
+   "best_quote_major": true,
+   "best_quote_sym": "USDT",
+   "earliest_created": "2026-08-13T06:27:35Z",
+   "price_usd": "0.0673724617371978",
+   "fdv_usd": "12836692.5863799",
+   "pools": [
+    {
+     "name": "KII / USDT 0.007%",
+     "reserve": 1291667.7728,
+     "quote": "0x55d398326f99059ff775485246999027b3197955",
+     "quote_major": true,
+     "dex": "pancakeswap-infinity-clmm",
+     "created": "2026-08-13T06:27:35Z"
+    },
+    {
+     "name": "KII / USDT 0.05%",
+     "reserve": 8808.4755,
+     "quote": "0x55d398326f99059ff775485246999027b3197955",
+     "quote_major": true,
+     "dex": "pancakeswap-v3-bsc",
+     "created": "2026-08-15T01:56:25Z"
+    }
+   ],
+   "dexes": [
+    "pancakeswap-infinity-clmm",
+    "pancakeswap-v3-bsc"
+   ],
+   "age_days": 3.89,
+   "n_pools": 2
+  }
+ },
+ "bsc:0x46ceefda28dd7207059ed19b0acdc026955bb15c": {
+  "chain": "bsc",
+  "address": "0x46ceefda28dd7207059ed19b0acdc026955bb15c",
+  "source": "gt",
+  "creation": {
+   "creator": null,
+   "ts": null,
+   "factory": "",
+   "clone_impl": null
+  },
+  "feats": {
+   "verified": false,
+   "name": "GMEB",
+   "proxy": false,
+   "impl": null,
+   "custom_verbs": [],
+   "selector_groups": {},
+   "code_hash": "aabdaf5efc7320cb",
+   "decimals": 18,
+   "is_bare": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "busd": "0",
+   "btcb": "0",
+   "own": "0"
+  },
+  "native_price": null,
+  "_complete": true,
+  "gt": {
+   "chain": "bsc",
+   "address": "0x46ceefda28dd7207059ed19b0acdc026955bb15c",
+   "symbol": "GMEB",
+   "max_reserve": 1235833.3989,
+   "best_quote_major": true,
+   "best_quote_sym": "USDT",
+   "earliest_created": "2026-08-11T17:03:59Z",
+   "price_usd": "18.7248901918496",
+   "fdv_usd": "6079845.08413912",
+   "pools": [
+    {
+     "name": "GMEB / USDT 0.25%",
+     "reserve": 1235833.3989,
+     "quote": "0x55d398326f99059ff775485246999027b3197955",
+     "quote_major": true,
+     "dex": "pancakeswap-v3-bsc",
+     "created": "2026-08-11T17:03:59Z"
+    }
+   ],
+   "dexes": [
+    "pancakeswap-v3-bsc"
+   ],
+   "age_days": 5.45,
+   "n_pools": 1
+  }
+ },
+ "bsc:0xbeea1d618e533a387d941f58a7d4c9b7bd377777": {
+  "chain": "bsc",
+  "address": "0xbeea1d618e533a387d941f58a7d4c9b7bd377777",
+  "source": "gt",
+  "creation": {
+   "creator": null,
+   "ts": null,
+   "factory": "",
+   "clone_impl": "0x024f18294970b5c76c0691b87f138a0317156422"
+  },
+  "feats": {
+   "verified": false,
+   "name": "\u725b\u6765",
+   "proxy": true,
+   "impl": "0x024f18294970b5c76c0691b87f138a0317156422",
+   "custom_verbs": [],
+   "selector_groups": {},
+   "code_hash": "c7be998a7b463163",
+   "decimals": 18,
+   "is_bare": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "309990000000000000000",
+   "stable2": "0",
+   "busd": "0",
+   "btcb": "0",
+   "own": "392701809317194622611556"
+  },
+  "native_price": null,
+  "_complete": true,
+  "gt": {
+   "chain": "bsc",
+   "address": "0xbeea1d618e533a387d941f58a7d4c9b7bd377777",
+   "symbol": "\u725b\u6765",
+   "max_reserve": 1216433.0203,
+   "best_quote_major": true,
+   "best_quote_sym": "USDT",
+   "earliest_created": "2026-08-14T16:18:36Z",
+   "price_usd": "0.0427415401804345",
+   "fdv_usd": "42962136.0295495",
+   "pools": [
+    {
+     "name": "\u725b\u6765 / USDT 2.7%",
+     "reserve": -0.785884195569053,
+     "quote": "0x55d398326f99059ff775485246999027b3197955",
+     "quote_major": true,
+     "dex": "uniswap-v4-bsc",
+     "created": "2026-08-17T03:40:30Z"
+    },
+    {
+     "name": "\u725b\u6765 / USDT 0.482%",
+     "reserve": 2998.9467,
+     "quote": "0x55d398326f99059ff775485246999027b3197955",
+     "quote_major": true,
+     "dex": "uniswap-v4-bsc",
+     "created": "2026-08-17T03:37:21Z"
+    },
+    {
+     "name": "\u725b\u6765 / USDT 0.523%",
+     "reserve": 3000.2035,
+     "quote": "0x55d398326f99059ff775485246999027b3197955",
+     "quote_major": true,
+     "dex": "uniswap-v4-bsc",
+     "created": "2026-08-17T03:29:49Z"
+    },
+    {
+     "name": "\u725b\u6765 / USDT 1%",
+     "reserve": 1216433.0203,
+     "quote": "0x55d398326f99059ff775485246999027b3197955",
+     "quote_major": true,
+     "dex": "pancakeswap-v3-bsc",
+     "created": "2026-08-14T16:18:36Z"
+    }
+   ],
+   "dexes": [
+    "pancakeswap-v3-bsc",
+    "uniswap-v4-bsc"
+   ],
+   "age_days": 2.48,
+   "n_pools": 4
+  }
+ },
+ "bsc:0xb0f09ea9ae0515c3551080d4a745c8115aa30e37": {
+  "chain": "bsc",
+  "address": "0xb0f09ea9ae0515c3551080d4a745c8115aa30e37",
+  "source": "gt",
+  "creation": {
+   "creator": null,
+   "ts": null,
+   "factory": "",
+   "clone_impl": null
+  },
+  "feats": {
+   "verified": false,
+   "name": "DOS",
+   "proxy": false,
+   "impl": null,
+   "custom_verbs": [],
+   "selector_groups": {},
+   "code_hash": "9468be601dd2ea78",
+   "decimals": 18,
+   "is_bare": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "21507463796311077000",
+   "stable2": "200000000000000000000",
+   "busd": "0",
+   "btcb": "0",
+   "own": "0"
+  },
+  "native_price": null,
+  "_complete": true,
+  "gt": {
+   "chain": "bsc",
+   "address": "0xb0f09ea9ae0515c3551080d4a745c8115aa30e37",
+   "symbol": "DOS",
+   "max_reserve": 867189.1069,
+   "best_quote_major": true,
+   "best_quote_sym": "USDT",
+   "earliest_created": "2026-08-10T12:26:25Z",
+   "price_usd": "0.229975232747715",
+   "fdv_usd": "7832637.21997202",
+   "pools": [
+    {
+     "name": "DOS / USDT 0.01%",
+     "reserve": 867189.1069,
+     "quote": "0x55d398326f99059ff775485246999027b3197955",
+     "quote_major": true,
+     "dex": "pancakeswap-v3-bsc",
+     "created": "2026-08-10T12:26:25Z"
+    }
+   ],
+   "dexes": [
+    "pancakeswap-v3-bsc"
+   ],
+   "age_days": 6.64,
+   "n_pools": 1
+  }
+ },
+ "bsc:0x46f2564e0fa8248d15125e7e54173cfbdef91be7": {
+  "chain": "bsc",
+  "address": "0x46f2564e0fa8248d15125e7e54173cfbdef91be7",
+  "source": "gt",
+  "creation": {
+   "creator": null,
+   "ts": null,
+   "factory": "",
+   "clone_impl": null
+  },
+  "feats": {
+   "verified": false,
+   "name": "GRVT",
+   "proxy": false,
+   "impl": null,
+   "custom_verbs": [],
+   "selector_groups": {},
+   "code_hash": "490e0649d18fa669",
+   "decimals": 18,
+   "is_bare": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "20000000000000000000",
+   "stable2": "0",
+   "busd": "0",
+   "btcb": "0",
+   "own": "24900000000000000000"
+  },
+  "native_price": null,
+  "_complete": true,
+  "gt": {
+   "chain": "bsc",
+   "address": "0x46f2564e0fa8248d15125e7e54173cfbdef91be7",
+   "symbol": "GRVT",
+   "max_reserve": 762180.9723,
+   "best_quote_major": true,
+   "best_quote_sym": "USDT",
+   "earliest_created": "2026-07-29T06:59:40Z",
+   "price_usd": "0.290898118292857",
+   "fdv_usd": "3774222.32062389",
+   "pools": [
+    {
+     "name": "GRVT / USDT 0.007%",
+     "reserve": 762180.9723,
+     "quote": "0x55d398326f99059ff775485246999027b3197955",
+     "quote_major": true,
+     "dex": "pancakeswap-infinity-clmm",
+     "created": "2026-07-29T06:59:40Z"
+    }
+   ],
+   "dexes": [
+    "pancakeswap-infinity-clmm"
+   ],
+   "age_days": 18.87,
+   "n_pools": 1
+  }
+ },
+ "bsc:0xfe189e97832da1573e4e4ff034f4ffc3a15c7777": {
+  "chain": "bsc",
+  "address": "0xfe189e97832da1573e4e4ff034f4ffc3a15c7777",
+  "source": "gt",
+  "creation": {
+   "creator": null,
+   "ts": null,
+   "factory": "",
+   "clone_impl": "0x024f18294970b5c76c0691b87f138a0317156422"
+  },
+  "feats": {
+   "verified": false,
+   "name": "MarsCoin",
+   "proxy": true,
+   "impl": "0x024f18294970b5c76c0691b87f138a0317156422",
+   "custom_verbs": [],
+   "selector_groups": {},
+   "code_hash": "c7be998a7b463163",
+   "decimals": 18,
+   "is_bare": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "510090000000000000000",
+   "stable2": "0",
+   "busd": "0",
+   "btcb": "0",
+   "own": "259154354523380045230091"
+  },
+  "native_price": null,
+  "_complete": true,
+  "gt": {
+   "chain": "bsc",
+   "address": "0xfe189e97832da1573e4e4ff034f4ffc3a15c7777",
+   "symbol": "MarsCoin",
+   "max_reserve": 357497.225,
+   "best_quote_major": true,
+   "best_quote_sym": "USDT",
+   "earliest_created": "2026-07-28T14:34:42Z",
+   "price_usd": "0.0400076698491965",
+   "fdv_usd": "39992157.0738202",
+   "pools": [
+    {
+     "name": "MarsCoin / USDT 0.25%",
+     "reserve": 357497.225,
+     "quote": "0x55d398326f99059ff775485246999027b3197955",
+     "quote_major": true,
+     "dex": "pancakeswap-v3-bsc",
+     "created": "2026-07-30T07:47:36Z"
+    },
+    {
+     "name": "MarsCoin / USDT 1%",
+     "reserve": 272131.3089,
+     "quote": "0x55d398326f99059ff775485246999027b3197955",
+     "quote_major": true,
+     "dex": "pancakeswap-v3-bsc",
+     "created": "2026-07-28T14:34:42Z"
+    }
+   ],
+   "dexes": [
+    "pancakeswap-v3-bsc"
+   ],
+   "age_days": 19.55,
+   "n_pools": 2
+  }
+ },
+ "bsc:0x21caef8a43163eea865baee23b9c2e327696a3bf": {
+  "chain": "bsc",
+  "address": "0x21caef8a43163eea865baee23b9c2e327696a3bf",
+  "source": "gt",
+  "creation": {
+   "creator": null,
+   "ts": null,
+   "factory": "",
+   "clone_impl": null
+  },
+  "feats": {
+   "verified": false,
+   "name": "XAUt",
+   "proxy": false,
+   "impl": null,
+   "custom_verbs": [],
+   "selector_groups": {},
+   "code_hash": "482de00b8311f9a5",
+   "decimals": 6,
+   "is_bare": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "10000000000000000000",
+   "stable2": "0",
+   "busd": "0",
+   "btcb": "0",
+   "own": "0"
+  },
+  "native_price": null,
+  "_complete": true,
+  "gt": {
+   "chain": "bsc",
+   "address": "0x21caef8a43163eea865baee23b9c2e327696a3bf",
+   "symbol": "XAUt",
+   "max_reserve": 320297.9602,
+   "best_quote_major": false,
+   "best_quote_sym": "CETS",
+   "earliest_created": "2026-08-06T04:23:36Z",
+   "price_usd": "4372.13465786883",
+   "fdv_usd": "57465386.4450951",
+   "pools": [
+    {
+     "name": "XAUt / CETS",
+     "reserve": 320297.9602,
+     "quote": "0xb0c2ab5af4028461ace3f6e1c33a4ee1404e7777",
+     "quote_major": false,
+     "dex": "pancakeswap_v2",
+     "created": "2026-08-06T04:23:36Z"
+    }
+   ],
+   "dexes": [
+    "pancakeswap_v2"
+   ],
+   "age_days": 10.97,
+   "n_pools": 1
+  }
+ },
+ "bsc:0x420a001c9b04d9feb68d4f251bedb76cbc8bffff": {
+  "chain": "bsc",
+  "address": "0x420a001c9b04d9feb68d4f251bedb76cbc8bffff",
+  "source": "gt",
+  "creation": {
+   "creator": null,
+   "ts": null,
+   "factory": "",
+   "clone_impl": null
+  },
+  "feats": {
+   "verified": false,
+   "name": "BEHEMOTH",
+   "proxy": false,
+   "impl": null,
+   "custom_verbs": [
+    "staking/reward"
+   ],
+   "selector_groups": {
+    "staking/reward": [
+     "withdraw(uint256)"
+    ]
+   },
+   "code_hash": "a1e4d03701286c51",
+   "decimals": 18,
+   "is_bare": false
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "busd": "0",
+   "btcb": "0",
+   "own": "43477195528417324027571"
+  },
+  "native_price": null,
+  "_complete": true,
+  "gt": {
+   "chain": "bsc",
+   "address": "0x420a001c9b04d9feb68d4f251bedb76cbc8bffff",
+   "symbol": "BEHEMOTH",
+   "max_reserve": 216687.5135,
+   "best_quote_major": true,
+   "best_quote_sym": "WBNB",
+   "earliest_created": "2026-08-17T03:25:09Z",
+   "price_usd": "0.00555815354149292",
+   "fdv_usd": "5557230.745",
+   "pools": [
+    {
+     "name": "BEHEMOTH / WBNB",
+     "reserve": 216687.5135,
+     "quote": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+     "quote_major": true,
+     "dex": "pancakeswap_v2",
+     "created": "2026-08-17T03:25:09Z"
+    }
+   ],
+   "dexes": [
+    "pancakeswap_v2"
+   ],
+   "age_days": 0.02,
+   "n_pools": 1
+  }
+ },
+ "bsc:0x684a1768c8d0098811017b7812c23978dd58c276": {
+  "chain": "bsc",
+  "address": "0x684a1768c8d0098811017b7812c23978dd58c276",
+  "source": "gt",
+  "creation": {
+   "creator": null,
+   "ts": null,
+   "factory": "",
+   "clone_impl": null
+  },
+  "feats": {
+   "verified": false,
+   "name": "Monkey",
+   "proxy": false,
+   "impl": null,
+   "custom_verbs": [],
+   "selector_groups": {},
+   "code_hash": "b6d535eda3c56597",
+   "decimals": 0,
+   "is_bare": true
+  },
+  "bal": {
+   "native_wei": "16870656216866549560",
+   "wnative": "0",
+   "stable": "503532242540809759406",
+   "stable2": "0",
+   "busd": "0",
+   "btcb": "0",
+   "own": "10"
+  },
+  "native_price": null,
+  "_complete": true,
+  "gt": {
+   "chain": "bsc",
+   "address": "0x684a1768c8d0098811017b7812c23978dd58c276",
+   "symbol": "Monkey",
+   "max_reserve": 211561.2946,
+   "best_quote_major": false,
+   "best_quote_sym": "XAUt",
+   "earliest_created": "2026-08-04T12:31:27Z",
+   "price_usd": "0.000000000000000000000000609393789351597",
+   "fdv_usd": "6093937894000000000000000000000000000000000000000000.0",
+   "pools": [
+    {
+     "name": "Monkey / XAUt",
+     "reserve": 211561.2946,
+     "quote": "0x21caef8a43163eea865baee23b9c2e327696a3bf",
+     "quote_major": false,
+     "dex": "pancakeswap_v2",
+     "created": "2026-08-04T12:31:27Z"
+    }
+   ],
+   "dexes": [
+    "pancakeswap_v2"
+   ],
+   "age_days": 12.64,
+   "n_pools": 1
+  }
+ },
+ "bsc:0xe9bc5c6a86caa44fd7b469bf3cc7c563e4f77777": {
+  "chain": "bsc",
+  "address": "0xe9bc5c6a86caa44fd7b469bf3cc7c563e4f77777",
+  "source": "gt",
+  "creation": {
+   "creator": null,
+   "ts": null,
+   "factory": "",
+   "clone_impl": "0x024f18294970b5c76c0691b87f138a0317156422"
+  },
+  "feats": {
+   "verified": false,
+   "name": "Max",
+   "proxy": true,
+   "impl": "0x024f18294970b5c76c0691b87f138a0317156422",
+   "custom_verbs": [],
+   "selector_groups": {},
+   "code_hash": "c7be998a7b463163",
+   "decimals": 18,
+   "is_bare": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "10000000000000000000",
+   "stable2": "0",
+   "busd": "0",
+   "btcb": "0",
+   "own": "195221106702429119569645"
+  },
+  "native_price": null,
+  "_complete": true,
+  "gt": {
+   "chain": "bsc",
+   "address": "0xe9bc5c6a86caa44fd7b469bf3cc7c563e4f77777",
+   "symbol": "Max",
+   "max_reserve": 172139.1509,
+   "best_quote_major": true,
+   "best_quote_sym": "WBNB",
+   "earliest_created": "2026-08-01T07:50:02Z",
+   "price_usd": "0.00242129069159925",
+   "fdv_usd": "2433988.987",
+   "pools": [
+    {
+     "name": "Max / WBNB",
+     "reserve": 172139.1509,
+     "quote": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+     "quote_major": true,
+     "dex": "pancakeswap_v2",
+     "created": "2026-08-01T07:50:02Z"
+    }
+   ],
+   "dexes": [
+    "pancakeswap_v2"
+   ],
+   "age_days": 15.83,
+   "n_pools": 1
+  }
+ },
+ "bsc:0xede00776439f9c49c592e43eee34777a51847777": {
+  "chain": "bsc",
+  "address": "0xede00776439f9c49c592e43eee34777a51847777",
+  "source": "gt",
+  "creation": {
+   "creator": null,
+   "ts": null,
+   "factory": "",
+   "clone_impl": "0x024f18294970b5c76c0691b87f138a0317156422"
+  },
+  "feats": {
+   "verified": false,
+   "name": "utility",
+   "proxy": true,
+   "impl": "0x024f18294970b5c76c0691b87f138a0317156422",
+   "custom_verbs": [],
+   "selector_groups": {},
+   "code_hash": "c7be998a7b463163",
+   "decimals": 18,
+   "is_bare": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "49990000000000000000",
+   "stable2": "0",
+   "busd": "0",
+   "btcb": "0",
+   "own": "342199350940803715369161"
+  },
+  "native_price": null,
+  "_complete": true,
+  "gt": {
+   "chain": "bsc",
+   "address": "0xede00776439f9c49c592e43eee34777a51847777",
+   "symbol": "utility",
+   "max_reserve": 160887.5844,
+   "best_quote_major": false,
+   "best_quote_sym": "GMEB",
+   "earliest_created": "2026-08-12T12:55:18Z",
+   "price_usd": "0.00172775118862341",
+   "fdv_usd": "1727751.189",
+   "pools": [
+    {
+     "name": "utility / GMEB",
+     "reserve": 160887.5844,
+     "quote": "0x46ceefda28dd7207059ed19b0acdc026955bb15c",
+     "quote_major": false,
+     "dex": "pancakeswap_v2",
+     "created": "2026-08-12T12:55:18Z"
+    }
+   ],
+   "dexes": [
+    "pancakeswap_v2"
+   ],
+   "age_days": 4.62,
+   "n_pools": 1
+  }
+ },
+ "bsc:0x4e8fc9e5a6d2b9c6e7ca8b923661ca4e78087777": {
+  "chain": "bsc",
+  "address": "0x4e8fc9e5a6d2b9c6e7ca8b923661ca4e78087777",
+  "source": "gt",
+  "creation": {
+   "creator": null,
+   "ts": null,
+   "factory": "",
+   "clone_impl": "0x024f18294970b5c76c0691b87f138a0317156422"
+  },
+  "feats": {
+   "verified": false,
+   "name": "\u5de8\u517dBEHEMOTH",
+   "proxy": true,
+   "impl": "0x024f18294970b5c76c0691b87f138a0317156422",
+   "custom_verbs": [],
+   "selector_groups": {},
+   "code_hash": "c7be998a7b463163",
+   "decimals": 18,
+   "is_bare": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "busd": "0",
+   "btcb": "0",
+   "own": "196125522349736173471567"
+  },
+  "native_price": null,
+  "_complete": true,
+  "gt": {
+   "chain": "bsc",
+   "address": "0x4e8fc9e5a6d2b9c6e7ca8b923661ca4e78087777",
+   "symbol": "\u5de8\u517dBEHEMOTH",
+   "max_reserve": 150081.9508,
+   "best_quote_major": true,
+   "best_quote_sym": "WBNB",
+   "earliest_created": "2026-08-15T08:57:20Z",
+   "price_usd": "0.00162413116016056",
+   "fdv_usd": "1614245.535",
+   "pools": [
+    {
+     "name": "\u5de8\u517dBEHEMOTH / WBNB",
+     "reserve": 150081.9508,
+     "quote": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+     "quote_major": true,
+     "dex": "pancakeswap_v2",
+     "created": "2026-08-15T08:57:20Z"
+    }
+   ],
+   "dexes": [
+    "pancakeswap_v2"
+   ],
+   "age_days": 1.78,
+   "n_pools": 1
+  }
+ },
+ "bsc:0x0d5de709615e645ada40dc2b20e67db873c27777": {
+  "chain": "bsc",
+  "address": "0x0d5de709615e645ada40dc2b20e67db873c27777",
+  "source": "gt",
+  "creation": {
+   "creator": null,
+   "ts": null,
+   "factory": "",
+   "clone_impl": "0x024f18294970b5c76c0691b87f138a0317156422"
+  },
+  "feats": {
+   "verified": false,
+   "name": "\u7334\u5b50\u5e01",
+   "proxy": true,
+   "impl": "0x024f18294970b5c76c0691b87f138a0317156422",
+   "custom_verbs": [],
+   "selector_groups": {},
+   "code_hash": "c7be998a7b463163",
+   "decimals": 18,
+   "is_bare": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "busd": "0",
+   "btcb": "0",
+   "own": "285429598385392925986815"
+  },
+  "native_price": null,
+  "_complete": true,
+  "gt": {
+   "chain": "bsc",
+   "address": "0x0d5de709615e645ada40dc2b20e67db873c27777",
+   "symbol": "\u7334\u5b50\u5e01",
+   "max_reserve": 102727.7842,
+   "best_quote_major": false,
+   "best_quote_sym": "QQQB",
+   "earliest_created": "2026-08-15T16:11:27Z",
+   "price_usd": "0.000891803895774769",
+   "fdv_usd": "891803.8958",
+   "pools": [
+    {
+     "name": "\u7334\u5b50\u5e01 / QQQB",
+     "reserve": 102727.7842,
+     "quote": "0x205812cdbed920aff76c6580abd681a46d11efc7",
+     "quote_major": false,
+     "dex": "pancakeswap_v2",
+     "created": "2026-08-15T16:11:27Z"
+    }
+   ],
+   "dexes": [
+    "pancakeswap_v2"
+   ],
+   "age_days": 1.48,
+   "n_pools": 1
+  }
+ },
+ "bsc:0x745a7e16a9db30a1a284db31608e682b0fef657f": {
+  "chain": "bsc",
+  "address": "0x745a7e16a9db30a1a284db31608e682b0fef657f",
+  "source": "gt",
+  "creation": {
+   "creator": null,
+   "ts": null,
+   "factory": "",
+   "clone_impl": null
+  },
+  "feats": {
+   "verified": false,
+   "name": "\u7eca\u5012\u4f53",
+   "proxy": false,
+   "impl": null,
+   "custom_verbs": [],
+   "selector_groups": {},
+   "code_hash": "0e3f00cb066229f4",
+   "decimals": 18,
+   "is_bare": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "busd": "0",
+   "btcb": "0",
+   "own": "0"
+  },
+  "native_price": null,
+  "_complete": true,
+  "gt": {
+   "chain": "bsc",
+   "address": "0x745a7e16a9db30a1a284db31608e682b0fef657f",
+   "symbol": "\u7eca\u5012\u4f53",
+   "max_reserve": 77466.5492,
+   "best_quote_major": true,
+   "best_quote_sym": "WBNB",
+   "earliest_created": "2026-08-17T03:26:33Z",
+   "price_usd": "0.00000569480533831518",
+   "fdv_usd": "42711.040035",
+   "pools": [
+    {
+     "name": "\u7eca\u5012\u4f53 / WBNB",
+     "reserve": 77466.5492,
+     "quote": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+     "quote_major": true,
+     "dex": "pancakeswap_v2",
+     "created": "2026-08-17T03:26:33Z"
+    }
+   ],
+   "dexes": [
+    "pancakeswap_v2"
+   ],
+   "age_days": 0.01,
+   "n_pools": 1
+  }
+ },
+ "bsc:0xf1969f437fe3c485468fb17b0d9861c24dcd7777": {
+  "chain": "bsc",
+  "address": "0xf1969f437fe3c485468fb17b0d9861c24dcd7777",
+  "source": "gt",
+  "creation": {
+   "creator": null,
+   "ts": null,
+   "factory": "",
+   "clone_impl": "0x024f18294970b5c76c0691b87f138a0317156422"
+  },
+  "feats": {
+   "verified": false,
+   "name": "bBroker",
+   "proxy": true,
+   "impl": "0x024f18294970b5c76c0691b87f138a0317156422",
+   "custom_verbs": [],
+   "selector_groups": {},
+   "code_hash": "c7be998a7b463163",
+   "decimals": 18,
+   "is_bare": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "14990000000000000000",
+   "stable2": "0",
+   "busd": "0",
+   "btcb": "0",
+   "own": "261953787069785729808656"
+  },
+  "native_price": null,
+  "_complete": true,
+  "gt": {
+   "chain": "bsc",
+   "address": "0xf1969f437fe3c485468fb17b0d9861c24dcd7777",
+   "symbol": "bBroker",
+   "max_reserve": 77097.141,
+   "best_quote_major": false,
+   "best_quote_sym": "SPCXB",
+   "earliest_created": "2026-08-13T13:32:14Z",
+   "price_usd": "0.000360193339821715",
+   "fdv_usd": "360193.3398",
+   "pools": [
+    {
+     "name": "bBroker / SPCXB",
+     "reserve": 77097.141,
+     "quote": "0xbe9d156892e55e7154bcd3cb0fea677f9d3103e1",
+     "quote_major": false,
+     "dex": "pancakeswap_v2",
+     "created": "2026-08-13T13:32:14Z"
+    }
+   ],
+   "dexes": [
+    "pancakeswap_v2"
+   ],
+   "age_days": 3.59,
+   "n_pools": 1
+  }
+ },
+ "bsc:0x425e3d9d9f48095cd69bfe1f258e9694cb3d9985": {
+  "chain": "bsc",
+  "address": "0x425e3d9d9f48095cd69bfe1f258e9694cb3d9985",
+  "source": "gt",
+  "creation": {
+   "creator": null,
+   "ts": null,
+   "factory": "",
+   "clone_impl": null
+  },
+  "feats": {
+   "verified": false,
+   "name": "BADC",
+   "proxy": false,
+   "impl": null,
+   "custom_verbs": [],
+   "selector_groups": {},
+   "code_hash": "c49264967ed2a429",
+   "decimals": 18,
+   "is_bare": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "busd": "0",
+   "btcb": "0",
+   "own": "0"
+  },
+  "native_price": null,
+  "_complete": true,
+  "gt": {
+   "chain": "bsc",
+   "address": "0x425e3d9d9f48095cd69bfe1f258e9694cb3d9985",
+   "symbol": "BADC",
+   "max_reserve": 60961.2846,
+   "best_quote_major": true,
+   "best_quote_sym": "WBNB",
+   "earliest_created": "2026-08-17T03:34:33Z",
+   "price_usd": "0.000286527331188051",
+   "fdv_usd": "243566.5656",
+   "pools": [
+    {
+     "name": "BADC / WBNB",
+     "reserve": 60961.2846,
+     "quote": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+     "quote_major": true,
+     "dex": "pancakeswap_v2",
+     "created": "2026-08-17T03:34:33Z"
+    }
+   ],
+   "dexes": [
+    "pancakeswap_v2"
+   ],
+   "age_days": 0.01,
+   "n_pools": 1
+  }
+ },
+ "bsc:0x831fac23ef0d9ed163c66b6b5e127f100adf4257": {
+  "chain": "bsc",
+  "address": "0x831fac23ef0d9ed163c66b6b5e127f100adf4257",
+  "source": "gt",
+  "creation": {
+   "creator": null,
+   "ts": null,
+   "factory": "",
+   "clone_impl": null
+  },
+  "feats": {
+   "verified": false,
+   "name": "PAN\ud83e\ude99",
+   "proxy": false,
+   "impl": null,
+   "custom_verbs": [],
+   "selector_groups": {},
+   "code_hash": "c49264967ed2a429",
+   "decimals": 18,
+   "is_bare": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "busd": "0",
+   "btcb": "0",
+   "own": "0"
+  },
+  "native_price": null,
+  "_complete": true,
+  "gt": {
+   "chain": "bsc",
+   "address": "0x831fac23ef0d9ed163c66b6b5e127f100adf4257",
+   "symbol": "PAN\ud83e\ude99",
+   "max_reserve": 40587.5651,
+   "best_quote_major": true,
+   "best_quote_sym": "WBNB",
+   "earliest_created": "2026-08-17T03:33:56Z",
+   "price_usd": "0.000144082034147101",
+   "fdv_usd": "144082.0341",
+   "pools": [
+    {
+     "name": "PAN\ud83e\ude99 / WBNB",
+     "reserve": 40587.5651,
+     "quote": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+     "quote_major": true,
+     "dex": "pancakeswap_v2",
+     "created": "2026-08-17T03:33:56Z"
+    }
+   ],
+   "dexes": [
+    "pancakeswap_v2"
+   ],
+   "age_days": 0.01,
+   "n_pools": 1
+  }
+ },
+ "bsc:0x52fadbd204ae2eed612976ad46666d50d55907ea": {
+  "chain": "bsc",
+  "address": "0x52fadbd204ae2eed612976ad46666d50d55907ea",
+  "source": "gt",
+  "creation": {
+   "creator": null,
+   "ts": null,
+   "factory": "",
+   "clone_impl": null
+  },
+  "feats": {
+   "verified": false,
+   "name": "DOGEUS",
+   "proxy": false,
+   "impl": null,
+   "custom_verbs": [],
+   "selector_groups": {},
+   "code_hash": "68f44e4a6182b5f6",
+   "decimals": 8,
+   "is_bare": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "busd": "0",
+   "btcb": "0",
+   "own": "0"
+  },
+  "native_price": null,
+  "_complete": true,
+  "gt": {
+   "chain": "bsc",
+   "address": "0x52fadbd204ae2eed612976ad46666d50d55907ea",
+   "symbol": "DOGEUS",
+   "max_reserve": 38630.9514,
+   "best_quote_major": true,
+   "best_quote_sym": "WBNB",
+   "earliest_created": "2026-08-17T03:29:48Z",
+   "price_usd": "0.0000025813089805187",
+   "fdv_usd": "24779.16173",
+   "pools": [
+    {
+     "name": "DOGEUS / WBNB",
+     "reserve": 38630.9514,
+     "quote": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+     "quote_major": true,
+     "dex": "pancakeswap_v2",
+     "created": "2026-08-17T03:29:48Z"
+    }
+   ],
+   "dexes": [
+    "pancakeswap_v2"
+   ],
+   "age_days": 0.01,
+   "n_pools": 1
+  }
+ },
+ "bsc:0x42fa14c683b86994653d124c632d40b3c6bc7777": {
+  "chain": "bsc",
+  "address": "0x42fa14c683b86994653d124c632d40b3c6bc7777",
+  "source": "gt",
+  "creation": {
+   "creator": null,
+   "ts": null,
+   "factory": "",
+   "clone_impl": "0x024f18294970b5c76c0691b87f138a0317156422"
+  },
+  "feats": {
+   "verified": false,
+   "name": "\u5c0f\u5218\u9e2d",
+   "proxy": true,
+   "impl": "0x024f18294970b5c76c0691b87f138a0317156422",
+   "custom_verbs": [],
+   "selector_groups": {},
+   "code_hash": "c7be998a7b463163",
+   "decimals": 18,
+   "is_bare": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "busd": "0",
+   "btcb": "0",
+   "own": "158684894132858444324969"
+  },
+  "native_price": null,
+  "_complete": true,
+  "gt": {
+   "chain": "bsc",
+   "address": "0x42fa14c683b86994653d124c632d40b3c6bc7777",
+   "symbol": "\u5c0f\u5218\u9e2d",
+   "max_reserve": 27270.2933,
+   "best_quote_major": true,
+   "best_quote_sym": "WBNB",
+   "earliest_created": "2026-08-17T03:35:49Z",
+   "price_usd": "0.0000636734898266237",
+   "fdv_usd": "81628.29864",
+   "pools": [
+    {
+     "name": "\u5c0f\u5218\u9e2d / USDT 5%",
+     "reserve": 34.7243,
+     "quote": "0x55d398326f99059ff775485246999027b3197955",
+     "quote_major": true,
+     "dex": "uniswap-v4-bsc",
+     "created": "2026-08-17T03:39:43Z"
+    },
+    {
+     "name": "\u5c0f\u5218\u9e2d / USDT 6.982%",
+     "reserve": 13.9568,
+     "quote": "0x55d398326f99059ff775485246999027b3197955",
+     "quote_major": true,
+     "dex": "uniswap-v4-bsc",
+     "created": "2026-08-17T03:39:18Z"
+    },
+    {
+     "name": "\u5c0f\u5218\u9e2d / WBNB",
+     "reserve": 27270.2933,
+     "quote": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+     "quote_major": true,
+     "dex": "pancakeswap_v2",
+     "created": "2026-08-17T03:35:49Z"
+    }
+   ],
+   "dexes": [
+    "pancakeswap_v2",
+    "uniswap-v4-bsc"
+   ],
+   "age_days": 0.01,
+   "n_pools": 3
+  }
+ },
+ "bsc:0x5f287b36ab1e4ce4bfbc16c947f53df33cca6811": {
+  "chain": "bsc",
+  "address": "0x5f287b36ab1e4ce4bfbc16c947f53df33cca6811",
+  "source": "gt",
+  "creation": {
+   "creator": null,
+   "ts": null,
+   "factory": "",
+   "clone_impl": null
+  },
+  "feats": {
+   "verified": false,
+   "name": "GPT",
+   "proxy": false,
+   "impl": null,
+   "custom_verbs": [],
+   "selector_groups": {},
+   "code_hash": "c49264967ed2a429",
+   "decimals": 18,
+   "is_bare": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "busd": "0",
+   "btcb": "0",
+   "own": "0"
+  },
+  "native_price": null,
+  "_complete": true,
+  "gt": {
+   "chain": "bsc",
+   "address": "0x5f287b36ab1e4ce4bfbc16c947f53df33cca6811",
+   "symbol": "GPT",
+   "max_reserve": 24993.6904,
+   "best_quote_major": true,
+   "best_quote_sym": "WBNB",
+   "earliest_created": "2026-08-17T03:20:25Z",
+   "price_usd": "0.0000814771376816681",
+   "fdv_usd": "80408.60129",
+   "pools": [
+    {
+     "name": "GPT / WBNB",
+     "reserve": 24993.6904,
+     "quote": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+     "quote_major": true,
+     "dex": "pancakeswap_v2",
+     "created": "2026-08-17T03:20:25Z"
+    }
+   ],
+   "dexes": [
+    "pancakeswap_v2"
+   ],
+   "age_days": 0.02,
+   "n_pools": 1
+  }
+ },
+ "bsc:0xdbf2e198b0e1afb51483ced24979e8f94e06dc4e": {
+  "chain": "bsc",
+  "address": "0xdbf2e198b0e1afb51483ced24979e8f94e06dc4e",
+  "source": "gt",
+  "creation": {
+   "creator": null,
+   "ts": null,
+   "factory": "",
+   "clone_impl": "0x75b2fd32294ec37c70e8f3b1bbce81b6cc71f0c6"
+  },
+  "feats": {
+   "verified": false,
+   "name": "SKYAI",
+   "proxy": true,
+   "impl": "0x75b2fd32294ec37c70e8f3b1bbce81b6cc71f0c6",
+   "custom_verbs": [],
+   "selector_groups": {},
+   "code_hash": "2d82f779dd87fad5",
+   "decimals": 9,
+   "is_bare": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "busd": "0",
+   "btcb": "0",
+   "own": "1000000000"
+  },
+  "native_price": null,
+  "_complete": true,
+  "gt": {
+   "chain": "bsc",
+   "address": "0xdbf2e198b0e1afb51483ced24979e8f94e06dc4e",
+   "symbol": "SKYAI",
+   "max_reserve": 24288.9608,
+   "best_quote_major": true,
+   "best_quote_sym": "WBNB",
+   "earliest_created": "2026-08-17T03:36:23Z",
+   "price_usd": "0.0000121868171913442",
+   "fdv_usd": "2365572429.99998",
+   "pools": [
+    {
+     "name": "SKYAI / WBNB",
+     "reserve": 24288.9608,
+     "quote": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+     "quote_major": true,
+     "dex": "pancakeswap_v2",
+     "created": "2026-08-17T03:36:23Z"
+    }
+   ],
+   "dexes": [
+    "pancakeswap_v2"
+   ],
+   "age_days": 0.01,
+   "n_pools": 1
+  }
+ },
+ "bsc:0xe60106a5cab7e7c64830919d36ab20caaf50ac91": {
+  "chain": "bsc",
+  "address": "0xe60106a5cab7e7c64830919d36ab20caaf50ac91",
+  "source": "llama",
+  "creation": {
+   "creator": null,
+   "ts": null,
+   "factory": "",
+   "clone_impl": null
+  },
+  "feats": {
+   "verified": false,
+   "name": "XGLD",
+   "proxy": false,
+   "impl": null,
+   "custom_verbs": [],
+   "selector_groups": {},
+   "code_hash": "1dabd88aee2b4554",
+   "decimals": 6,
+   "is_bare": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "4040013360000000000",
+   "busd": "0",
+   "btcb": "0",
+   "own": "0"
+  },
+  "native_price": null,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "XGLD",
+    "slug": "xgld",
+    "category": "Stablecoin Wrapper",
+    "address": "0xe60106a5cab7e7c64830919d36ab20caaf50ac91",
+    "target_chains": {
+     "bsc": 8986636
+    },
+    "tvl": 8986636,
+    "listed_age_days": 24.1,
+    "source": "adapter",
+    "module": "unitas-xgld/index.js"
+   }
+  ]
+ },
+ "bsc:0xea953ea6634d55dac6697c436b1e81a679db5882": {
+  "chain": "bsc",
+  "address": "0xea953ea6634d55dac6697c436b1e81a679db5882",
+  "source": "llama",
+  "creation": {
+   "creator": null,
+   "ts": null,
+   "factory": "",
+   "clone_impl": null
+  },
+  "feats": {
+   "verified": false,
+   "name": "USDu",
+   "proxy": false,
+   "impl": null,
+   "custom_verbs": [],
+   "selector_groups": {},
+   "code_hash": "4ad5a642ab168b74",
+   "decimals": 18,
+   "is_bare": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "busd": "0",
+   "btcb": "0",
+   "own": "0"
+  },
+  "native_price": null,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "XGLD",
+    "slug": "xgld",
+    "category": "Stablecoin Wrapper",
+    "address": "0xea953ea6634d55dac6697c436b1e81a679db5882",
+    "target_chains": {
+     "bsc": 8986636
+    },
+    "tvl": 8986636,
+    "listed_age_days": 24.1,
+    "source": "adapter",
+    "module": "unitas-xgld/index.js"
+   }
+  ]
+ },
+ "bsc:0x6a76da1eb2cbe8b0d52cfe122c4b7f0ca5a940ef": {
+  "chain": "bsc",
+  "address": "0x6a76da1eb2cbe8b0d52cfe122c4b7f0ca5a940ef",
+  "source": "llama",
+  "creation": {
+   "creator": null,
+   "ts": null,
+   "factory": "",
+   "clone_impl": null
+  },
+  "feats": {
+   "verified": false,
+   "name": "t",
+   "proxy": false,
+   "impl": null,
+   "custom_verbs": [],
+   "selector_groups": {},
+   "code_hash": "03b4d051f5e234c0",
+   "decimals": 18,
+   "is_bare": true
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "busd": "0",
+   "btcb": "0",
+   "own": "0"
+  },
+  "native_price": null,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "UNCX Network V4",
+    "slug": "uncx-network-v4",
+    "category": "Token Locker",
+    "address": "0x6a76da1eb2cbe8b0d52cfe122c4b7f0ca5a940ef",
+    "target_chains": {
+     "base": 840308,
+     "arbitrum": 36692,
+     "bsc": 23822,
+     "ethereum": 1375898
+    },
+    "tvl": 2410154,
+    "listed_age_days": 45.0,
+    "source": "adapter",
+    "module": "unicrypt-v4/index.js"
+   }
+  ]
+ },
+ "bsc:0x7a4a5c919ae2541aed11041a1aeee68f1287f95b": {
+  "chain": "bsc",
+  "address": "0x7a4a5c919ae2541aed11041a1aeee68f1287f95b",
+  "source": "llama",
+  "creation": {
+   "creator": null,
+   "ts": null,
+   "factory": "",
+   "clone_impl": null
+  },
+  "feats": {
+   "verified": false,
+   "name": "UNI-V4-POSM",
+   "proxy": false,
+   "impl": null,
+   "custom_verbs": [
+    "redeem/mint-backed",
+    "staking/reward"
+   ],
+   "selector_groups": {
+    "staking/reward": [
+     "withdraw(uint256)"
+    ],
+    "redeem/mint-backed": [
+     "settle()"
+    ]
+   },
+   "code_hash": "bafe8b49625f4c7a",
+   "decimals": 18,
+   "is_bare": false
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "busd": "0",
+   "btcb": "0",
+   "own": "0"
+  },
+  "native_price": null,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "UNCX Network V4",
+    "slug": "uncx-network-v4",
+    "category": "Token Locker",
+    "address": "0x7a4a5c919ae2541aed11041a1aeee68f1287f95b",
+    "target_chains": {
+     "base": 840308,
+     "arbitrum": 36692,
+     "bsc": 23822,
+     "ethereum": 1375898
+    },
+    "tvl": 2410154,
+    "listed_age_days": 45.0,
+    "source": "adapter",
+    "module": "unicrypt-v4/index.js"
+   }
+  ]
+ },
+ "bsc:0x62d61d5695013a5aa29a628b83d91e240984b613": {
+  "chain": "bsc",
+  "address": "0x62d61d5695013a5aa29a628b83d91e240984b613",
+  "source": "llama",
+  "creation": {
+   "creator": null,
+   "ts": null,
+   "factory": "",
+   "clone_impl": null
+  },
+  "feats": {
+   "verified": false,
+   "name": "UNCX-V4-LOCK",
+   "proxy": false,
+   "impl": null,
+   "custom_verbs": [
+    "tax/trading-controls"
+   ],
+   "selector_groups": {
+    "tax/trading-controls": [
+     "setFees(uint256,uint256)"
+    ]
+   },
+   "code_hash": "9bfbc95e7b2a13e2",
+   "decimals": 18,
+   "is_bare": false
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "busd": "0",
+   "btcb": "0",
+   "own": "0"
+  },
+  "native_price": null,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "UNCX Network V4",
+    "slug": "uncx-network-v4",
+    "category": "Token Locker",
+    "address": "0x62d61d5695013a5aa29a628b83d91e240984b613",
+    "target_chains": {
+     "base": 840308,
+     "arbitrum": 36692,
+     "bsc": 23822,
+     "ethereum": 1375898
+    },
+    "tvl": 2410154,
+    "listed_age_days": 45.0,
+    "source": "adapter",
+    "module": "unicrypt-v4/index.js"
+   }
+  ]
+ },
+ "bsc:0xd8c5bb7137021d93e70b7814c697bed303573b21": {
+  "chain": "bsc",
+  "address": "0xd8c5bb7137021d93e70b7814c697bed303573b21",
+  "source": "llama",
+  "creation": {
+   "creator": null,
+   "ts": null,
+   "factory": "",
+   "clone_impl": null
+  },
+  "feats": {
+   "verified": false,
+   "name": "UNCX-V4-LOCK",
+   "proxy": false,
+   "impl": null,
+   "custom_verbs": [
+    "tax/trading-controls"
+   ],
+   "selector_groups": {
+    "tax/trading-controls": [
+     "setFees(uint256,uint256)"
+    ]
+   },
+   "code_hash": "8ab9fd3501381919",
+   "decimals": 18,
+   "is_bare": false
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "busd": "0",
+   "btcb": "0",
+   "own": "0"
+  },
+  "native_price": null,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "UNCX Network V4",
+    "slug": "uncx-network-v4",
+    "category": "Token Locker",
+    "address": "0xd8c5bb7137021d93e70b7814c697bed303573b21",
+    "target_chains": {
+     "base": 840308,
+     "arbitrum": 36692,
+     "bsc": 23822,
+     "ethereum": 1375898
+    },
+    "tvl": 2410154,
+    "listed_age_days": 45.0,
+    "source": "adapter",
+    "module": "unicrypt-v4/index.js"
+   }
+  ]
+ },
+ "bsc:0xa55d5ce984e9e933732cdf51095af8f3fb374ac8": {
+  "chain": "bsc",
+  "address": "0xa55d5ce984e9e933732cdf51095af8f3fb374ac8",
+  "source": "llama",
+  "creation": {
+   "creator": null,
+   "ts": null,
+   "factory": "",
+   "clone_impl": null
+  },
+  "feats": {
+   "verified": false,
+   "name": "UNCX-V4-LOCK",
+   "proxy": false,
+   "impl": null,
+   "custom_verbs": [
+    "tax/trading-controls"
+   ],
+   "selector_groups": {
+    "tax/trading-controls": [
+     "setFees(uint256,uint256)"
+    ]
+   },
+   "code_hash": "da78e95ccbe12230",
+   "decimals": 18,
+   "is_bare": false
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "busd": "0",
+   "btcb": "0",
+   "own": "0"
+  },
+  "native_price": null,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "UNCX Network V4",
+    "slug": "uncx-network-v4",
+    "category": "Token Locker",
+    "address": "0xa55d5ce984e9e933732cdf51095af8f3fb374ac8",
+    "target_chains": {
+     "base": 840308,
+     "arbitrum": 36692,
+     "bsc": 23822,
+     "ethereum": 1375898
+    },
+    "tvl": 2410154,
+    "listed_age_days": 45.0,
+    "source": "adapter",
+    "module": "unicrypt-v4/index.js"
+   }
+  ]
+ },
+ "bsc:0x1ec811ad6039e33b86458cdb267667af083261ed": {
+  "chain": "bsc",
+  "address": "0x1ec811ad6039e33b86458cdb267667af083261ed",
+  "source": "llama",
+  "creation": {
+   "creator": null,
+   "ts": null,
+   "factory": "",
+   "clone_impl": null
+  },
+  "feats": {
+   "verified": false,
+   "name": "UNCX-V4-LOCK",
+   "proxy": false,
+   "impl": null,
+   "custom_verbs": [
+    "tax/trading-controls"
+   ],
+   "selector_groups": {
+    "tax/trading-controls": [
+     "setFees(uint256,uint256)"
+    ]
+   },
+   "code_hash": "08ab22f7b6dcabb8",
+   "decimals": 18,
+   "is_bare": false
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "busd": "0",
+   "btcb": "0",
+   "own": "0"
+  },
+  "native_price": null,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "UNCX Network V4",
+    "slug": "uncx-network-v4",
+    "category": "Token Locker",
+    "address": "0x1ec811ad6039e33b86458cdb267667af083261ed",
+    "target_chains": {
+     "base": 840308,
+     "arbitrum": 36692,
+     "bsc": 23822,
+     "ethereum": 1375898
+    },
+    "tvl": 2410154,
+    "listed_age_days": 45.0,
+    "source": "adapter",
+    "module": "unicrypt-v4/index.js"
+   }
+  ]
+ },
+ "bsc:0xfd52659dd221356e0f703cfa070c1213a0a1575b": {
+  "chain": "bsc",
+  "address": "0xfd52659dd221356e0f703cfa070c1213a0a1575b",
+  "source": "llama",
+  "creation": {
+   "creator": null,
+   "ts": null,
+   "factory": "",
+   "clone_impl": null
+  },
+  "feats": {
+   "verified": false,
+   "name": "UNCX-V4-LOCK",
+   "proxy": false,
+   "impl": null,
+   "custom_verbs": [
+    "tax/trading-controls"
+   ],
+   "selector_groups": {
+    "tax/trading-controls": [
+     "setFees(uint256,uint256)"
+    ]
+   },
+   "code_hash": "08ab22f7b6dcabb8",
+   "decimals": 18,
+   "is_bare": false
+  },
+  "bal": {
+   "native_wei": "0",
+   "wnative": "0",
+   "stable": "0",
+   "stable2": "0",
+   "busd": "0",
+   "btcb": "0",
+   "own": "0"
+  },
+  "native_price": null,
+  "_complete": true,
+  "llama": [
+   {
+    "protocol": "UNCX Network V4",
+    "slug": "uncx-network-v4",
+    "category": "Token Locker",
+    "address": "0xfd52659dd221356e0f703cfa070c1213a0a1575b",
+    "target_chains": {
+     "base": 840308,
+     "arbitrum": 36692,
+     "bsc": 23822,
+     "ethereum": 1375898
+    },
+    "tvl": 2410154,
+    "listed_age_days": 45.0,
+    "source": "adapter",
+    "module": "unicrypt-v4/index.js"
+   }
+  ]
+ }
+}
